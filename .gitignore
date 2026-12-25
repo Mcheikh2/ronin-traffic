@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.scratch/
+.godot-home/
+*.log
+!tests/last-run.txt
+.DS_Store
+Thumbs.db
