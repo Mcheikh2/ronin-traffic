@@ -67,7 +67,7 @@ All screenshots and the commands that made them are listed in
 
 Requirements: [Node.js](https://nodejs.org/) 24 or newer (the sources are TypeScript run directly
 by Node's type stripping) and npm. No other system software is needed; the optional browser
-benchmark also needs Google Chrome.
+benchmark and browser check (`npm run bench:browser`, `npm run test:browser`) also need Google Chrome.
 
 ```sh
 git clone <repository-url> ronin-traffic
@@ -100,6 +100,7 @@ npm run experiments:quick   # smoke test into .scratch/results-quick/, RESULTS.m
 npm run bench               # Node.js performance only
 npm run bench:browser       # browser benchmark in headless Chrome (uses CHROME_PATH or installed Chrome)
 npm run test:browser        # drives the demo's controls in headless Chrome: 21 checks, same Chrome rule
+npm run release             # npm package + demo zip into release/ (refuses uncommitted changes)
 ```
 
 ## Use the library

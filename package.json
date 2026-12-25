@@ -30,7 +30,8 @@
     "experiments": "node experiments/run-all.ts",
     "experiments:quick": "node experiments/run-all.ts --quick",
     "bench": "node experiments/run-all.ts --only performance",
-    "bench:browser": "npm run build && node experiments/browser-bench.ts"
+    "bench:browser": "npm run build && node experiments/browser-bench.ts",
+    "release": "node scripts/release.ts"
   },
   "devDependencies": {
     "@fontsource/fira-mono": "^6.0.0",

@@ -52,6 +52,7 @@ flowchart LR
 | `demo/` | Browser page: `views.ts` builds a scenario from the panel settings, `plan.ts` draws the plan view, `charts.ts` draws the live charts, `app.ts` wires the controls, `ramp.ts` holds the colour ramp, `results.ts` inlines the result charts, `bench.ts` is the browser benchmark. |
 | `experiments/` | One file per experiment, each exporting `run(ctx)` that returns markdown, JSON data and chart files; `run-all.ts` runs them and rewrites `docs/RESULTS.md`; `browser-bench.ts` drives `demo/bench.html` in headless Chrome; `lib/` holds the SVG chart writer, a PNG encoder and ring probes. |
 | `tests/` | `node:test` files (`*.test.ts`, run by `npm test`) for the models, determinism, the server and the examples; `tests/browser/demo-ui.ts` (`npm run test:browser`) drives the demo's controls in headless Chrome. |
+| `scripts/release.ts` | `npm run release`: from a clean git tree, builds the npm package and a zip of the demo, with LICENSE, THIRD_PARTY_NOTICES.md, SHA256SUMS.txt and BUILD.txt. |
 | `server/serve.ts` | Static file server for the demo, bound to 127.0.0.1, ports 47370-47379, GET and HEAD only, whitelisted mounts and extensions. |
 
 ## One time step

@@ -47,6 +47,13 @@ npm run test:browser   # the demo's controls in headless Chrome (needs Google Ch
   experiment run. It has not yet been run on a hosted service; if it fails for reasons outside
   your change, say so in the pull request.
 
+## Releases
+
+Release artifacts are built with `npm run release` in a clean checkout after `npm ci`. The
+script refuses to run with uncommitted changes and writes the npm package, a zip of the demo,
+LICENSE, THIRD_PARTY_NOTICES.md, SHA256SUMS.txt and BUILD.txt (commit, dates, commands) into
+`release/`, or into the folder given with `-- --out <folder>`.
+
 ## Code of conduct
 
 Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
