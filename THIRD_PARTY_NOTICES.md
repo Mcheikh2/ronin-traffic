@@ -25,7 +25,7 @@ redistribution with software; the fonts may not be sold by themselves.
 | `undici-types` (dependency of `@types/node`) | 7.24.6 | MIT | type definitions |
 | `@fontsource/fira-sans` | 6.0.0 | OFL-1.1 | source of the bundled Fira Sans files |
 | `@fontsource/fira-mono` | 6.0.0 | OFL-1.1 | source of the bundled Fira Mono files |
-| `playwright-core` | 1.66.1 | Apache-2.0 | driving Google Chrome in `npm run bench:browser`; downloads no browser |
+| `playwright-core` | 1.66.1 | Apache-2.0 | driving Google Chrome in `npm run bench:browser` and `npm run test:browser`; downloads no browser |
 
 `playwright-core` ships a `NOTICE` file; it is not redistributed by this project.
 

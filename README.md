@@ -55,6 +55,11 @@ a small, readable baseline to test an idea before moving to a full simulator suc
 
 ![The experiment run in a terminal](docs/screenshots/08-experiments-run.png)
 
+| | |
+| :---: | :---: |
+| ![The test run](docs/screenshots/09-tests.png) | ![The browser check of the demo](docs/screenshots/10-browser-check.png) |
+| `npm test`: 70 tests | `npm run test:browser`: the demo's controls driven in headless Chrome |
+
 All screenshots and the commands that made them are listed in
 [docs/screenshots/README.md](docs/screenshots/README.md).
 
@@ -94,6 +99,7 @@ npm run experiments         # regenerates docs/RESULTS.md and experiments/result
 npm run experiments:quick   # smoke test into .scratch/results-quick/, RESULTS.md untouched
 npm run bench               # Node.js performance only
 npm run bench:browser       # browser benchmark in headless Chrome (uses CHROME_PATH or installed Chrome)
+npm run test:browser        # drives the demo's controls in headless Chrome: 21 checks, same Chrome rule
 ```
 
 ## Use the library
@@ -181,7 +187,7 @@ The full tables, methods, seeds, configurations and the machine are in
 | Perturbation growth against linear theory | exact | within 3.3 % at dt 0.1 s, up to 18 % at 0.25 s |
 | Grid, below saturation | (no reference) | actuated control has the lowest delay up to 600 veh/h per entry |
 | Grid, oversaturated | (no reference) | Webster-timed control carries the most; actuated runs locked up in 1 of 5 (750) and 2 of 5 (900 veh/h per entry) |
-| One step, 100 000 vehicles, one lane | about 10⁵ vehicles in real time (2000, 433 MHz) | 6.8 ms per 0.25 s step in Node.js |
+| One step, 100 000 vehicles, one lane | about 10⁵ vehicles in real time (2000, 433 MHz) | 5.1 ms per 0.25 s step in Node.js |
 
 ## Known limitations
 
@@ -201,8 +207,8 @@ The full tables, methods, seeds, configurations and the machine are in
   here predicts a real road.
 - **Determinism is per JavaScript engine version.** Same seed and Node.js version give the same
   states; another engine may differ in the last bits of `Math.pow` and `Math.exp`.
-- **The demo draws on the main thread**; at 100 000 vehicles on one lane, drawing alone takes
-  about 22 ms, more than a 60 Hz frame (RESULTS.md, section 7).
+- **The demo draws on the main thread**; at 100 000 vehicles on one lane, drawing alone took
+  18.5 ms in the published run, more than a 60 Hz frame (RESULTS.md, section 7).
 - **Performance figures come from one shared workstation** and vary between runs.
 
 ## Future research opportunities

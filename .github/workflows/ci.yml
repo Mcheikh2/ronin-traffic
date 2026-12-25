@@ -32,3 +32,7 @@ jobs:
       # A quick experiment run checks that every experiment script still runs end to end.
       # It writes to .scratch/results-quick/ and leaves docs/RESULTS.md untouched.
       - run: npm run experiments:quick
+      # Drives the demo page in headless Chrome. Linux only: GitHub's Ubuntu image ships Google
+      # Chrome, which playwright-core finds through its "chrome" channel.
+      - if: runner.os == 'Linux'
+        run: npm run test:browser

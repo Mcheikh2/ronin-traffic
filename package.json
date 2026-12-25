@@ -24,6 +24,7 @@
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json",
     "test": "node --test --test-reporter=spec \"tests/**/*.test.ts\"",
+    "test:browser": "npm run build && node tests/browser/demo-ui.ts",
     "predemo": "npm run build",
     "demo": "node server/serve.ts",
     "experiments": "node experiments/run-all.ts",

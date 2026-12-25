@@ -19,6 +19,7 @@ cd ronin-traffic
 npm ci                 # Node.js 24 or newer
 npm test               # unit, determinism, server and example tests
 npm run typecheck
+npm run test:browser   # the demo's controls in headless Chrome (needs Google Chrome)
 ```
 
 ## What a change needs
@@ -35,7 +36,8 @@ npm run typecheck
 5. **Decisions recorded.** A modelling choice that the papers do not dictate goes into
    `docs/DECISIONS.md` with its reason and its cost.
 6. **Demo look.** The demo follows an engineering-report style: white page, black rules, Fira
-   Sans and Fira Mono, one red hue for speed. Keep new views in that style.
+   Sans and Fira Mono, one red hue for speed. Keep new views in that style, and run
+   `npm run test:browser` after changing the page.
 
 ## Pull requests
 

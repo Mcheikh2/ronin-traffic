@@ -242,6 +242,8 @@ function buildPanel(): void {
     settings.threshold = DEFAULTS.threshold;
     settings.bSafe = DEFAULTS.bSafe;
     rebuild();
+    buildPanel(); // the sliders and readouts show the restored values
+    writeUrl();
   });
   panel.append(reset);
 }

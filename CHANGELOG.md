@@ -23,4 +23,5 @@ First release.
   performance in Node.js and in headless Chrome.
 - Browser demo on 127.0.0.1:47370: live plan view, time-space diagram, flow-density chart, signal
   timing, cumulative counts and a measurement table; parameters in the URL.
-- Examples, tests (unit, determinism, server, examples), documentation.
+- Examples, tests (unit, determinism, server, examples), a browser check that drives the demo's
+  controls in headless Chrome (`npm run test:browser`), documentation.

@@ -14,7 +14,7 @@ build. Cost: Node 24 or newer is required.
 
 **No runtime dependencies.** 2026-12-25. The simulation needs only arithmetic. Development
 dependencies are TypeScript, Node's type definitions, two font packages and `playwright-core`
-for the optional browser benchmark. Tests use `node:test`.
+for the optional browser benchmark and the browser check of the demo. Tests use `node:test`.
 
 **Charts written as SVG by a small module (`experiments/lib/svg.ts`, under 400 lines), not a charting library.** 2026-12-25. The charts
 follow one engineering-report style and are generated in Node without a browser; a dependency
