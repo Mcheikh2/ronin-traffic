@@ -1,7 +1,8 @@
 /**
  * Browser check of the demo page: serve the project on 127.0.0.1, open the demo in headless Chrome
  * through playwright-core and drive its controls (Run/Pause, Step, Reset, Brake one vehicle, the
- * speed menu, the scenario tabs, a slider, a menu, "Restore published parameters" and the keys).
+ * speed menu, the scenario tabs, a slider, a menu, "Restore published parameters" and the keys),
+ * and checks that bad addresses (a fractional lane count, a ring that cannot be built) still load.
  * Prints one line per check and exits with 1 if a check fails or the page logs an error.
  *
  *   npm run test:browser                     builds first, then runs this file
@@ -190,6 +191,19 @@ try {
   await page.waitForSelector("body[data-ready='1']");
   const loaded = await table(page);
   check("parameters in the address are applied on load", (loaded.get("Density") ?? "").startsWith("40.0") && (await page.textContent("#meta-seed")) === "7", `density ${loaded.get("Density")}, seed ${await page.textContent("#meta-seed")}`);
+
+  // Added in the wave-2 review: both addresses used to leave a blank page and a TypeError.
+  await page.goto(`${base}?scenario=ring&lanes=2.5&paused=1`, { waitUntil: "load" });
+  await page.waitForSelector("body[data-ready='1']");
+  check("a fractional lane count in the address is rounded (2.5 to 3 lanes)", param(page, "lanes") === "3" && (await table(page)).has("Lane changes, last 5 min"), `lanes=${param(page, "lanes")}`);
+  await page.goto(`${base}?scenario=ring&mix=mixed&length=300&density=140&seed=748&paused=1`, { waitUntil: "load" });
+  await page.waitForSelector("body[data-ready='1']");
+  const fallback = (await page.textContent("#caption-plan")) ?? "";
+  check(
+    "an address whose ring cannot be built (seed 748 draws too many trucks) falls back to the defaults",
+    fallback.startsWith("Could not build this scenario") && param(page, "length") === "2000" && param(page, "seed") === "1",
+    fallback.slice(0, 90),
+  );
 
   check("no console errors or uncaught exceptions", errors.length === 0, errors.join(" | "));
 } catch (err) {

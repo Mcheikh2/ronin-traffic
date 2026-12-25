@@ -116,7 +116,10 @@ function clampField(f: Field, raw: string): string | number | null {
   if (!Number.isFinite(n)) return null;
   const min = f.min ?? -Infinity;
   const max = f.max ?? Infinity;
-  return Math.min(max, Math.max(min, n));
+  // Fields with whole-number steps (lanes, junctions, seed, ...) take whole numbers only: the
+  // network builders refuse 1.5 lanes, and the panel would show the rounded value anyway.
+  const v = f.step !== undefined && Number.isInteger(f.step) ? Math.round(n) : n;
+  return Math.min(max, Math.max(min, v));
 }
 
 function readUrl(): { t: number; paused: boolean } {
@@ -435,13 +438,14 @@ const caption2 = el<HTMLElement>("caption-2");
 const caption3 = el<HTMLElement>("caption-3");
 const brakeButton = el<HTMLButtonElement>("brake");
 
-function rebuild(): void {
+/** Rebuild the view from the settings; false (and a message in the caption) when that fails. */
+function rebuild(): boolean {
   let next: View;
   try {
     next = buildView(settings);
   } catch (err) {
-    caption1.textContent = `Could not build this scenario: ${err instanceof Error ? err.message : String(err)}`;
-    return;
+    caption1.textContent = `Could not build this scenario: ${err instanceof Error ? err.message : String(err)}.`;
+    return false;
   }
   view = next;
   live.reset(view, settings);
@@ -471,6 +475,7 @@ function rebuild(): void {
   }
   brakeButton.hidden = view.kind === "grid";
   setTabs();
+  return true;
 }
 
 function setTabs(): void {
@@ -675,7 +680,16 @@ async function start(): Promise<void> {
   const { t, paused } = readUrl();
   speedSelect.value = String(speed);
   await document.fonts.ready;
-  rebuild();
+  if (!rebuild()) {
+    // The address asks for a network that cannot be built (for example a short, dense ring whose
+    // random truck share leaves no room between vehicles). Without a first view nothing can run,
+    // so start from this scenario's defaults and keep the reason in the caption.
+    const reason = caption1.textContent ?? "";
+    Object.assign(settings, { ...DEFAULTS, scenario: settings.scenario });
+    applyPreset(settings);
+    if (!rebuild()) throw new Error(`the default ${settings.scenario} scenario could not be built either`);
+    caption1.textContent = `${reason} The page shows this scenario's default settings instead. ${caption1.textContent ?? ""}`;
+  }
   buildPanel();
   writeUrl();
   if (t > 0) advance(Math.round(t / view.sim.dt));

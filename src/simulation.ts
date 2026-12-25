@@ -623,8 +623,11 @@ export class Simulation {
           if (obs.length > 0 && dx > 0) {
             for (const o of obs) {
               const p = o.position;
-              if ((xOld < p && xNew >= p) || (periodic && xNew >= L && xNew - L >= p)) {
-                o.record(veh, t + (dt * (p - xOld)) / dx);
+              const ahead = xOld < p && xNew >= p;
+              if (ahead || (periodic && xNew >= L && xNew - L >= p)) {
+                // Time by linear interpolation over the step; past the end of a ring the distance
+                // to the detector is p + L - xOld, not p - xOld (which gave a time one lap early).
+                o.record(veh, t + (dt * (ahead ? p - xOld : p + L - xOld)) / dx);
               }
             }
           }

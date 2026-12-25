@@ -77,6 +77,19 @@ test("local densities of an evenly spaced ring equal the global density", () => 
   for (const k of localDensities(r.link)) assert.ok(Math.abs(k - 40) < 1e-9);
 });
 
+test("a detector on a ring times every crossing inside its step, also in the step that wraps", () => {
+  // Added in the wave-2 review: a crossing just after the wrap used to be timed one lap early.
+  const r = ringRoad({ length: 100, vehicles: 1, seed: 1 });
+  const lane = r.link.lanes[0];
+  assert.ok(lane);
+  const got: Array<{ time: number; start: number; wrapped: boolean }> = [];
+  lane.observers.push({ position: 0.5, record: (veh, time) => got.push({ time, start: r.sim.time, wrapped: veh.x >= r.length }) });
+  r.sim.run(600);
+  assert.ok(got.length > 20, `only ${got.length} crossings`);
+  assert.ok(got.some((g) => g.wrapped), "no crossing was recorded in a step that wraps");
+  for (const g of got) assert.ok(g.time >= g.start && g.time <= g.start + r.sim.dt, `crossing timed ${g.time} s in the step that starts at ${g.start} s`);
+});
+
 test("bad ring options are refused", () => {
   assert.throws(() => ringRoad({ length: 10 }), RangeError);
   assert.throws(() => ringRoad({ length: 100, vehicles: 50 }), RangeError);

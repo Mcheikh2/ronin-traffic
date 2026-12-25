@@ -23,7 +23,7 @@ export interface SignalController {
   readonly kind: "fixed" | "actuated";
   readonly phases: readonly Phase[];
   state(group: number): SignalState;
-  /** Advance to `time` (s), the time at the end of the coming step. */
+  /** Advance to `time` (s). `Simulation.step()` calls this first, with the time at the start of the step. */
   update(time: number): void;
   /** Index of the phase whose green, amber or all-red is running. */
   readonly currentPhase: number;
