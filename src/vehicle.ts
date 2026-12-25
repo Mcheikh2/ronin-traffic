@@ -12,8 +12,9 @@ export type VehicleKind = "car" | "truck";
 export class Vehicle {
   readonly id: number;
   readonly kind: VehicleKind;
-  readonly driver: DriverParams;
-  readonly laneChange: LaneChangeParams;
+  /** Replaceable between steps (the demo changes parameters live). */
+  driver: DriverParams;
+  laneChange: LaneChangeParams;
   /** Per-vehicle random stream for route choices, so a vehicle's route does not depend on what others do. */
   readonly rng: Rng;
 

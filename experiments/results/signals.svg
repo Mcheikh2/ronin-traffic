@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" font-family="'Fira Sans', 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="signals-title">
+<title id="signals-title">3 x 3 signal grid: fixed-time against actuated control, balanced demand</title>
+<defs><pattern id="signals-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#d4d4d4" stroke-width="1.4"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="22" font-size="15" font-weight="600" fill="#111111">3 x 3 signal grid: fixed-time against actuated control, balanced demand</text>
+<text x="12" y="40" font-size="11.5" fill="#555555">One-way streets, 200 m blocks, 20 % turning at each intersection, urban IDM driver; saturation flow 1585 veh/h measured in the model; 5 seeds, 60 min after 10 min warm-up.</text>
+<clipPath id="signals-p0-clip"><rect x="70" y="82" width="306.67" height="320"/></clipPath>
+<text x="12" y="72" font-size="12.5" font-weight="500" fill="#111111">(a) Mean delay of completed trips</text>
+<line x1="134.9" y1="82" x2="134.9" y2="402" stroke="#e9e9e9"/>
+<line x1="199.81" y1="82" x2="199.81" y2="402" stroke="#e9e9e9"/>
+<line x1="264.71" y1="82" x2="264.71" y2="402" stroke="#e9e9e9"/>
+<line x1="329.61" y1="82" x2="329.61" y2="402" stroke="#e9e9e9"/>
+<line x1="70" y1="341.05" x2="376.67" y2="341.05" stroke="#e9e9e9"/>
+<line x1="70" y1="280.1" x2="376.67" y2="280.1" stroke="#e9e9e9"/>
+<line x1="70" y1="219.14" x2="376.67" y2="219.14" stroke="#e9e9e9"/>
+<line x1="70" y1="158.19" x2="376.67" y2="158.19" stroke="#e9e9e9"/>
+<line x1="70" y1="97.24" x2="376.67" y2="97.24" stroke="#e9e9e9"/>
+<g clip-path="url(#signals-p0-clip)">
+<path d="M118.68 388.82L167.35 385.7L216.03 379.56L264.71 332.55L313.39 200.77L362.06 99.25" fill="none" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M118.68 389.12V388.51M115.68 389.12h6M115.68 388.51h6" stroke="#111" stroke-width="0.9"/>
+<path d="M167.35 386.06V385.34M164.35 386.06h6M164.35 385.34h6" stroke="#111" stroke-width="0.9"/>
+<path d="M216.03 380.38V378.73M213.03 380.38h6M213.03 378.73h6" stroke="#111" stroke-width="0.9"/>
+<path d="M264.71 343.24V321.86M261.71 343.24h6M261.71 321.86h6" stroke="#111" stroke-width="0.9"/>
+<path d="M313.39 212.5V189.05M310.39 212.5h6M310.39 189.05h6" stroke="#111" stroke-width="0.9"/>
+<path d="M362.06 110.57V87.93M359.06 110.57h6M359.06 87.93h6" stroke="#111" stroke-width="0.9"/>
+<circle cx="118.68" cy="388.82" r="3.2" fill="#111"/>
+<circle cx="167.35" cy="385.7" r="3.2" fill="#111"/>
+<circle cx="216.03" cy="379.56" r="3.2" fill="#111"/>
+<circle cx="264.71" cy="332.55" r="3.2" fill="#111"/>
+<circle cx="313.39" cy="200.77" r="3.2" fill="#111"/>
+<circle cx="362.06" cy="99.25" r="3.2" fill="#111"/>
+<path d="M118.68 389.62L167.35 385.14L216.03 370.73L264.71 364.39L313.39 292.06L362.06 183.19" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<path d="M118.68 389.79V389.45M115.68 389.79h6M115.68 389.45h6" stroke="#111" stroke-width="0.9"/>
+<path d="M167.35 385.84V384.43M164.35 385.84h6M164.35 384.43h6" stroke="#111" stroke-width="0.9"/>
+<path d="M216.03 373.05V368.42M213.03 373.05h6M213.03 368.42h6" stroke="#111" stroke-width="0.9"/>
+<path d="M264.71 368.18V360.59M261.71 368.18h6M261.71 360.59h6" stroke="#111" stroke-width="0.9"/>
+<path d="M313.39 302.19V281.93M310.39 302.19h6M310.39 281.93h6" stroke="#111" stroke-width="0.9"/>
+<path d="M362.06 191.89V174.49M359.06 191.89h6M359.06 174.49h6" stroke="#111" stroke-width="0.9"/>
+<rect x="115.48" y="386.42" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="164.15" y="381.94" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="212.83" y="367.53" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="261.51" y="361.19" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="310.19" y="288.86" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="358.86" y="179.99" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<path d="M118.68 394.48L167.35 391.07L216.03 386.26L264.71 372.96L313.39 248.25L362.06 207.85" fill="none" stroke="#7b1413" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M118.68 394.77V394.2M115.68 394.77h6M115.68 394.2h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M167.35 391.4V390.73M164.35 391.4h6M164.35 390.73h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M216.03 386.53V385.98M213.03 386.53h6M213.03 385.98h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M264.71 375.82V370.1M261.71 375.82h6M261.71 370.1h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M313.39 298.05V198.45M310.39 298.05h6M310.39 198.45h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M362.06 276.83V138.86M359.06 276.83h6M359.06 138.86h6" stroke="#7b1413" stroke-width="0.9"/>
+<polygon points="118.68,390.48 122.36,397.04 115,397.04" fill="#7b1413"/>
+<polygon points="167.35,387.07 171.03,393.63 163.67,393.63" fill="#7b1413"/>
+<polygon points="216.03,382.26 219.71,388.82 212.35,388.82" fill="#7b1413"/>
+<polygon points="264.71,368.96 268.39,375.52 261.03,375.52" fill="#7b1413"/>
+<polygon points="313.39,244.25 317.07,250.81 309.71,250.81" fill="#7b1413"/>
+<polygon points="362.06,203.85 365.74,210.41 358.38,210.41" fill="#7b1413"/>
+</g>
+<path d="M70 82V402H376.67" fill="none" stroke="#111111" stroke-width="1"/>
+<line x1="70" y1="402" x2="70" y2="406" stroke="#111111"/>
+<text x="70" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="134.9" y1="402" x2="134.9" y2="406" stroke="#111111"/>
+<text x="134.9" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">200</text>
+<line x1="199.81" y1="402" x2="199.81" y2="406" stroke="#111111"/>
+<text x="199.81" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">400</text>
+<line x1="264.71" y1="402" x2="264.71" y2="406" stroke="#111111"/>
+<text x="264.71" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">600</text>
+<line x1="329.61" y1="402" x2="329.61" y2="406" stroke="#111111"/>
+<text x="329.61" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">800</text>
+<line x1="66" y1="402" x2="70" y2="402" stroke="#111111"/>
+<text x="63" y="405.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="66" y1="341.05" x2="70" y2="341.05" stroke="#111111"/>
+<text x="63" y="344.55" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">200</text>
+<line x1="66" y1="280.1" x2="70" y2="280.1" stroke="#111111"/>
+<text x="63" y="283.6" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">400</text>
+<line x1="66" y1="219.14" x2="70" y2="219.14" stroke="#111111"/>
+<text x="63" y="222.64" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">600</text>
+<line x1="66" y1="158.19" x2="70" y2="158.19" stroke="#111111"/>
+<text x="63" y="161.69" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">800</text>
+<line x1="66" y1="97.24" x2="70" y2="97.24" stroke="#111111"/>
+<text x="63" y="100.74" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">1,000</text>
+<text x="223.33" y="436" font-size="11.5" text-anchor="middle" fill="#111111">Demand per entry (veh/h)</text>
+<text transform="translate(22 242) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#111111">Delay (s/veh)</text>
+<rect x="78" y="88" width="250" height="53" fill="#ffffff" fill-opacity="0.92"/>
+<line x1="82" y1="99" x2="102" y2="99" stroke="#111" stroke-width="1.3"/>
+<circle cx="92" cy="99" r="3" fill="#111"/>
+<text x="108" y="102.5" font-size="10.5" fill="#111111">fixed time, 60 s, equal split</text>
+<line x1="82" y1="114" x2="102" y2="114" stroke="#111" stroke-width="1.3" stroke-dasharray="5 3"/>
+<rect x="89" y="111" width="6" height="6" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="108" y="117.5" font-size="10.5" fill="#111111">fixed time, Webster cycle and split</text>
+<line x1="82" y1="129" x2="102" y2="129" stroke="#7b1413" stroke-width="1.6"/>
+<polygon points="92,125.25 95.45,131.4 88.55,131.4" fill="#7b1413"/>
+<text x="108" y="132.5" font-size="10.5" fill="#111111">actuated (presence detector)</text>
+<clipPath id="signals-p1-clip"><rect x="470.67" y="82" width="306.67" height="320"/></clipPath>
+<text x="412.67" y="72" font-size="12.5" font-weight="500" fill="#111111">(b) Stops per completed trip</text>
+<line x1="535.57" y1="82" x2="535.57" y2="402" stroke="#e9e9e9"/>
+<line x1="600.47" y1="82" x2="600.47" y2="402" stroke="#e9e9e9"/>
+<line x1="665.38" y1="82" x2="665.38" y2="402" stroke="#e9e9e9"/>
+<line x1="730.28" y1="82" x2="730.28" y2="402" stroke="#e9e9e9"/>
+<line x1="470.67" y1="310.57" x2="777.33" y2="310.57" stroke="#e9e9e9"/>
+<line x1="470.67" y1="219.14" x2="777.33" y2="219.14" stroke="#e9e9e9"/>
+<line x1="470.67" y1="127.71" x2="777.33" y2="127.71" stroke="#e9e9e9"/>
+<g clip-path="url(#signals-p1-clip)">
+<path d="M519.34 336.53L568.02 327.62L616.7 308.19L665.38 191.25L714.05 147.98L762.73 148.33" fill="none" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M519.34 337.66V335.4M516.34 337.66h6M516.34 335.4h6" stroke="#111" stroke-width="0.9"/>
+<path d="M568.02 328.86V326.38M565.02 328.86h6M565.02 326.38h6" stroke="#111" stroke-width="0.9"/>
+<path d="M616.7 310.72V305.65M613.7 310.72h6M613.7 305.65h6" stroke="#111" stroke-width="0.9"/>
+<path d="M665.38 201.69V180.81M662.38 201.69h6M662.38 180.81h6" stroke="#111" stroke-width="0.9"/>
+<path d="M714.05 156.55V139.4M711.05 156.55h6M711.05 139.4h6" stroke="#111" stroke-width="0.9"/>
+<path d="M762.73 158.5V138.16M759.73 158.5h6M759.73 138.16h6" stroke="#111" stroke-width="0.9"/>
+<circle cx="519.34" cy="336.53" r="3.2" fill="#111"/>
+<circle cx="568.02" cy="327.62" r="3.2" fill="#111"/>
+<circle cx="616.7" cy="308.19" r="3.2" fill="#111"/>
+<circle cx="665.38" cy="191.25" r="3.2" fill="#111"/>
+<circle cx="714.05" cy="147.98" r="3.2" fill="#111"/>
+<circle cx="762.73" cy="148.33" r="3.2" fill="#111"/>
+<path d="M519.34 305.15L568.02 288.24L616.7 255.25L665.38 289.13L714.05 290.55L762.73 289.47" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<path d="M519.34 306.83V303.47M516.34 306.83h6M516.34 303.47h6" stroke="#111" stroke-width="0.9"/>
+<path d="M568.02 291.77V284.72M565.02 291.77h6M565.02 284.72h6" stroke="#111" stroke-width="0.9"/>
+<path d="M616.7 264.82V245.67M613.7 264.82h6M613.7 245.67h6" stroke="#111" stroke-width="0.9"/>
+<path d="M665.38 295.6V282.66M662.38 295.6h6M662.38 282.66h6" stroke="#111" stroke-width="0.9"/>
+<path d="M714.05 292.05V289.05M711.05 292.05h6M711.05 289.05h6" stroke="#111" stroke-width="0.9"/>
+<path d="M762.73 291.62V287.32M759.73 291.62h6M759.73 287.32h6" stroke="#111" stroke-width="0.9"/>
+<rect x="516.14" y="301.95" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="564.82" y="285.04" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="613.5" y="252.05" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="662.18" y="285.93" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="710.85" y="287.35" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="759.53" y="286.27" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<path d="M519.34 370.3L568.02 345.06L616.7 326.54L665.38 294.96L714.05 203.13L762.73 228.54" fill="none" stroke="#7b1413" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M519.34 372.88V367.73M516.34 372.88h6M516.34 367.73h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M568.02 347.1V343.03M565.02 347.1h6M565.02 343.03h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M616.7 328.02V325.06M613.7 328.02h6M613.7 325.06h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M665.38 301.55V288.37M662.38 301.55h6M662.38 288.37h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M714.05 233.38V172.89M711.05 233.38h6M711.05 172.89h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M762.73 234.86V222.21M759.73 234.86h6M759.73 222.21h6" stroke="#7b1413" stroke-width="0.9"/>
+<polygon points="519.34,366.3 523.02,372.86 515.66,372.86" fill="#7b1413"/>
+<polygon points="568.02,341.06 571.7,347.62 564.34,347.62" fill="#7b1413"/>
+<polygon points="616.7,322.54 620.38,329.1 613.02,329.1" fill="#7b1413"/>
+<polygon points="665.38,290.96 669.06,297.52 661.7,297.52" fill="#7b1413"/>
+<polygon points="714.05,199.13 717.73,205.69 710.37,205.69" fill="#7b1413"/>
+<polygon points="762.73,224.54 766.41,231.1 759.05,231.1" fill="#7b1413"/>
+</g>
+<path d="M470.67 82V402H777.33" fill="none" stroke="#111111" stroke-width="1"/>
+<line x1="470.67" y1="402" x2="470.67" y2="406" stroke="#111111"/>
+<text x="470.67" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="535.57" y1="402" x2="535.57" y2="406" stroke="#111111"/>
+<text x="535.57" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">200</text>
+<line x1="600.47" y1="402" x2="600.47" y2="406" stroke="#111111"/>
+<text x="600.47" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">400</text>
+<line x1="665.38" y1="402" x2="665.38" y2="406" stroke="#111111"/>
+<text x="665.38" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">600</text>
+<line x1="730.28" y1="402" x2="730.28" y2="406" stroke="#111111"/>
+<text x="730.28" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">800</text>
+<line x1="466.67" y1="402" x2="470.67" y2="402" stroke="#111111"/>
+<text x="463.67" y="405.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="466.67" y1="310.57" x2="470.67" y2="310.57" stroke="#111111"/>
+<text x="463.67" y="314.07" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">2</text>
+<line x1="466.67" y1="219.14" x2="470.67" y2="219.14" stroke="#111111"/>
+<text x="463.67" y="222.64" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">4</text>
+<line x1="466.67" y1="127.71" x2="470.67" y2="127.71" stroke="#111111"/>
+<text x="463.67" y="131.21" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">6</text>
+<text x="624" y="436" font-size="11.5" text-anchor="middle" fill="#111111">Demand per entry (veh/h)</text>
+<text transform="translate(422.67 242) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#111111">Stops per vehicle</text>
+<clipPath id="signals-p2-clip"><rect x="871.33" y="82" width="306.67" height="320"/></clipPath>
+<text x="813.33" y="72" font-size="12.5" font-weight="500" fill="#111111">(c) Network throughput</text>
+<line x1="925.42" y1="82" x2="925.42" y2="402" stroke="#e9e9e9"/>
+<line x1="979.5" y1="82" x2="979.5" y2="402" stroke="#e9e9e9"/>
+<line x1="1033.59" y1="82" x2="1033.59" y2="402" stroke="#e9e9e9"/>
+<line x1="1087.68" y1="82" x2="1087.68" y2="402" stroke="#e9e9e9"/>
+<line x1="1141.76" y1="82" x2="1141.76" y2="402" stroke="#e9e9e9"/>
+<line x1="871.33" y1="345.56" x2="1178" y2="345.56" stroke="#e9e9e9"/>
+<line x1="871.33" y1="289.13" x2="1178" y2="289.13" stroke="#e9e9e9"/>
+<line x1="871.33" y1="232.69" x2="1178" y2="232.69" stroke="#e9e9e9"/>
+<line x1="871.33" y1="176.25" x2="1178" y2="176.25" stroke="#e9e9e9"/>
+<line x1="871.33" y1="119.81" x2="1178" y2="119.81" stroke="#e9e9e9"/>
+<g clip-path="url(#signals-p2-clip)">
+<path d="M871.33 402L1178 82" fill="none" stroke="#9a9a9a" stroke-width="0.8" stroke-dasharray="3 3" stroke-linejoin="round"/>
+<path d="M920.01 349.72L968.69 298.98L1017.37 248.93L1066.04 206.7L1114.72 204.48L1163.4 204.83" fill="none" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M920.01 350.67V348.77M917.01 350.67h6M917.01 348.77h6" stroke="#111" stroke-width="0.9"/>
+<path d="M968.69 301.78V296.18M965.69 301.78h6M965.69 296.18h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1017.37 251.7V246.16M1014.37 251.7h6M1014.37 246.16h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1066.04 208.01V205.4M1063.04 208.01h6M1063.04 205.4h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1114.72 205.09V203.87M1111.72 205.09h6M1111.72 203.87h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1163.4 205.79V203.87M1160.4 205.79h6M1160.4 203.87h6" stroke="#111" stroke-width="0.9"/>
+<circle cx="920.01" cy="349.72" r="3.2" fill="#111"/>
+<circle cx="968.69" cy="298.98" r="3.2" fill="#111"/>
+<circle cx="1017.37" cy="248.93" r="3.2" fill="#111"/>
+<circle cx="1066.04" cy="206.7" r="3.2" fill="#111"/>
+<circle cx="1114.72" cy="204.48" r="3.2" fill="#111"/>
+<circle cx="1163.4" cy="204.83" r="3.2" fill="#111"/>
+<path d="M920.01 349.8L968.69 298.86L1017.37 248.66L1066.04 198.8L1114.72 174.46L1163.4 174.56" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<path d="M920.01 350.7V348.9M917.01 350.7h6M917.01 348.9h6" stroke="#111" stroke-width="0.9"/>
+<path d="M968.69 301.57V296.14M965.69 301.57h6M965.69 296.14h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1017.37 251.53V245.79M1014.37 251.53h6M1014.37 245.79h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1066.04 201.54V196.07M1063.04 201.54h6M1063.04 196.07h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1114.72 175.83V173.08M1111.72 175.83h6M1111.72 173.08h6" stroke="#111" stroke-width="0.9"/>
+<path d="M1163.4 175.33V173.78M1160.4 175.33h6M1160.4 173.78h6" stroke="#111" stroke-width="0.9"/>
+<rect x="916.81" y="346.6" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="965.49" y="295.66" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="1014.17" y="245.46" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="1062.84" y="195.6" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="1111.52" y="171.26" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<rect x="1160.2" y="171.36" width="6.4" height="6.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<path d="M920.01 349.82L968.69 298.9L1017.37 249.08L1066.04 198.16L1114.72 233.27L1163.4 250.59" fill="none" stroke="#7b1413" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M920.01 350.67V348.96M917.01 350.67h6M917.01 348.96h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M968.69 301.5V296.3M965.69 301.5h6M965.69 296.3h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M1017.37 251.31V246.85M1014.37 251.31h6M1014.37 246.85h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M1066.04 201.49V194.82M1063.04 201.49h6M1063.04 194.82h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M1114.72 297.72V168.83M1111.72 297.72h6M1111.72 168.83h6" stroke="#7b1413" stroke-width="0.9"/>
+<path d="M1163.4 337V164.18M1160.4 337h6M1160.4 164.18h6" stroke="#7b1413" stroke-width="0.9"/>
+<polygon points="920.01,345.82 923.69,352.38 916.33,352.38" fill="#7b1413"/>
+<polygon points="968.69,294.9 972.37,301.46 965.01,301.46" fill="#7b1413"/>
+<polygon points="1017.37,245.08 1021.05,251.64 1013.69,251.64" fill="#7b1413"/>
+<polygon points="1066.04,194.16 1069.72,200.72 1062.36,200.72" fill="#7b1413"/>
+<polygon points="1114.72,229.27 1118.4,235.83 1111.04,235.83" fill="#7b1413"/>
+<polygon points="1163.4,246.59 1167.08,253.15 1159.72,253.15" fill="#7b1413"/>
+</g>
+<path d="M871.33 82V402H1178" fill="none" stroke="#111111" stroke-width="1"/>
+<line x1="871.33" y1="402" x2="871.33" y2="406" stroke="#111111"/>
+<text x="871.33" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="925.42" y1="402" x2="925.42" y2="406" stroke="#111111"/>
+<text x="925.42" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">1,000</text>
+<line x1="979.5" y1="402" x2="979.5" y2="406" stroke="#111111"/>
+<text x="979.5" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">2,000</text>
+<line x1="1033.59" y1="402" x2="1033.59" y2="406" stroke="#111111"/>
+<text x="1033.59" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">3,000</text>
+<line x1="1087.68" y1="402" x2="1087.68" y2="406" stroke="#111111"/>
+<text x="1087.68" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">4,000</text>
+<line x1="1141.76" y1="402" x2="1141.76" y2="406" stroke="#111111"/>
+<text x="1141.76" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">5,000</text>
+<line x1="867.33" y1="402" x2="871.33" y2="402" stroke="#111111"/>
+<text x="864.33" y="405.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="867.33" y1="345.56" x2="871.33" y2="345.56" stroke="#111111"/>
+<text x="864.33" y="349.06" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">1,000</text>
+<line x1="867.33" y1="289.13" x2="871.33" y2="289.13" stroke="#111111"/>
+<text x="864.33" y="292.63" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">2,000</text>
+<line x1="867.33" y1="232.69" x2="871.33" y2="232.69" stroke="#111111"/>
+<text x="864.33" y="236.19" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">3,000</text>
+<line x1="867.33" y1="176.25" x2="871.33" y2="176.25" stroke="#111111"/>
+<text x="864.33" y="179.75" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">4,000</text>
+<line x1="867.33" y1="119.81" x2="871.33" y2="119.81" stroke="#111111"/>
+<text x="864.33" y="123.31" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">5,000</text>
+<text x="1024.67" y="436" font-size="11.5" text-anchor="middle" fill="#111111">Total demand (veh/h)</text>
+<text transform="translate(823.33 242) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#111111">Vehicles leaving per hour</text>
+<rect x="879.33" y="88" width="154" height="23" fill="#ffffff" fill-opacity="0.92"/>
+<line x1="883.33" y1="99" x2="903.33" y2="99" stroke="#9a9a9a" stroke-width="0.8" stroke-dasharray="3 3"/>
+
+<text x="909.33" y="102.5" font-size="10.5" fill="#111111">throughput = demand</text>
+<text x="12" y="466" font-size="10.5" fill="#555555">Points: mean over seeds; bars: one standard deviation. Trips that had not finished at the end are not in (a) and (b); see the 'in network or waiting' column in docs/RESULTS.md.</text>
+</svg>

@@ -1,0 +1,1879 @@
+{
+ "length": 5000,
+ "lanes": 2,
+ "warm": 600,
+ "measure": 1200,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "cases": [
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 1,
+   "seed": 1,
+   "vehicles": 10,
+   "rate": 66.60000000000001,
+   "meanSpeedKmh": 111.00967008262597
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 1,
+   "seed": 2,
+   "vehicles": 10,
+   "rate": 42,
+   "meanSpeedKmh": 108.7009337959405
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 1,
+   "seed": 3,
+   "vehicles": 10,
+   "rate": 48,
+   "meanSpeedKmh": 108.2438627332308
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 2,
+   "seed": 1,
+   "vehicles": 20,
+   "rate": 221.4,
+   "meanSpeedKmh": 106.90404830578515
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 2,
+   "seed": 2,
+   "vehicles": 20,
+   "rate": 184.8,
+   "meanSpeedKmh": 109.41004580270756
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 2,
+   "seed": 3,
+   "vehicles": 20,
+   "rate": 214.79999999999998,
+   "meanSpeedKmh": 103.08930505031293
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 4,
+   "seed": 1,
+   "vehicles": 40,
+   "rate": 758.4000000000001,
+   "meanSpeedKmh": 105.9808885055417
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 4,
+   "seed": 2,
+   "vehicles": 40,
+   "rate": 633,
+   "meanSpeedKmh": 103.82721831554832
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 4,
+   "seed": 3,
+   "vehicles": 40,
+   "rate": 570.6,
+   "meanSpeedKmh": 101.28470054866364
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 6,
+   "seed": 1,
+   "vehicles": 60,
+   "rate": 1264.2,
+   "meanSpeedKmh": 98.56787557409196
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 6,
+   "seed": 2,
+   "vehicles": 60,
+   "rate": 940.8000000000001,
+   "meanSpeedKmh": 93.53756734320353
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 6,
+   "seed": 3,
+   "vehicles": 60,
+   "rate": 838.8000000000001,
+   "meanSpeedKmh": 98.96125137845192
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 8,
+   "seed": 1,
+   "vehicles": 80,
+   "rate": 1515.6000000000001,
+   "meanSpeedKmh": 90.54888526671444
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 8,
+   "seed": 2,
+   "vehicles": 80,
+   "rate": 1369.2,
+   "meanSpeedKmh": 91.74986628852213
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 8,
+   "seed": 3,
+   "vehicles": 80,
+   "rate": 1117.8000000000002,
+   "meanSpeedKmh": 95.40429431533492
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 10,
+   "seed": 1,
+   "vehicles": 100,
+   "rate": 1855.8000000000002,
+   "meanSpeedKmh": 90.4728379034879
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 10,
+   "seed": 2,
+   "vehicles": 100,
+   "rate": 1752,
+   "meanSpeedKmh": 89.55126070205729
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 10,
+   "seed": 3,
+   "vehicles": 100,
+   "rate": 1150.8000000000002,
+   "meanSpeedKmh": 89.04899954390591
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 12,
+   "seed": 1,
+   "vehicles": 120,
+   "rate": 1887.6000000000001,
+   "meanSpeedKmh": 86.68556150747033
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 12,
+   "seed": 2,
+   "vehicles": 120,
+   "rate": 1039.2,
+   "meanSpeedKmh": 82.0136771693627
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 12,
+   "seed": 3,
+   "vehicles": 120,
+   "rate": 1570.8000000000002,
+   "meanSpeedKmh": 88.18771602925561
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 14,
+   "seed": 1,
+   "vehicles": 140,
+   "rate": 1850.3999999999999,
+   "meanSpeedKmh": 83.45984350700309
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 14,
+   "seed": 2,
+   "vehicles": 140,
+   "rate": 1012.1999999999999,
+   "meanSpeedKmh": 78.0429553393628
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 14,
+   "seed": 3,
+   "vehicles": 140,
+   "rate": 1854.6000000000001,
+   "meanSpeedKmh": 86.39437379224997
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 16,
+   "seed": 1,
+   "vehicles": 160,
+   "rate": 1366.2,
+   "meanSpeedKmh": 78.47938167178559
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 16,
+   "seed": 2,
+   "vehicles": 160,
+   "rate": 1078.2,
+   "meanSpeedKmh": 76.67345833667859
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 16,
+   "seed": 3,
+   "vehicles": 160,
+   "rate": 1501.8000000000002,
+   "meanSpeedKmh": 80.74365264859777
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 18,
+   "seed": 1,
+   "vehicles": 180,
+   "rate": 1244.4,
+   "meanSpeedKmh": 77.55272575897496
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 18,
+   "seed": 2,
+   "vehicles": 180,
+   "rate": 1123.2,
+   "meanSpeedKmh": 75.75717752526091
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 18,
+   "seed": 3,
+   "vehicles": 180,
+   "rate": 1483.2,
+   "meanSpeedKmh": 79.59049588673653
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 20,
+   "seed": 1,
+   "vehicles": 200,
+   "rate": 1042.8000000000002,
+   "meanSpeedKmh": 75.0105083125123
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 20,
+   "seed": 2,
+   "vehicles": 200,
+   "rate": 1173.6000000000001,
+   "meanSpeedKmh": 75.1813957421779
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 20,
+   "seed": 3,
+   "vehicles": 200,
+   "rate": 1114.2,
+   "meanSpeedKmh": 74.67477971916745
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 22,
+   "seed": 1,
+   "vehicles": 220,
+   "rate": 1097.4,
+   "meanSpeedKmh": 74.58284026008563
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 22,
+   "seed": 2,
+   "vehicles": 220,
+   "rate": 1057.2,
+   "meanSpeedKmh": 74.63392088371485
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 22,
+   "seed": 3,
+   "vehicles": 220,
+   "rate": 963,
+   "meanSpeedKmh": 74.92416424714746
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 25,
+   "seed": 1,
+   "vehicles": 250,
+   "rate": 814.1999999999999,
+   "meanSpeedKmh": 73.05811938434533
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 25,
+   "seed": 2,
+   "vehicles": 250,
+   "rate": 1029,
+   "meanSpeedKmh": 73.35143250506219
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 25,
+   "seed": 3,
+   "vehicles": 250,
+   "rate": 901.8000000000001,
+   "meanSpeedKmh": 73.17468645206932
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 28,
+   "seed": 1,
+   "vehicles": 280,
+   "rate": 522.6,
+   "meanSpeedKmh": 69.19946094540337
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 28,
+   "seed": 2,
+   "vehicles": 280,
+   "rate": 520.2,
+   "meanSpeedKmh": 70.82445430025045
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 28,
+   "seed": 3,
+   "vehicles": 280,
+   "rate": 339.6,
+   "meanSpeedKmh": 70.64526000338037
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 32,
+   "seed": 1,
+   "vehicles": 320,
+   "rate": 105,
+   "meanSpeedKmh": 62.860831063023674
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 32,
+   "seed": 2,
+   "vehicles": 320,
+   "rate": 144.60000000000002,
+   "meanSpeedKmh": 63.26171307854384
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 32,
+   "seed": 3,
+   "vehicles": 320,
+   "rate": 120.60000000000001,
+   "meanSpeedKmh": 63.34142427187097
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 36,
+   "seed": 1,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.17011611820108
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 36,
+   "seed": 2,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.967195514715
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 36,
+   "seed": 3,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.51073271819424
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 40,
+   "seed": 1,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 49.45164583568643
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 40,
+   "seed": 2,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.62820704092592
+  },
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "density": 40,
+   "seed": 3,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.20805145918495
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 1,
+   "seed": 1,
+   "vehicles": 10,
+   "rate": 21.6,
+   "meanSpeedKmh": 111.74856943876341
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 1,
+   "seed": 2,
+   "vehicles": 10,
+   "rate": 27,
+   "meanSpeedKmh": 109.19121796186536
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 1,
+   "seed": 3,
+   "vehicles": 10,
+   "rate": 15.600000000000001,
+   "meanSpeedKmh": 108.7864385351096
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 2,
+   "seed": 1,
+   "vehicles": 20,
+   "rate": 87.60000000000001,
+   "meanSpeedKmh": 108.59932388340579
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 2,
+   "seed": 2,
+   "vehicles": 20,
+   "rate": 78,
+   "meanSpeedKmh": 110.60173628837956
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 2,
+   "seed": 3,
+   "vehicles": 20,
+   "rate": 88.2,
+   "meanSpeedKmh": 105.01433411740398
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 4,
+   "seed": 1,
+   "vehicles": 40,
+   "rate": 268.20000000000005,
+   "meanSpeedKmh": 108.21158911792755
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 4,
+   "seed": 2,
+   "vehicles": 40,
+   "rate": 274.8,
+   "meanSpeedKmh": 107.2093558821486
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 4,
+   "seed": 3,
+   "vehicles": 40,
+   "rate": 244.79999999999998,
+   "meanSpeedKmh": 103.95860154658328
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 6,
+   "seed": 1,
+   "vehicles": 60,
+   "rate": 486.59999999999997,
+   "meanSpeedKmh": 101.7135240500791
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 6,
+   "seed": 2,
+   "vehicles": 60,
+   "rate": 485.40000000000003,
+   "meanSpeedKmh": 100.979871691436
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 6,
+   "seed": 3,
+   "vehicles": 60,
+   "rate": 392.40000000000003,
+   "meanSpeedKmh": 102.41429019382606
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 8,
+   "seed": 1,
+   "vehicles": 80,
+   "rate": 633.6,
+   "meanSpeedKmh": 95.87556210045413
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 8,
+   "seed": 2,
+   "vehicles": 80,
+   "rate": 558.6,
+   "meanSpeedKmh": 94.61227972525576
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 8,
+   "seed": 3,
+   "vehicles": 80,
+   "rate": 421.8,
+   "meanSpeedKmh": 97.27681889811836
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 10,
+   "seed": 1,
+   "vehicles": 100,
+   "rate": 589.2,
+   "meanSpeedKmh": 93.64403226078467
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 10,
+   "seed": 2,
+   "vehicles": 100,
+   "rate": 583.8000000000001,
+   "meanSpeedKmh": 92.63799534056405
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 10,
+   "seed": 3,
+   "vehicles": 100,
+   "rate": 478.8,
+   "meanSpeedKmh": 93.20498469128181
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 12,
+   "seed": 1,
+   "vehicles": 120,
+   "rate": 639.6,
+   "meanSpeedKmh": 88.26548109387579
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 12,
+   "seed": 2,
+   "vehicles": 120,
+   "rate": 585.6,
+   "meanSpeedKmh": 87.48626026067026
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 12,
+   "seed": 3,
+   "vehicles": 120,
+   "rate": 655.2,
+   "meanSpeedKmh": 89.49892893403391
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 14,
+   "seed": 1,
+   "vehicles": 140,
+   "rate": 675.6,
+   "meanSpeedKmh": 84.67873239458982
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 14,
+   "seed": 2,
+   "vehicles": 140,
+   "rate": 529.8000000000001,
+   "meanSpeedKmh": 86.22795724624396
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 14,
+   "seed": 3,
+   "vehicles": 140,
+   "rate": 588,
+   "meanSpeedKmh": 86.69002279551817
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 16,
+   "seed": 1,
+   "vehicles": 160,
+   "rate": 547.8000000000001,
+   "meanSpeedKmh": 82.09748456505791
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 16,
+   "seed": 2,
+   "vehicles": 160,
+   "rate": 549.6,
+   "meanSpeedKmh": 79.36517779181865
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 16,
+   "seed": 3,
+   "vehicles": 160,
+   "rate": 571.2,
+   "meanSpeedKmh": 83.14884160506764
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 18,
+   "seed": 1,
+   "vehicles": 180,
+   "rate": 600,
+   "meanSpeedKmh": 80.47365715221339
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 18,
+   "seed": 2,
+   "vehicles": 180,
+   "rate": 581.4000000000001,
+   "meanSpeedKmh": 77.80372623116206
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 18,
+   "seed": 3,
+   "vehicles": 180,
+   "rate": 562.8000000000001,
+   "meanSpeedKmh": 83.3533598210649
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 20,
+   "seed": 1,
+   "vehicles": 200,
+   "rate": 485.40000000000003,
+   "meanSpeedKmh": 78.65567218004496
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 20,
+   "seed": 2,
+   "vehicles": 200,
+   "rate": 335.40000000000003,
+   "meanSpeedKmh": 77.95696581429682
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 20,
+   "seed": 3,
+   "vehicles": 200,
+   "rate": 487.20000000000005,
+   "meanSpeedKmh": 79.36706794618735
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 22,
+   "seed": 1,
+   "vehicles": 220,
+   "rate": 556.2,
+   "meanSpeedKmh": 77.54117065191204
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 22,
+   "seed": 2,
+   "vehicles": 220,
+   "rate": 466.8,
+   "meanSpeedKmh": 74.9511578478969
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 22,
+   "seed": 3,
+   "vehicles": 220,
+   "rate": 432.59999999999997,
+   "meanSpeedKmh": 77.50821540699293
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 25,
+   "seed": 1,
+   "vehicles": 250,
+   "rate": 381,
+   "meanSpeedKmh": 74.5904885992083
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 25,
+   "seed": 2,
+   "vehicles": 250,
+   "rate": 276,
+   "meanSpeedKmh": 73.4957663630309
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 25,
+   "seed": 3,
+   "vehicles": 250,
+   "rate": 440.40000000000003,
+   "meanSpeedKmh": 75.25402862610044
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 28,
+   "seed": 1,
+   "vehicles": 280,
+   "rate": 293.40000000000003,
+   "meanSpeedKmh": 69.8193000758719
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 28,
+   "seed": 2,
+   "vehicles": 280,
+   "rate": 236.4,
+   "meanSpeedKmh": 70.81129154963135
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 28,
+   "seed": 3,
+   "vehicles": 280,
+   "rate": 334.20000000000005,
+   "meanSpeedKmh": 70.30758857486464
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 32,
+   "seed": 1,
+   "vehicles": 320,
+   "rate": 6,
+   "meanSpeedKmh": 62.63541682371144
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 32,
+   "seed": 2,
+   "vehicles": 320,
+   "rate": 21,
+   "meanSpeedKmh": 62.97585254598716
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 32,
+   "seed": 3,
+   "vehicles": 320,
+   "rate": 46.800000000000004,
+   "meanSpeedKmh": 63.11103261941439
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 36,
+   "seed": 1,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.17011611820108
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 36,
+   "seed": 2,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.967195514715
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 36,
+   "seed": 3,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.51073271819424
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 40,
+   "seed": 1,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 49.45164583568643
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 40,
+   "seed": 2,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.62820704092592
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "density": 40,
+   "seed": 3,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.20805145918495
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 1,
+   "seed": 1,
+   "vehicles": 10,
+   "rate": 60,
+   "meanSpeedKmh": 110.6933608484967
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 1,
+   "seed": 2,
+   "vehicles": 10,
+   "rate": 49.199999999999996,
+   "meanSpeedKmh": 108.70642028748794
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 1,
+   "seed": 3,
+   "vehicles": 10,
+   "rate": 47.400000000000006,
+   "meanSpeedKmh": 108.24642020318699
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 2,
+   "seed": 1,
+   "vehicles": 20,
+   "rate": 231.60000000000002,
+   "meanSpeedKmh": 107.46409593165686
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 2,
+   "seed": 2,
+   "vehicles": 20,
+   "rate": 188.4,
+   "meanSpeedKmh": 109.61762394464988
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 2,
+   "seed": 3,
+   "vehicles": 20,
+   "rate": 204.60000000000002,
+   "meanSpeedKmh": 102.95503111661473
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 4,
+   "seed": 1,
+   "vehicles": 40,
+   "rate": 840.6,
+   "meanSpeedKmh": 106.31618503519236
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 4,
+   "seed": 2,
+   "vehicles": 40,
+   "rate": 558.6,
+   "meanSpeedKmh": 100.22713458217585
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 4,
+   "seed": 3,
+   "vehicles": 40,
+   "rate": 634.8000000000001,
+   "meanSpeedKmh": 101.46517351532486
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 6,
+   "seed": 1,
+   "vehicles": 60,
+   "rate": 1327.8000000000002,
+   "meanSpeedKmh": 99.68165728154533
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 6,
+   "seed": 2,
+   "vehicles": 60,
+   "rate": 892.8000000000001,
+   "meanSpeedKmh": 93.38461314369812
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 6,
+   "seed": 3,
+   "vehicles": 60,
+   "rate": 883.8000000000001,
+   "meanSpeedKmh": 99.36465961968369
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 8,
+   "seed": 1,
+   "vehicles": 80,
+   "rate": 1345.8000000000002,
+   "meanSpeedKmh": 89.51375952203153
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 8,
+   "seed": 2,
+   "vehicles": 80,
+   "rate": 1438.8000000000002,
+   "meanSpeedKmh": 92.28229614414695
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 8,
+   "seed": 3,
+   "vehicles": 80,
+   "rate": 1134,
+   "meanSpeedKmh": 95.1099793373335
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 10,
+   "seed": 1,
+   "vehicles": 100,
+   "rate": 1266.6000000000001,
+   "meanSpeedKmh": 86.78141108432068
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 10,
+   "seed": 2,
+   "vehicles": 100,
+   "rate": 1350.6000000000001,
+   "meanSpeedKmh": 87.15086231718712
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 10,
+   "seed": 3,
+   "vehicles": 100,
+   "rate": 1279.2,
+   "meanSpeedKmh": 91.34996021583103
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 12,
+   "seed": 1,
+   "vehicles": 120,
+   "rate": 1539,
+   "meanSpeedKmh": 84.69867980652634
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 12,
+   "seed": 2,
+   "vehicles": 120,
+   "rate": 1347,
+   "meanSpeedKmh": 83.10420239908167
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 12,
+   "seed": 3,
+   "vehicles": 120,
+   "rate": 1413,
+   "meanSpeedKmh": 85.99938887914267
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 14,
+   "seed": 1,
+   "vehicles": 140,
+   "rate": 1561.2,
+   "meanSpeedKmh": 81.97197839978335
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 14,
+   "seed": 2,
+   "vehicles": 140,
+   "rate": 1262.4,
+   "meanSpeedKmh": 80.23631326639996
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 14,
+   "seed": 3,
+   "vehicles": 140,
+   "rate": 1440.6000000000001,
+   "meanSpeedKmh": 84.42256673955815
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 16,
+   "seed": 1,
+   "vehicles": 160,
+   "rate": 1327.8000000000002,
+   "meanSpeedKmh": 79.99970810741327
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 16,
+   "seed": 2,
+   "vehicles": 160,
+   "rate": 1099.8000000000002,
+   "meanSpeedKmh": 77.10138589138387
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 16,
+   "seed": 3,
+   "vehicles": 160,
+   "rate": 1467,
+   "meanSpeedKmh": 80.68936233506514
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 18,
+   "seed": 1,
+   "vehicles": 180,
+   "rate": 1250.4,
+   "meanSpeedKmh": 78.77083870973611
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 18,
+   "seed": 2,
+   "vehicles": 180,
+   "rate": 1144.2,
+   "meanSpeedKmh": 76.35673567730494
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 18,
+   "seed": 3,
+   "vehicles": 180,
+   "rate": 1567.8000000000002,
+   "meanSpeedKmh": 80.08108127255717
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 20,
+   "seed": 1,
+   "vehicles": 200,
+   "rate": 968.4000000000001,
+   "meanSpeedKmh": 73.00990237704518
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 20,
+   "seed": 2,
+   "vehicles": 200,
+   "rate": 1220.4,
+   "meanSpeedKmh": 75.5418004934011
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 20,
+   "seed": 3,
+   "vehicles": 200,
+   "rate": 976.1999999999999,
+   "meanSpeedKmh": 74.49266283918122
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 22,
+   "seed": 1,
+   "vehicles": 220,
+   "rate": 1111.2,
+   "meanSpeedKmh": 74.460929025148
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 22,
+   "seed": 2,
+   "vehicles": 220,
+   "rate": 1009.1999999999999,
+   "meanSpeedKmh": 74.45322752145618
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 22,
+   "seed": 3,
+   "vehicles": 220,
+   "rate": 1217.4,
+   "meanSpeedKmh": 76.20084028153629
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 25,
+   "seed": 1,
+   "vehicles": 250,
+   "rate": 794.4000000000001,
+   "meanSpeedKmh": 72.24870441946881
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 25,
+   "seed": 2,
+   "vehicles": 250,
+   "rate": 849.6,
+   "meanSpeedKmh": 74.0168745430906
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 25,
+   "seed": 3,
+   "vehicles": 250,
+   "rate": 763.2,
+   "meanSpeedKmh": 74.24410701967575
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 28,
+   "seed": 1,
+   "vehicles": 280,
+   "rate": 355.8,
+   "meanSpeedKmh": 70.43723980767066
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 28,
+   "seed": 2,
+   "vehicles": 280,
+   "rate": 513.6,
+   "meanSpeedKmh": 70.15502147830964
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 28,
+   "seed": 3,
+   "vehicles": 280,
+   "rate": 470.40000000000003,
+   "meanSpeedKmh": 70.4349491026749
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 32,
+   "seed": 1,
+   "vehicles": 320,
+   "rate": 106.2,
+   "meanSpeedKmh": 62.87558984967318
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 32,
+   "seed": 2,
+   "vehicles": 320,
+   "rate": 125.39999999999999,
+   "meanSpeedKmh": 63.309218460877716
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 32,
+   "seed": 3,
+   "vehicles": 320,
+   "rate": 118.2,
+   "meanSpeedKmh": 63.34693046222293
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 36,
+   "seed": 1,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.17011611820108
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 36,
+   "seed": 2,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.967195514715
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 36,
+   "seed": 3,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.51073271819424
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 40,
+   "seed": 1,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 49.45164583568643
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 40,
+   "seed": 2,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.62820704092592
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "density": 40,
+   "seed": 3,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.20805145918495
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 1,
+   "seed": 1,
+   "vehicles": 10,
+   "rate": 21.6,
+   "meanSpeedKmh": 111.74715483295324
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 1,
+   "seed": 2,
+   "vehicles": 10,
+   "rate": 27,
+   "meanSpeedKmh": 109.1912080563122
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 1,
+   "seed": 3,
+   "vehicles": 10,
+   "rate": 15.600000000000001,
+   "meanSpeedKmh": 108.7864385351096
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 2,
+   "seed": 1,
+   "vehicles": 20,
+   "rate": 87.60000000000001,
+   "meanSpeedKmh": 108.59939979091159
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 2,
+   "seed": 2,
+   "vehicles": 20,
+   "rate": 78,
+   "meanSpeedKmh": 110.60145090486643
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 2,
+   "seed": 3,
+   "vehicles": 20,
+   "rate": 88.2,
+   "meanSpeedKmh": 105.01433411740398
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 4,
+   "seed": 1,
+   "vehicles": 40,
+   "rate": 265.8,
+   "meanSpeedKmh": 108.21130784325723
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 4,
+   "seed": 2,
+   "vehicles": 40,
+   "rate": 289.20000000000005,
+   "meanSpeedKmh": 107.02817416706239
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 4,
+   "seed": 3,
+   "vehicles": 40,
+   "rate": 265.20000000000005,
+   "meanSpeedKmh": 104.35328829191432
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 6,
+   "seed": 1,
+   "vehicles": 60,
+   "rate": 475.20000000000005,
+   "meanSpeedKmh": 102.2774347865972
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 6,
+   "seed": 2,
+   "vehicles": 60,
+   "rate": 487.20000000000005,
+   "meanSpeedKmh": 101.29434798568535
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 6,
+   "seed": 3,
+   "vehicles": 60,
+   "rate": 367.8,
+   "meanSpeedKmh": 101.64050726549088
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 8,
+   "seed": 1,
+   "vehicles": 80,
+   "rate": 514.2,
+   "meanSpeedKmh": 94.44234871705606
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 8,
+   "seed": 2,
+   "vehicles": 80,
+   "rate": 573.6,
+   "meanSpeedKmh": 97.12507722734578
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 8,
+   "seed": 3,
+   "vehicles": 80,
+   "rate": 408,
+   "meanSpeedKmh": 97.35226260265503
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 10,
+   "seed": 1,
+   "vehicles": 100,
+   "rate": 605.4000000000001,
+   "meanSpeedKmh": 94.28517840892292
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 10,
+   "seed": 2,
+   "vehicles": 100,
+   "rate": 610.8000000000001,
+   "meanSpeedKmh": 93.00091340389069
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 10,
+   "seed": 3,
+   "vehicles": 100,
+   "rate": 487.20000000000005,
+   "meanSpeedKmh": 92.79916265587012
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 12,
+   "seed": 1,
+   "vehicles": 120,
+   "rate": 661.8000000000001,
+   "meanSpeedKmh": 88.34142304955733
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 12,
+   "seed": 2,
+   "vehicles": 120,
+   "rate": 563.4000000000001,
+   "meanSpeedKmh": 87.30621939301633
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 12,
+   "seed": 3,
+   "vehicles": 120,
+   "rate": 599.4000000000001,
+   "meanSpeedKmh": 90.36636546821072
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 14,
+   "seed": 1,
+   "vehicles": 140,
+   "rate": 661.8000000000001,
+   "meanSpeedKmh": 85.47032160227593
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 14,
+   "seed": 2,
+   "vehicles": 140,
+   "rate": 480,
+   "meanSpeedKmh": 86.41187800649018
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 14,
+   "seed": 3,
+   "vehicles": 140,
+   "rate": 568.2,
+   "meanSpeedKmh": 86.76830855085159
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 16,
+   "seed": 1,
+   "vehicles": 160,
+   "rate": 651,
+   "meanSpeedKmh": 83.40134301503686
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 16,
+   "seed": 2,
+   "vehicles": 160,
+   "rate": 484.20000000000005,
+   "meanSpeedKmh": 83.42968347298323
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 16,
+   "seed": 3,
+   "vehicles": 160,
+   "rate": 529.2,
+   "meanSpeedKmh": 83.54147518821277
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 18,
+   "seed": 1,
+   "vehicles": 180,
+   "rate": 537.6,
+   "meanSpeedKmh": 81.29666487136487
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 18,
+   "seed": 2,
+   "vehicles": 180,
+   "rate": 496.8,
+   "meanSpeedKmh": 75.57073903436195
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 18,
+   "seed": 3,
+   "vehicles": 180,
+   "rate": 698.4000000000001,
+   "meanSpeedKmh": 81.7313984590156
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 20,
+   "seed": 1,
+   "vehicles": 200,
+   "rate": 545.4000000000001,
+   "meanSpeedKmh": 77.68292320131967
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 20,
+   "seed": 2,
+   "vehicles": 200,
+   "rate": 285.6,
+   "meanSpeedKmh": 79.38795544457787
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 20,
+   "seed": 3,
+   "vehicles": 200,
+   "rate": 445.8,
+   "meanSpeedKmh": 78.82286291469076
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 22,
+   "seed": 1,
+   "vehicles": 220,
+   "rate": 538.2,
+   "meanSpeedKmh": 77.78569117632397
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 22,
+   "seed": 2,
+   "vehicles": 220,
+   "rate": 466.8,
+   "meanSpeedKmh": 74.95104980175348
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 22,
+   "seed": 3,
+   "vehicles": 220,
+   "rate": 376.8,
+   "meanSpeedKmh": 77.15097827643467
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 25,
+   "seed": 1,
+   "vehicles": 250,
+   "rate": 415.20000000000005,
+   "meanSpeedKmh": 72.6487464072769
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 25,
+   "seed": 2,
+   "vehicles": 250,
+   "rate": 297.6,
+   "meanSpeedKmh": 73.37585221143092
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 25,
+   "seed": 3,
+   "vehicles": 250,
+   "rate": 433.8,
+   "meanSpeedKmh": 75.40644670472471
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 28,
+   "seed": 1,
+   "vehicles": 280,
+   "rate": 293.40000000000003,
+   "meanSpeedKmh": 69.8193000758719
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 28,
+   "seed": 2,
+   "vehicles": 280,
+   "rate": 236.4,
+   "meanSpeedKmh": 70.81133966979228
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 28,
+   "seed": 3,
+   "vehicles": 280,
+   "rate": 334.20000000000005,
+   "meanSpeedKmh": 70.30758857486464
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 32,
+   "seed": 1,
+   "vehicles": 320,
+   "rate": 6,
+   "meanSpeedKmh": 62.63541682371144
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 32,
+   "seed": 2,
+   "vehicles": 320,
+   "rate": 21,
+   "meanSpeedKmh": 62.97585254598716
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 32,
+   "seed": 3,
+   "vehicles": 320,
+   "rate": 46.800000000000004,
+   "meanSpeedKmh": 63.11103261941439
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 36,
+   "seed": 1,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.17011611820108
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 36,
+   "seed": 2,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.967195514715
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 36,
+   "seed": 3,
+   "vehicles": 360,
+   "rate": 0,
+   "meanSpeedKmh": 56.51073271819424
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 40,
+   "seed": 1,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 49.45164583568643
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 40,
+   "seed": 2,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.62820704092592
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "density": 40,
+   "seed": 3,
+   "vehicles": 400,
+   "rate": 0,
+   "meanSpeedKmh": 50.20805145918495
+  }
+ ],
+ "peaks": [
+  {
+   "politeness": 0,
+   "cooldown": 0,
+   "peak": 1586.2,
+   "at": 10,
+   "at30": 460.8
+  },
+  {
+   "politeness": 1,
+   "cooldown": 0,
+   "peak": 626.8000000000001,
+   "at": 12,
+   "at30": 288.00000000000006
+  },
+  {
+   "politeness": 0,
+   "cooldown": 3,
+   "peak": 1433,
+   "at": 12,
+   "at30": 446.6000000000001
+  },
+  {
+   "politeness": 1,
+   "cooldown": 3,
+   "peak": 608.2000000000002,
+   "at": 12,
+   "at30": 288.00000000000006
+  }
+ ]
+}

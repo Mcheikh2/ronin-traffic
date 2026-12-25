@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronin Traffic: browser benchmark</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="module" src="/dist/demo/bench.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="title-block">
+    <p class="kicker">Ronin Traffic <span class="sep">/</span> experiment E02 <span class="sep">/</span> browser benchmark</p>
+    <h1>Simulation step and plan-view drawing, timed in this browser</h1>
+  </div>
+  <nav class="pages" aria-label="Pages">
+    <a href="/">Simulation</a>
+    <a href="/results">Measured results</a>
+  </nav>
+</header>
+<main class="report bench">
+  <p class="lead">Rings of 1 lane (IDM) and 3 lanes (IDM with MOBIL) at several vehicle counts. For each case the page times the simulation step in batches, then runs animation frames of one step plus one drawing of the plan view below. Keep this tab in front while it runs; the numbers appear at the end. <code>npm run bench:browser</code> runs it in headless Chrome and writes the results into docs/RESULTS.md.</p>
+  <p>Status: <span id="status">starting</span></p>
+  <canvas id="plan" class="bench-plan" aria-label="Plan view drawn during the benchmark"></canvas>
+  <pre id="out" class="bench-out"></pre>
+</main>
+</body>
+</html>

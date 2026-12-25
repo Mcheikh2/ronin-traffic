@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronin Traffic: microscopic traffic simulation</title>
+<meta name="description" content="Live IDM car-following and MOBIL lane-changing simulation: ring road, on-ramp merge and a signalised grid.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="module" src="/dist/demo/app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="title-block">
+    <p class="kicker">Ronin Traffic <span class="sep">/</span> experiment E02 <span class="sep">/</span> live simulation</p>
+    <h1>Car following, lane changing and signals, vehicle by vehicle</h1>
+  </div>
+  <dl class="meta">
+    <div><dt>Models</dt><dd>IDM, MOBIL</dd></div>
+    <div><dt>Time step</dt><dd>0.25 s</dd></div>
+    <div><dt>Seed</dt><dd id="meta-seed">1</dd></div>
+    <div><dt>Simulated</dt><dd id="meta-time">00:00:00</dd></div>
+  </dl>
+  <nav class="pages" aria-label="Pages">
+    <a href="/" aria-current="page">Simulation</a>
+    <a href="/results">Measured results</a>
+  </nav>
+</header>
+
+<div class="bar">
+  <div class="tabs" role="tablist" aria-label="Scenario">
+    <button type="button" role="tab" data-scenario="ring" aria-selected="true"><span class="num">1</span>Ring road</button>
+    <button type="button" role="tab" data-scenario="onramp" aria-selected="false"><span class="num">2</span>On-ramp merge</button>
+    <button type="button" role="tab" data-scenario="grid" aria-selected="false"><span class="num">3</span>Signal grid</button>
+  </div>
+  <div class="run" aria-label="Run controls">
+    <button type="button" id="play" aria-pressed="false">Pause</button>
+    <button type="button" id="step" title="One step of 0.25 s (key: .)">Step</button>
+    <button type="button" id="reset" title="Rebuild with the same seed (key: r)">Reset</button>
+    <button type="button" id="brake" title="A vehicle brakes at 6 m/s² for 4 s">Brake one vehicle</button>
+    <label class="speed">Speed <select id="speed"></select></label>
+  </div>
+</div>
+
+<main class="sheet">
+  <aside class="params" id="params" aria-label="Parameters"></aside>
+
+  <section class="fig fig-plan" aria-labelledby="fig1-title">
+    <h2 id="fig1-title"><span class="fignum">Figure 1</span>Plan view</h2>
+    <canvas id="plan" role="img" aria-label="Plan view of the road network with one tick per vehicle"></canvas>
+    <div class="legend">
+      <span class="legend-label">Speed (km/h)</span>
+      <canvas id="legend" aria-hidden="true"></canvas>
+      <span class="legend-note" id="legend-note"></span>
+    </div>
+    <p class="caption"><span class="fignum">Figure 1.</span> <span id="caption-plan"></span></p>
+  </section>
+
+  <section class="side">
+    <figure class="fig">
+      <h2><span class="fignum">Figure 2</span><span id="fig2-title">Time-space diagram</span></h2>
+      <canvas id="fig2" role="img" aria-label="Second live chart"></canvas>
+      <figcaption class="caption" id="caption-2"></figcaption>
+    </figure>
+    <figure class="fig">
+      <h2><span class="fignum">Figure 3</span><span id="fig3-title">Flow against density</span></h2>
+      <canvas id="fig3" role="img" aria-label="Third live chart"></canvas>
+      <figcaption class="caption" id="caption-3"></figcaption>
+    </figure>
+    <section class="measure">
+      <h2><span class="fignum">Table 1</span>Measurements</h2>
+      <table><tbody id="measure-body"></tbody></table>
+    </section>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>Car following: Intelligent Driver Model, Treiber, Hennecke &amp; Helbing, <i>Physical Review E</i> 62, 1805 (2000). Lane changing: MOBIL, Kesting, Treiber &amp; Helbing, <i>Transportation Research Record</i> 1999, 86-94 (2007). Simulation runs in this page; nothing is sent anywhere. Apache-2.0.</p>
+  <p class="keys">Keys: space run or pause, <kbd>.</kbd> one step, <kbd>r</kbd> reset. The address bar holds every parameter, so a link reproduces this run.</p>
+</footer>
+<noscript><p class="noscript">The simulation needs JavaScript.</p></noscript>
+</body>
+</html>

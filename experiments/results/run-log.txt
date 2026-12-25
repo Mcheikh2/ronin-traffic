@@ -1,0 +1,228 @@
+[   0.1 s] Ronin Traffic experiments
+[   0.1 s] machine: AMD Ryzen 9 7900X 12-Core Processor, 24 logical cores, 63 GiB, Windows_NT 10.0.26300 (x64), Node v24.21.0; commit 3415a3f (with uncommitted changes)
+[   0.1 s] == growth: Linear stability: growth of a tiny perturbation
+[   0.1 s]   dt 0.25  15 veh/km  predicted -8.362e-3 /s  measured -8.387e-3 /s  ratio 1.003
+[   0.1 s]   dt 0.25  20 veh/km  predicted -1.704e-3 /s  measured -1.619e-3 /s  ratio 0.950
+[   0.2 s]   dt 0.25  25 veh/km  predicted 3.152e-3 /s  measured 3.114e-3 /s  ratio 0.988
+[   0.2 s]   dt 0.25  30 veh/km  predicted 7.471e-3 /s  measured 7.746e-3 /s  ratio 1.037
+[   0.2 s]   dt 0.25  40 veh/km  predicted 1.158e-2 /s  measured 1.202e-2 /s  ratio 1.038
+[   0.2 s]   dt 0.25  60 veh/km  predicted 1.420e-2 /s  measured 1.510e-2 /s  ratio 1.064
+[   0.2 s]   dt 0.25  80 veh/km  predicted 1.404e-2 /s  measured 1.534e-2 /s  ratio 1.093
+[   0.3 s]   dt 0.25 100 veh/km  predicted 1.192e-2 /s  measured 1.347e-2 /s  ratio 1.129
+[   0.4 s]   dt 0.25 120 veh/km  predicted 7.766e-3 /s  measured 9.170e-3 /s  ratio 1.181
+[   0.5 s]   dt 0.1  15 veh/km  predicted -8.362e-3 /s  measured -8.372e-3 /s  ratio 1.001
+[   0.5 s]   dt 0.1  20 veh/km  predicted -1.704e-3 /s  measured -1.670e-3 /s  ratio 0.980
+[   0.5 s]   dt 0.1  25 veh/km  predicted 3.152e-3 /s  measured 3.066e-3 /s  ratio 0.973
+[   0.6 s]   dt 0.1  30 veh/km  predicted 7.471e-3 /s  measured 7.444e-3 /s  ratio 0.996
+[   0.6 s]   dt 0.1  40 veh/km  predicted 1.158e-2 /s  measured 1.141e-2 /s  ratio 0.985
+[   0.7 s]   dt 0.1  60 veh/km  predicted 1.420e-2 /s  measured 1.412e-2 /s  ratio 0.995
+[   0.7 s]   dt 0.1  80 veh/km  predicted 1.404e-2 /s  measured 1.410e-2 /s  ratio 1.004
+[   1.0 s]   dt 0.1 100 veh/km  predicted 1.192e-2 /s  measured 1.212e-2 /s  ratio 1.016
+[   1.2 s]   dt 0.1 120 veh/km  predicted 7.766e-3 /s  measured 8.019e-3 /s  ratio 1.033
+[   1.2 s]    growth done in 1.2 s; wrote growth.json, growth.svg
+[   1.2 s] == ring: Stability and fundamental diagram on a ring
+[   1.3 s]   ring   5.0 veh/km small  homogeneous rho 5.0..5.0  Q 588 veh/h  jams 0  c n/a km/h
+[   1.3 s]   ring   5.0 veh/km large  homogeneous rho 5.0..5.0  Q 588 veh/h  jams 0  c n/a km/h
+[   1.3 s]   ring  10.0 veh/km small  homogeneous rho 10.0..10.0  Q 1102 veh/h  jams 0  c n/a km/h
+[   1.3 s]   ring  10.0 veh/km large  homogeneous rho 10.0..10.0  Q 1102 veh/h  jams 0  c n/a km/h
+[   1.4 s]   ring  15.0 veh/km small  homogeneous rho 15.0..15.0  Q 1475 veh/h  jams 0  c n/a km/h
+[   1.4 s]   ring  15.0 veh/km large  homogeneous rho 15.0..15.0  Q 1475 veh/h  jams 0  c n/a km/h
+[   1.5 s]   ring  17.5 veh/km small  homogeneous rho 17.5..17.5  Q 1597 veh/h  jams 0  c n/a km/h
+[   1.5 s]   ring  17.5 veh/km large  homogeneous rho 17.5..17.5  Q 1597 veh/h  jams 0  c n/a km/h
+[   1.6 s]   ring  20.0 veh/km small  homogeneous rho 20.0..20.0  Q 1677 veh/h  jams 0  c n/a km/h
+[   1.7 s]   ring  20.0 veh/km large  oscillating rho 15.8..97.2  Q 1482 veh/h  jams 0  c -9.0 km/h
+[   1.8 s]   ring  22.5 veh/km small  oscillating rho 19.9..29.1  Q 1693 veh/h  jams 0  c 9.0 km/h
+[   1.9 s]   ring  22.5 veh/km large  jammed      rho 17.5..123.7  Q 1539 veh/h  jams 1  c -12.0 km/h
+[   2.1 s]   ring  25.0 veh/km small  jammed      rho 19.1..136.5  Q 1584 veh/h  jams 1  c -13.2 km/h
+[   2.2 s]   ring  25.0 veh/km large  jammed      rho 19.3..136.7  Q 1584 veh/h  jams 1  c -13.2 km/h
+[   2.3 s]   ring  27.5 veh/km small  jammed      rho 17.8..126.2  Q 1489 veh/h  jams 2  c -12.0 km/h
+[   2.4 s]   ring  27.5 veh/km large  jammed      rho 20.8..144.2  Q 1603 veh/h  jams 1  c -13.8 km/h
+[   2.5 s]   ring  30.0 veh/km small  jammed      rho 19.1..135.8  Q 1508 veh/h  jams 2  c -12.6 km/h
+[   2.7 s]   ring  30.0 veh/km large  jammed      rho 20.8..144.2  Q 1569 veh/h  jams 1  c -13.8 km/h
+[   2.8 s]   ring  35.0 veh/km small  jammed      rho 19.8..135.2  Q 1440 veh/h  jams 3  c -12.6 km/h
+[   2.9 s]   ring  35.0 veh/km large  jammed      rho 20.9..144.2  Q 1500 veh/h  jams 2  c -13.8 km/h
+[   3.2 s]   ring  40.0 veh/km small  jammed      rho 20.2..139.1  Q 1395 veh/h  jams 4  c -13.2 km/h
+[   3.4 s]   ring  40.0 veh/km large  jammed      rho 21.0..144.2  Q 1431 veh/h  jams 2  c -13.8 km/h
+[   3.7 s]   ring  45.0 veh/km small  jammed      rho 21.9..141.4  Q 1341 veh/h  jams 5  c -13.2 km/h
+[   4.0 s]   ring  45.0 veh/km large  jammed      rho 21.7..144.2  Q 1363 veh/h  jams 3  c -13.8 km/h
+[   4.3 s]   ring  50.0 veh/km small  jammed      rho 22.5..143.9  Q 1293 veh/h  jams 6  c -13.8 km/h
+[   4.5 s]   ring  50.0 veh/km large  jammed      rho 22.9..144.2  Q 1294 veh/h  jams 3  c -13.8 km/h
+[   4.9 s]   ring  55.0 veh/km small  jammed      rho 25.3..144.2  Q 1225 veh/h  jams 7  c -13.8 km/h
+[   5.2 s]   ring  55.0 veh/km large  jammed      rho 24.6..144.2  Q 1226 veh/h  jams 5  c -13.8 km/h
+[   5.5 s]   ring  60.0 veh/km small  jammed      rho 26.6..144.2  Q 1157 veh/h  jams 8  c -13.8 km/h
+[   5.9 s]   ring  60.0 veh/km large  jammed      rho 26.7..144.2  Q 1157 veh/h  jams 6  c -13.8 km/h
+[   6.2 s]   ring  70.0 veh/km small  jammed      rho 32.0..144.2  Q 1019 veh/h  jams 10  c -13.8 km/h
+[   6.6 s]   ring  70.0 veh/km large  jammed      rho 31.5..144.2  Q 1019 veh/h  jams 7  c -13.8 km/h
+[   7.0 s]   ring  80.0 veh/km small  jammed      rho 39.7..144.2  Q 882 veh/h  jams 11  c -13.8 km/h
+[   7.4 s]   ring  80.0 veh/km large  jammed      rho 36.7..144.2  Q 882 veh/h  jams 10  c -13.8 km/h
+[   7.8 s]   ring  90.0 veh/km small  jammed      rho 48.1..144.2  Q 746 veh/h  jams 15  c -13.8 km/h
+[   8.3 s]   ring  90.0 veh/km large  jammed      rho 40.9..144.2  Q 745 veh/h  jams 13  c -13.8 km/h
+[   8.8 s]   ring 100.0 veh/km small  jammed      rho 58.2..144.2  Q 608 veh/h  jams 18  c -13.8 km/h
+[   9.3 s]   ring 100.0 veh/km large  jammed      rho 47.5..144.2  Q 608 veh/h  jams 17  c -13.8 km/h
+[   9.8 s]   ring 110.0 veh/km small  jammed      rho 62.1..144.2  Q 471 veh/h  jams 23  c -13.8 km/h
+[  10.4 s]   ring 110.0 veh/km large  jammed      rho 51.8..144.2  Q 472 veh/h  jams 21  c -13.8 km/h
+[  11.0 s]   ring 120.0 veh/km small  jammed      rho 65.4..144.2  Q 334 veh/h  jams 28  c -13.8 km/h
+[  11.5 s]   ring 120.0 veh/km large  jammed      rho 50.2..144.2  Q 334 veh/h  jams 23  c -13.8 km/h
+[  12.1 s]   ring 125.0 veh/km small  jammed      rho 60.4..144.2  Q 266 veh/h  jams 24  c -13.8 km/h
+[  12.7 s]   ring 125.0 veh/km large  jammed      rho 50.3..144.2  Q 265 veh/h  jams 22  c -13.8 km/h
+[  13.3 s]   ring 130.0 veh/km small  jammed      rho 59.2..144.2  Q 196 veh/h  jams 24  c -13.8 km/h
+[  13.9 s]   ring 130.0 veh/km large  jammed      rho 52.8..144.1  Q 198 veh/h  jams 13  c -13.8 km/h
+[  14.5 s]   ring 135.0 veh/km small  jammed      rho 67.3..144.2  Q 126 veh/h  jams 3  c -14.4 km/h
+[  15.1 s]   ring 135.0 veh/km large  jammed      rho 51.2..144.2  Q 126 veh/h  jams 6  c -13.8 km/h
+[  15.8 s]   ring 138.0 veh/km small  jammed      rho 67.6..144.2  Q 85 veh/h  jams 3  c -13.8 km/h
+[  16.5 s]   ring 138.0 veh/km large  jammed      rho 63.4..144.2  Q 87 veh/h  jams 2  c -14.4 km/h
+[  17.1 s]   ring 140.0 veh/km small  jammed      rho 73.7..144.1  Q 55 veh/h  jams 2  c -13.8 km/h
+[  17.7 s]   ring 140.0 veh/km large  jammed      rho 68.0..144.2  Q 58 veh/h  jams 2  c -13.8 km/h
+[  18.1 s]   dt check 30 veh/km: dt 0.1 rho_min 20.46 pattern -13.8 km/h
+[  18.6 s]   dt check 40 veh/km: dt 0.1 rho_min 20.67 pattern -13.8 km/h
+[  19.2 s]   dt check 50 veh/km: dt 0.1 rho_min 22.56 pattern -13.8 km/h
+[  19.2 s]    ring done in 18.0 s; wrote ring.json, ring-stability.svg
+[  19.2 s] == phantom: Phantom-jam emergence
+[  19.3 s]    phantom done in 0.1 s; wrote phantom.json, phantom-jam.svg
+[  19.3 s] == lanes: MOBIL lane-change rate
+[  19.4 s]   p 0 cooldown 0 s   1 veh/km/lane  52 ± 13 changes/(km h)
+[  19.4 s]   p 0 cooldown 0 s   2 veh/km/lane  207 ± 20 changes/(km h)
+[  19.6 s]   p 0 cooldown 0 s   4 veh/km/lane  654 ± 96 changes/(km h)
+[  19.9 s]   p 0 cooldown 0 s   6 veh/km/lane  1015 ± 222 changes/(km h)
+[  20.2 s]   p 0 cooldown 0 s   8 veh/km/lane  1334 ± 201 changes/(km h)
+[  20.7 s]   p 0 cooldown 0 s  10 veh/km/lane  1586 ± 381 changes/(km h)
+[  21.2 s]   p 0 cooldown 0 s  12 veh/km/lane  1499 ± 429 changes/(km h)
+[  21.8 s]   p 0 cooldown 0 s  14 veh/km/lane  1572 ± 485 changes/(km h)
+[  22.6 s]   p 0 cooldown 0 s  16 veh/km/lane  1315 ± 216 changes/(km h)
+[  23.4 s]   p 0 cooldown 0 s  18 veh/km/lane  1284 ± 183 changes/(km h)
+[  24.2 s]   p 0 cooldown 0 s  20 veh/km/lane  1110 ± 65 changes/(km h)
+[  25.2 s]   p 0 cooldown 0 s  22 veh/km/lane  1039 ± 69 changes/(km h)
+[  26.4 s]   p 0 cooldown 0 s  25 veh/km/lane  915 ± 108 changes/(km h)
+[  27.6 s]   p 0 cooldown 0 s  28 veh/km/lane  461 ± 105 changes/(km h)
+[  29.0 s]   p 0 cooldown 0 s  32 veh/km/lane  123 ± 20 changes/(km h)
+[  30.5 s]   p 0 cooldown 0 s  36 veh/km/lane  0 ± 0 changes/(km h)
+[  32.1 s]   p 0 cooldown 0 s  40 veh/km/lane  0 ± 0 changes/(km h)
+[  32.2 s]   p 1 cooldown 0 s   1 veh/km/lane  21 ± 6 changes/(km h)
+[  32.2 s]   p 1 cooldown 0 s   2 veh/km/lane  85 ± 6 changes/(km h)
+[  32.4 s]   p 1 cooldown 0 s   4 veh/km/lane  263 ± 16 changes/(km h)
+[  32.6 s]   p 1 cooldown 0 s   6 veh/km/lane  455 ± 54 changes/(km h)
+[  33.0 s]   p 1 cooldown 0 s   8 veh/km/lane  538 ± 107 changes/(km h)
+[  33.4 s]   p 1 cooldown 0 s  10 veh/km/lane  551 ± 62 changes/(km h)
+[  33.9 s]   p 1 cooldown 0 s  12 veh/km/lane  627 ± 37 changes/(km h)
+[  34.5 s]   p 1 cooldown 0 s  14 veh/km/lane  598 ± 73 changes/(km h)
+[  35.2 s]   p 1 cooldown 0 s  16 veh/km/lane  556 ± 13 changes/(km h)
+[  35.9 s]   p 1 cooldown 0 s  18 veh/km/lane  581 ± 19 changes/(km h)
+[  36.7 s]   p 1 cooldown 0 s  20 veh/km/lane  436 ± 87 changes/(km h)
+[  37.6 s]   p 1 cooldown 0 s  22 veh/km/lane  485 ± 64 changes/(km h)
+[  38.7 s]   p 1 cooldown 0 s  25 veh/km/lane  366 ± 83 changes/(km h)
+[  39.8 s]   p 1 cooldown 0 s  28 veh/km/lane  288 ± 49 changes/(km h)
+[  41.1 s]   p 1 cooldown 0 s  32 veh/km/lane  25 ± 21 changes/(km h)
+[  42.5 s]   p 1 cooldown 0 s  36 veh/km/lane  0 ± 0 changes/(km h)
+[  44.2 s]   p 1 cooldown 0 s  40 veh/km/lane  0 ± 0 changes/(km h)
+[  44.2 s]   p 0 cooldown 3 s   1 veh/km/lane  52 ± 7 changes/(km h)
+[  44.3 s]   p 0 cooldown 3 s   2 veh/km/lane  208 ± 22 changes/(km h)
+[  44.4 s]   p 0 cooldown 3 s   4 veh/km/lane  678 ± 146 changes/(km h)
+[  44.6 s]   p 0 cooldown 3 s   6 veh/km/lane  1035 ± 254 changes/(km h)
+[  44.9 s]   p 0 cooldown 3 s   8 veh/km/lane  1306 ± 156 changes/(km h)
+[  45.3 s]   p 0 cooldown 3 s  10 veh/km/lane  1299 ± 45 changes/(km h)
+[  45.8 s]   p 0 cooldown 3 s  12 veh/km/lane  1433 ± 98 changes/(km h)
+[  46.3 s]   p 0 cooldown 3 s  14 veh/km/lane  1421 ± 150 changes/(km h)
+[  46.9 s]   p 0 cooldown 3 s  16 veh/km/lane  1298 ± 185 changes/(km h)
+[  47.6 s]   p 0 cooldown 3 s  18 veh/km/lane  1321 ± 220 changes/(km h)
+[  48.4 s]   p 0 cooldown 3 s  20 veh/km/lane  1055 ± 143 changes/(km h)
+[  49.3 s]   p 0 cooldown 3 s  22 veh/km/lane  1113 ± 104 changes/(km h)
+[  50.4 s]   p 0 cooldown 3 s  25 veh/km/lane  802 ± 44 changes/(km h)
+[  51.6 s]   p 0 cooldown 3 s  28 veh/km/lane  447 ± 82 changes/(km h)
+[  52.9 s]   p 0 cooldown 3 s  32 veh/km/lane  117 ± 10 changes/(km h)
+[  54.3 s]   p 0 cooldown 3 s  36 veh/km/lane  0 ± 0 changes/(km h)
+[  56.0 s]   p 0 cooldown 3 s  40 veh/km/lane  0 ± 0 changes/(km h)
+[  56.0 s]   p 1 cooldown 3 s   1 veh/km/lane  21 ± 6 changes/(km h)
+[  56.1 s]   p 1 cooldown 3 s   2 veh/km/lane  85 ± 6 changes/(km h)
+[  56.2 s]   p 1 cooldown 3 s   4 veh/km/lane  273 ± 14 changes/(km h)
+[  56.4 s]   p 1 cooldown 3 s   6 veh/km/lane  443 ± 66 changes/(km h)
+[  56.7 s]   p 1 cooldown 3 s   8 veh/km/lane  499 ± 84 changes/(km h)
+[  57.1 s]   p 1 cooldown 3 s  10 veh/km/lane  568 ± 70 changes/(km h)
+[  57.6 s]   p 1 cooldown 3 s  12 veh/km/lane  608 ± 50 changes/(km h)
+[  58.2 s]   p 1 cooldown 3 s  14 veh/km/lane  570 ± 91 changes/(km h)
+[  58.8 s]   p 1 cooldown 3 s  16 veh/km/lane  555 ± 86 changes/(km h)
+[  59.5 s]   p 1 cooldown 3 s  18 veh/km/lane  578 ± 107 changes/(km h)
+[  60.4 s]   p 1 cooldown 3 s  20 veh/km/lane  426 ± 131 changes/(km h)
+[  61.3 s]   p 1 cooldown 3 s  22 veh/km/lane  461 ± 81 changes/(km h)
+[  62.3 s]   p 1 cooldown 3 s  25 veh/km/lane  382 ± 74 changes/(km h)
+[  63.5 s]   p 1 cooldown 3 s  28 veh/km/lane  288 ± 49 changes/(km h)
+[  64.8 s]   p 1 cooldown 3 s  32 veh/km/lane  25 ± 21 changes/(km h)
+[  66.3 s]   p 1 cooldown 3 s  36 veh/km/lane  0 ± 0 changes/(km h)
+[  67.9 s]   p 1 cooldown 3 s  40 veh/km/lane  0 ± 0 changes/(km h)
+[  67.9 s]    lanes done in 48.6 s; wrote lanes.json, lane-changes.svg
+[  67.9 s] == signals: Signal control
+[  67.9 s]   saturation flow 1585 veh/h (headway 2.272 s); dt 0.1: 1586 veh/h
+[  67.9 s]   per-stop loss 13.2 s (decel 6.8 s, accel 6.4 s); dt 0.1: 13.3 s
+[  68.0 s]   isolated 300/300 veh/h fixed    delay 18.8 s (Webster formula 14.3 s), stops 0.57
+[  68.0 s]   isolated 300/300 veh/h webster  delay 18.5 s (Webster formula 11.4 s), stops 0.69
+[  68.1 s]   isolated 300/300 veh/h actuated delay 13.1 s (Webster formula n/a s), stops 0.41
+[  68.2 s]   isolated 450/150 veh/h fixed    delay 22.5 s (Webster formula 16.5 s), stops 0.65
+[  68.2 s]   isolated 450/150 veh/h webster  delay 19.0 s (Webster formula 9.8 s), stops 0.65
+[  68.3 s]   isolated 450/150 veh/h actuated delay 11.6 s (Webster formula n/a s), stops 0.35
+[  68.3 s]   isolated 500/300 veh/h fixed    delay 26.0 s (Webster formula 18.1 s), stops 0.74
+[  68.4 s]   isolated 500/300 veh/h webster  delay 29.1 s (Webster formula 14.1 s), stops 0.94
+[  68.5 s]   isolated 500/300 veh/h actuated delay 16.4 s (Webster formula n/a s), stops 0.48
+[  68.6 s]   isolated 450/450 veh/h fixed    delay 25.2 s (Webster formula 18.0 s), stops 0.71
+[  68.7 s]   isolated 450/450 veh/h webster  delay 36.9 s (Webster formula 17.0 s), stops 1.13
+[  68.7 s]   isolated 450/450 veh/h actuated delay 19.6 s (Webster formula n/a s), stops 0.57
+[  68.8 s]   isolated 600/300 veh/h fixed    delay 68.3 s (Webster formula 30.0 s), stops 1.51
+[  68.9 s]   isolated 600/300 veh/h webster  delay 54.9 s (Webster formula 15.9 s), stops 1.55
+[  69.0 s]   isolated 600/300 veh/h actuated delay 18.6 s (Webster formula n/a s), stops 0.54
+[  69.1 s]   isolated 600/600 veh/h fixed    delay 96.5 s (Webster formula 37.8 s), stops 1.95
+[  69.2 s]   isolated 600/600 veh/h webster  delay 48.2 s (Webster formula 31.9 s), stops 1.04
+[  69.4 s]   isolated 600/600 veh/h actuated delay 40.2 s (Webster formula n/a s), stops 0.89
+[  69.6 s]   grid 150/150 veh/h per entry fixed    throughput 926 of 900 veh/h, delay 43.3 s, stops 1.43, backlog 25
+[  69.9 s]   grid 150/150 veh/h per entry webster  throughput 925 of 900 veh/h, delay 40.6 s, stops 2.12, backlog 24
+[  70.1 s]   grid 150/150 veh/h per entry actuated throughput 925 of 900 veh/h, delay 24.7 s, stops 0.69, backlog 21
+[  70.5 s]   grid 300/300 veh/h per entry fixed    throughput 1825 of 1800 veh/h, delay 53.5 s, stops 1.63, backlog 58
+[  70.8 s]   grid 300/300 veh/h per entry webster  throughput 1828 of 1800 veh/h, delay 55.3 s, stops 2.49, backlog 60
+[  71.2 s]   grid 300/300 veh/h per entry actuated throughput 1827 of 1800 veh/h, delay 35.9 s, stops 1.25, backlog 50
+[  71.7 s]   grid 450/450 veh/h per entry fixed    throughput 2712 of 2700 veh/h, delay 73.6 s, stops 2.05, backlog 96
+[  72.3 s]   grid 450/450 veh/h per entry webster  throughput 2717 of 2700 veh/h, delay 102.6 s, stops 3.21, backlog 112
+[  72.8 s]   grid 450/450 veh/h per entry actuated throughput 2710 of 2700 veh/h, delay 51.7 s, stops 1.65, backlog 83
+[  73.9 s]   grid 600/600 veh/h per entry fixed    throughput 3460 of 3600 veh/h, delay 227.9 s, stops 4.61, backlog 331
+[  74.7 s]   grid 600/600 veh/h per entry webster  throughput 3600 of 3600 veh/h, delay 123.4 s, stops 2.47, backlog 170
+[  75.5 s]   grid 600/600 veh/h per entry actuated throughput 3612 of 3600 veh/h, delay 95.3 s, stops 2.34, backlog 141
+[  76.6 s]   grid 750/750 veh/h per entry fixed    throughput 3500 of 4500 veh/h, delay 660.3 s, stops 5.56, backlog 1318
+[  77.6 s]   grid 750/750 veh/h per entry webster  throughput 4032 of 4500 veh/h, delay 360.7 s, stops 2.44, backlog 718
+[  78.7 s]   grid 750/750 veh/h per entry actuated throughput 2990 of 4500 veh/h, delay 504.5 s, stops 4.35, backlog 1760
+[  79.8 s]   grid 900/900 veh/h per entry fixed    throughput 3494 of 5400 veh/h, delay 993.4 s, stops 5.55, backlog 2353
+[  80.8 s]   grid 900/900 veh/h per entry webster  throughput 4030 of 5400 veh/h, delay 718.0 s, stops 2.46, backlog 1741
+[  81.9 s]   grid 900/900 veh/h per entry actuated throughput 2683 of 5400 veh/h, delay 637.1 s, stops 3.79, backlog 3085
+[  82.3 s]   grid 450/150 veh/h per entry fixed    throughput 1795 of 1800 veh/h, delay 59.5 s, stops 1.76, backlog 55
+[  82.7 s]   grid 450/150 veh/h per entry webster  throughput 1791 of 1800 veh/h, delay 61.1 s, stops 2.32, backlog 53
+[  83.0 s]   grid 450/150 veh/h per entry actuated throughput 1788 of 1800 veh/h, delay 33.1 s, stops 1.10, backlog 45
+[  83.7 s]   grid 675/225 veh/h per entry fixed    throughput 2487 of 2700 veh/h, delay 275.2 s, stops 3.32, backlog 347
+[  84.3 s]   grid 675/225 veh/h per entry webster  throughput 2668 of 2700 veh/h, delay 118.0 s, stops 3.47, backlog 131
+[  84.8 s]   grid 675/225 veh/h per entry actuated throughput 2697 of 2700 veh/h, delay 48.7 s, stops 1.49, backlog 75
+[  85.5 s]   grid 900/300 veh/h per entry fixed    throughput 2716 of 3600 veh/h, delay 610.8 s, stops 3.29, backlog 1120
+[  86.3 s]   grid 900/300 veh/h per entry webster  throughput 3497 of 3600 veh/h, delay 167.5 s, stops 3.24, backlog 247
+[  87.1 s]   grid 900/300 veh/h per entry actuated throughput 3441 of 3600 veh/h, delay 174.1 s, stops 2.41, backlog 286
+[  87.4 s]   green at 900/900 fixed    blocked 0.0 %, empty 1.8 %
+[  87.4 s]   green at 900/900 webster  blocked 0.3 %, empty 1.6 %
+[  87.4 s]   green at 900/900 actuated blocked 3.9 %, empty 1.9 %
+[  87.5 s]    signals done in 19.5 s; wrote signals.json, signals.svg
+[  87.5 s] == onramp: On-ramp merge
+[  87.8 s]   main 1200 + ramp 600 veh/h: downstream 1755 veh/h, upstream 101 km/h, before merge 98 km/h, waiting 0
+[  88.2 s]   main 1600 + ramp 600 veh/h: downstream 2169 veh/h, upstream 96 km/h, before merge 94 km/h, waiting 0
+[  88.7 s]   main 2000 + ramp 600 veh/h: downstream 2589 veh/h, upstream 91 km/h, before merge 88 km/h, waiting 1
+[  89.4 s]   main 2400 + ramp 600 veh/h: downstream 2996 veh/h, upstream 85 km/h, before merge 84 km/h, waiting 1
+[  90.2 s]   main 2800 + ramp 600 veh/h: downstream 3394 veh/h, upstream 80 km/h, before merge 78 km/h, waiting 3
+[  91.2 s]   main 3200 + ramp 600 veh/h: downstream 3737 veh/h, upstream 77 km/h, before merge 58 km/h, waiting 6
+[  92.4 s]   main 3600 + ramp 600 veh/h: downstream 3818 veh/h, upstream 75 km/h, before merge 47 km/h, waiting 173
+[  93.5 s]   main 4000 + ramp 600 veh/h: downstream 3835 veh/h, upstream 75 km/h, before merge 46 km/h, waiting 416
+[  93.6 s]    onramp done in 6.1 s; wrote onramp.json, onramp.svg
+[  93.6 s] == performance: Performance
+[  94.3 s]   ring, 1 lane, IDM                  N   1000  0.037 ms/step  27.1 M vehicle-updates/s
+[  95.1 s]   ring, 1 lane, IDM                  N   3000  0.121 ms/step  24.8 M vehicle-updates/s
+[  96.0 s]   ring, 1 lane, IDM                  N  10000  0.435 ms/step  23.0 M vehicle-updates/s
+[  96.4 s]   ring, 1 lane, IDM                  N  30000  1.331 ms/step  22.5 M vehicle-updates/s
+[  97.8 s]   ring, 1 lane, IDM                  N 100000  9.447 ms/step  10.6 M vehicle-updates/s
+[  98.5 s]   ring, 3 lanes, IDM + MOBIL         N   1000  0.326 ms/step  3.1 M vehicle-updates/s
+[  99.5 s]   ring, 3 lanes, IDM + MOBIL         N   3000  1.094 ms/step  2.7 M vehicle-updates/s
+[ 100.3 s]   ring, 3 lanes, IDM + MOBIL         N  10000  3.387 ms/step  3.0 M vehicle-updates/s
+[ 101.8 s]   ring, 3 lanes, IDM + MOBIL         N  30000  19.509 ms/step  1.5 M vehicle-updates/s
+[ 107.6 s]   ring, 3 lanes, IDM + MOBIL         N 100000  90.099 ms/step  1.1 M vehicle-updates/s
+[ 108.6 s]   grid 3 x 3, actuated signals       N     68  0.006 ms/step  11.2 M vehicle-updates/s
+[ 109.7 s]   grid 10 x 10, actuated signals     N    761  0.067 ms/step  11.3 M vehicle-updates/s
+[ 111.7 s]   grid 20 x 20, actuated signals     N   2227  0.321 ms/step  6.9 M vehicle-updates/s
+[ 111.7 s]    performance done in 18.1 s; wrote performance.json, performance.svg

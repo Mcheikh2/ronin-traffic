@@ -324,6 +324,10 @@ export class Simulation {
       const d = head.spec.driver;
       if (!(bestSpace >= d.s0 + 2)) break;
       let v = src.entrySpeed ?? d.v0;
+      // Wait in the entry queue until the gap is long enough to follow the vehicle ahead at its own
+      // speed (capped by the entry speed). Entering slower would make the entry itself a bottleneck
+      // whose outflow is that of a standing queue, below the capacity of the road.
+      if (bestLead && equilibriumSpeed(d, bestSpace) < Math.min(v, bestLead.v) - 0.5) break;
       if (bestLead) {
         v = Math.min(v, equilibriumSpeed(d, bestSpace));
         // Never enter faster than allows matching the leader's speed with comfortable braking.

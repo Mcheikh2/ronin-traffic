@@ -1,0 +1,196 @@
+{
+ "ramp": 600,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "warm": 600,
+ "measure": 1800,
+ "rows": [
+  {
+   "main": 1200,
+   "runs": [
+    {
+     "downstream": 1764,
+     "upstreamSpeed": 100.79462353629792,
+     "beforeMergeSpeed": 98.19712625312444,
+     "waiting": 0
+    },
+    {
+     "downstream": 1636,
+     "upstreamSpeed": 100.03942640929544,
+     "beforeMergeSpeed": 97.2679973553573,
+     "waiting": 0
+    },
+    {
+     "downstream": 1866,
+     "upstreamSpeed": 101.26860265113521,
+     "beforeMergeSpeed": 98.09545789316377,
+     "waiting": 0
+    }
+   ]
+  },
+  {
+   "main": 1600,
+   "runs": [
+    {
+     "downstream": 2194,
+     "upstreamSpeed": 96.13354895957083,
+     "beforeMergeSpeed": 95.26863811314992,
+     "waiting": 0
+    },
+    {
+     "downstream": 2052,
+     "upstreamSpeed": 94.62504794906565,
+     "beforeMergeSpeed": 92.77594294098085,
+     "waiting": 0
+    },
+    {
+     "downstream": 2262,
+     "upstreamSpeed": 96.62090551393403,
+     "beforeMergeSpeed": 94.41184720727638,
+     "waiting": 0
+    }
+   ]
+  },
+  {
+   "main": 2000,
+   "runs": [
+    {
+     "downstream": 2568,
+     "upstreamSpeed": 91.13327648579889,
+     "beforeMergeSpeed": 87.99242681856181,
+     "waiting": 1
+    },
+    {
+     "downstream": 2464,
+     "upstreamSpeed": 90.43515142703802,
+     "beforeMergeSpeed": 87.95149686037104,
+     "waiting": 1
+    },
+    {
+     "downstream": 2736,
+     "upstreamSpeed": 90.17497940778269,
+     "beforeMergeSpeed": 87.5878097548932,
+     "waiting": 0
+    }
+   ]
+  },
+  {
+   "main": 2400,
+   "runs": [
+    {
+     "downstream": 2994,
+     "upstreamSpeed": 86.07170085908645,
+     "beforeMergeSpeed": 84.11513351865976,
+     "waiting": 1
+    },
+    {
+     "downstream": 2838,
+     "upstreamSpeed": 85.82055232377414,
+     "beforeMergeSpeed": 85.38849311519874,
+     "waiting": 1
+    },
+    {
+     "downstream": 3156,
+     "upstreamSpeed": 84.51795834379382,
+     "beforeMergeSpeed": 82.56882673877931,
+     "waiting": 0
+    }
+   ]
+  },
+  {
+   "main": 2800,
+   "runs": [
+    {
+     "downstream": 3386,
+     "upstreamSpeed": 82.07601192606624,
+     "beforeMergeSpeed": 79.86182626330668,
+     "waiting": 2
+    },
+    {
+     "downstream": 3252,
+     "upstreamSpeed": 79.05976073013578,
+     "beforeMergeSpeed": 79.50241262338157,
+     "waiting": 6
+    },
+    {
+     "downstream": 3544,
+     "upstreamSpeed": 79.38132328126808,
+     "beforeMergeSpeed": 76.11618061046063,
+     "waiting": 1
+    }
+   ]
+  },
+  {
+   "main": 3200,
+   "runs": [
+    {
+     "downstream": 3734,
+     "upstreamSpeed": 78.55072143373593,
+     "beforeMergeSpeed": 63.42965334432957,
+     "waiting": 6
+    },
+    {
+     "downstream": 3642,
+     "upstreamSpeed": 76.11983474731535,
+     "beforeMergeSpeed": 64.38292541789183,
+     "waiting": 5
+    },
+    {
+     "downstream": 3834,
+     "upstreamSpeed": 76.34469761595109,
+     "beforeMergeSpeed": 47.032263565918385,
+     "waiting": 8
+    }
+   ]
+  },
+  {
+   "main": 3600,
+   "runs": [
+    {
+     "downstream": 3842.0000000000005,
+     "upstreamSpeed": 74.78636566434085,
+     "beforeMergeSpeed": 47.33792052265289,
+     "waiting": 138
+    },
+    {
+     "downstream": 3770,
+     "upstreamSpeed": 74.91755518817061,
+     "beforeMergeSpeed": 50.59869596610208,
+     "waiting": 139
+    },
+    {
+     "downstream": 3842.0000000000005,
+     "upstreamSpeed": 75.43303028769367,
+     "beforeMergeSpeed": 44.192837847163716,
+     "waiting": 243
+    }
+   ]
+  },
+  {
+   "main": 4000,
+   "runs": [
+    {
+     "downstream": 3842.0000000000005,
+     "upstreamSpeed": 74.78636566434085,
+     "beforeMergeSpeed": 47.33792052265289,
+     "waiting": 382
+    },
+    {
+     "downstream": 3807.9999999999995,
+     "upstreamSpeed": 74.79566955674284,
+     "beforeMergeSpeed": 45.40129926020278,
+     "waiting": 364
+    },
+    {
+     "downstream": 3856,
+     "upstreamSpeed": 75.43700352038066,
+     "beforeMergeSpeed": 45.20449605853173,
+     "waiting": 503
+    }
+   ]
+  }
+ ]
+}

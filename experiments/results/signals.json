@@ -1,0 +1,2981 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "warm": 600,
+ "measure": 3600,
+ "blockage": [
+  {
+   "control": "fixed",
+   "green": 13500,
+   "blocked": 0,
+   "empty": 0.01762962962962963
+  },
+  {
+   "control": "webster",
+   "green": 14850,
+   "blocked": 0.0032323232323232323,
+   "empty": 0.016363636363636365
+  },
+  {
+   "control": "actuated",
+   "green": 14331,
+   "blocked": 0.03851789826250785,
+   "empty": 0.018979833926453145
+  }
+ ],
+ "saturation": {
+  "dt025": {
+   "flowPerHour": 1584.5662571993926,
+   "headway": 2.2719150957832097,
+   "crossings": [
+    1.8222482751606244,
+    5.659117354729871,
+    8.76862030607391,
+    11.585461969913423,
+    14.23403417706046,
+    16.768140116874147,
+    19.22034819316499,
+    21.6108316841778,
+    23.95430372247206,
+    26.260202005594955,
+    28.535732892655382,
+    30.787130251742198,
+    33.01881880032377,
+    35.23423292036953,
+    37.436171974300194,
+    39.62711586668228,
+    41.808927765222414,
+    43.98304856613326,
+    46.15057455045905,
+    48.31276061380861
+   ],
+   "first": 5,
+   "last": 20
+  },
+  "dt01": {
+   "flowPerHour": 1585.818106783314,
+   "headway": 2.270121639172268,
+   "crossings": [
+    1.8252570681017726,
+    5.630828727714013,
+    8.722676240620933,
+    11.528933784999765,
+    14.168438925265795,
+    16.69639582399374,
+    19.14382795059512,
+    21.531007557863163,
+    23.871473167504043,
+    26.17508334816807,
+    28.449164451050475,
+    30.699425944834232,
+    32.930101555640604,
+    35.144789572186276,
+    37.34623972951899,
+    39.53668979577975,
+    41.71796454008608,
+    43.8915419896646,
+    46.05862829535322,
+    48.22026351284982
+   ],
+   "first": 5,
+   "last": 20
+  },
+  "startupLoss": 2.8744586981444105
+ },
+ "perStopLoss": {
+  "dt025": {
+   "delay": 69.15,
+   "stopped": 56,
+   "loss": 13.150000000000006,
+   "decelLoss": 6.790271074582314,
+   "accelLoss": 6.359728925417691
+  },
+  "dt01": {
+   "delay": 69.10000000000002,
+   "stopped": 55.80000000000052,
+   "loss": 13.2999999999995,
+   "decelLoss": 6.838734749469253,
+   "accelLoss": 6.461265250530246
+  }
+ },
+ "isolated": [
+  {
+   "control": "fixed",
+   "h": 300,
+   "v": 300,
+   "demand": 600,
+   "runs": [
+    {
+     "throughput": 615,
+     "delay": 18.427857407016422,
+     "stops": 0.5374376039933444,
+     "trips": 601,
+     "backlog": 4,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 600,
+     "delay": 19.621346259892345,
+     "stops": 0.5912162162162162,
+     "trips": 592,
+     "backlog": 7,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 634,
+     "delay": 18.865329969346096,
+     "stops": 0.5696,
+     "trips": 625,
+     "backlog": 12,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 562,
+     "delay": 17.84248598769669,
+     "stops": 0.5380434782608695,
+     "trips": 552,
+     "backlog": 7,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 583,
+     "delay": 19.255262115561504,
+     "stops": 0.6010362694300518,
+     "trips": 579,
+     "backlog": 6,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ],
+   "formula": 14.328480284182845,
+   "plan": "C 60.0 s, greens 25.0 / 25.0 s"
+  },
+  {
+   "control": "webster",
+   "h": 300,
+   "v": 300,
+   "demand": 600,
+   "runs": [
+    {
+     "throughput": 616,
+     "delay": 19.992607523476007,
+     "stops": 0.7383333333333333,
+     "trips": 600,
+     "backlog": 5,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 601,
+     "delay": 17.50014693556802,
+     "stops": 0.6570945945945946,
+     "trips": 592,
+     "backlog": 7,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 633,
+     "delay": 20.26852996934611,
+     "stops": 0.7472,
+     "trips": 625,
+     "backlog": 12,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 567,
+     "delay": 16.702449319416278,
+     "stops": 0.6018018018018018,
+     "trips": 555,
+     "backlog": 4,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 587,
+     "delay": 18.180564360811942,
+     "stops": 0.7063903281519862,
+     "trips": 579,
+     "backlog": 6,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    }
+   ],
+   "formula": 11.375432299268864,
+   "plan": "C 32.2 s, greens 11.1 / 11.1 s"
+  },
+  {
+   "control": "actuated",
+   "h": 300,
+   "v": 300,
+   "demand": 600,
+   "runs": [
+    {
+     "throughput": 612,
+     "delay": 13.114678239159922,
+     "stops": 0.415973377703827,
+     "trips": 601,
+     "backlog": 4,
+     "gapOuts": 221,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 600,
+     "delay": 12.933298597997059,
+     "stops": 0.4266441821247892,
+     "trips": 593,
+     "backlog": 6,
+     "gapOuts": 219,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 631,
+     "delay": 13.752129969346102,
+     "stops": 0.4304,
+     "trips": 625,
+     "backlog": 12,
+     "gapOuts": 218,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 561,
+     "delay": 12.987167073705221,
+     "stops": 0.39783001808318263,
+     "trips": 553,
+     "backlog": 6,
+     "gapOuts": 216,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 583,
+     "delay": 12.886178425943775,
+     "stops": 0.4017241379310345,
+     "trips": 580,
+     "backlog": 5,
+     "gapOuts": 214,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    }
+   ],
+   "formula": null,
+   "plan": "min 5, max 40, passage 2 s"
+  },
+  {
+   "control": "fixed",
+   "h": 450,
+   "v": 150,
+   "demand": 600,
+   "runs": [
+    {
+     "throughput": 603,
+     "delay": 24.191415657883653,
+     "stops": 0.6806020066889632,
+     "trips": 598,
+     "backlog": 3,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 585,
+     "delay": 21.14082224148766,
+     "stops": 0.6017391304347826,
+     "trips": 575,
+     "backlog": 3,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 619,
+     "delay": 21.957403477932047,
+     "stops": 0.6245901639344262,
+     "trips": 610,
+     "backlog": 4,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 589,
+     "delay": 22.202829357239388,
+     "stops": 0.6455479452054794,
+     "trips": 584,
+     "backlog": 10,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 604,
+     "delay": 22.99177278979383,
+     "stops": 0.6800670016750419,
+     "trips": 597,
+     "backlog": 8,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ],
+   "formula": 16.476247523783567,
+   "plan": "C 60.0 s, greens 25.0 / 25.0 s"
+  },
+  {
+   "control": "webster",
+   "h": 450,
+   "v": 150,
+   "demand": 600,
+   "runs": [
+    {
+     "throughput": 605,
+     "delay": 18.431800273268266,
+     "stops": 0.6471571906354515,
+     "trips": 598,
+     "backlog": 3,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 587,
+     "delay": 18.101737479776116,
+     "stops": 0.6149825783972126,
+     "trips": 574,
+     "backlog": 4,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 621,
+     "delay": 22.262826137334187,
+     "stops": 0.7659574468085106,
+     "trips": 611,
+     "backlog": 3,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 590,
+     "delay": 16.421151275047585,
+     "stops": 0.559931506849315,
+     "trips": 584,
+     "backlog": 10,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    },
+    {
+     "throughput": 605,
+     "delay": 19.539092722792134,
+     "stops": 0.6716917922948074,
+     "trips": 597,
+     "backlog": 8,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.18274111675127
+    }
+   ],
+   "formula": 9.819355568623426,
+   "plan": "C 32.2 s, greens 16.6 / 5.5 s"
+  },
+  {
+   "control": "actuated",
+   "h": 450,
+   "v": 150,
+   "demand": 600,
+   "runs": [
+    {
+     "throughput": 604,
+     "delay": 11.60378473178028,
+     "stops": 0.34557595993322204,
+     "trips": 599,
+     "backlog": 2,
+     "gapOuts": 168,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 585,
+     "delay": 11.432495135473992,
+     "stops": 0.35130434782608694,
+     "trips": 575,
+     "backlog": 3,
+     "gapOuts": 185,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 616,
+     "delay": 12.664780527112379,
+     "stops": 0.380327868852459,
+     "trips": 610,
+     "backlog": 4,
+     "gapOuts": 201,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 590,
+     "delay": 10.715355303087682,
+     "stops": 0.3111111111111111,
+     "trips": 585,
+     "backlog": 9,
+     "gapOuts": 176,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 605,
+     "delay": 11.481447707076171,
+     "stops": 0.3410981697171381,
+     "trips": 601,
+     "backlog": 4,
+     "gapOuts": 184,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    }
+   ],
+   "formula": null,
+   "plan": "min 5, max 40, passage 2 s"
+  },
+  {
+   "control": "fixed",
+   "h": 500,
+   "v": 300,
+   "demand": 800,
+   "runs": [
+    {
+     "throughput": 790,
+     "delay": 27.0699525495833,
+     "stops": 0.7503250975292588,
+     "trips": 769,
+     "backlog": 8,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 773,
+     "delay": 23.13195348064201,
+     "stops": 0.6666666666666666,
+     "trips": 768,
+     "backlog": 7,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 838,
+     "delay": 26.967702465632982,
+     "stops": 0.7630619684082625,
+     "trips": 823,
+     "backlog": 18,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 769,
+     "delay": 25.729583153106226,
+     "stops": 0.7317397078353254,
+     "trips": 753,
+     "backlog": 10,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 810,
+     "delay": 27.14060918916409,
+     "stops": 0.78287841191067,
+     "trips": 806,
+     "backlog": 7,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ],
+   "formula": 18.099375205836367,
+   "plan": "C 60.0 s, greens 25.0 / 25.0 s"
+  },
+  {
+   "control": "webster",
+   "h": 500,
+   "v": 300,
+   "demand": 800,
+   "runs": [
+    {
+     "throughput": 786,
+     "delay": 25.75942674648464,
+     "stops": 0.8138020833333334,
+     "trips": 768,
+     "backlog": 9,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 40.38216560509554
+    },
+    {
+     "throughput": 780,
+     "delay": 32.49857814328849,
+     "stops": 1.0416124837451235,
+     "trips": 769,
+     "backlog": 6,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 40.38216560509554
+    },
+    {
+     "throughput": 833,
+     "delay": 31.66685379212468,
+     "stops": 1.0195360195360195,
+     "trips": 819,
+     "backlog": 22,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 40.38216560509554
+    },
+    {
+     "throughput": 768,
+     "delay": 23.22503701316767,
+     "stops": 0.7539893617021277,
+     "trips": 752,
+     "backlog": 11,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 40.38216560509554
+    },
+    {
+     "throughput": 812,
+     "delay": 32.42724262289113,
+     "stops": 1.0520446096654275,
+     "trips": 807,
+     "backlog": 6,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 40.38216560509554
+    }
+   ],
+   "formula": 14.101576748636399,
+   "plan": "C 40.4 s, greens 19.0 / 11.4 s"
+  },
+  {
+   "control": "actuated",
+   "h": 500,
+   "v": 300,
+   "demand": 800,
+   "runs": [
+    {
+     "throughput": 785,
+     "delay": 16.765661262197053,
+     "stops": 0.5149544863459038,
+     "trips": 769,
+     "backlog": 8,
+     "gapOuts": 195,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 775,
+     "delay": 16.0379305008925,
+     "stops": 0.4792207792207792,
+     "trips": 770,
+     "backlog": 5,
+     "gapOuts": 189,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 839,
+     "delay": 17.956943480564156,
+     "stops": 0.5187424425634825,
+     "trips": 827,
+     "backlog": 14,
+     "gapOuts": 188,
+     "maxOuts": 2,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 769,
+     "delay": 14.828402176160841,
+     "stops": 0.42251655629139073,
+     "trips": 755,
+     "backlog": 8,
+     "gapOuts": 186,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 814,
+     "delay": 16.47589865847801,
+     "stops": 0.4857849196538937,
+     "trips": 809,
+     "backlog": 4,
+     "gapOuts": 197,
+     "maxOuts": 2,
+     "violations": 0,
+     "cycle": null
+    }
+   ],
+   "formula": null,
+   "plan": "min 5, max 40, passage 2 s"
+  },
+  {
+   "control": "fixed",
+   "h": 450,
+   "v": 450,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 905,
+     "delay": 26.799531649434787,
+     "stops": 0.7547380156075808,
+     "trips": 897,
+     "backlog": 7,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 878,
+     "delay": 24.807167759331847,
+     "stops": 0.7071759259259259,
+     "trips": 864,
+     "backlog": 6,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 910,
+     "delay": 25.21016103607999,
+     "stops": 0.6868686868686869,
+     "trips": 891,
+     "backlog": 5,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 853,
+     "delay": 23.66718246685022,
+     "stops": 0.6745562130177515,
+     "trips": 845,
+     "backlog": 12,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 894,
+     "delay": 25.520788743783626,
+     "stops": 0.7129943502824859,
+     "trips": 885,
+     "backlog": 13,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ],
+   "formula": 17.95946799775329,
+   "plan": "C 60.0 s, greens 25.0 / 25.0 s"
+  },
+  {
+   "control": "webster",
+   "h": 450,
+   "v": 450,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 905,
+     "delay": 46.24255474969611,
+     "stops": 1.403607666290868,
+     "trips": 887,
+     "backlog": 17,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 878,
+     "delay": 38.161943994824426,
+     "stops": 1.1742160278745644,
+     "trips": 861,
+     "backlog": 9,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 913,
+     "delay": 34.662921700927875,
+     "stops": 1.0650224215246638,
+     "trips": 892,
+     "backlog": 4,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 852,
+     "delay": 30.20438015215033,
+     "stops": 0.9239001189060642,
+     "trips": 841,
+     "backlog": 16,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 897,
+     "delay": 35.04611427444944,
+     "stops": 1.064406779661017,
+     "trips": 885,
+     "backlog": 13,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    }
+   ],
+   "formula": 16.95687290674857,
+   "plan": "C 46.3 s, greens 18.1 / 18.1 s"
+  },
+  {
+   "control": "actuated",
+   "h": 450,
+   "v": 450,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 904,
+     "delay": 20.3630238413538,
+     "stops": 0.5926339285714286,
+     "trips": 896,
+     "backlog": 8,
+     "gapOuts": 170,
+     "maxOuts": 2,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 877,
+     "delay": 19.54530433340595,
+     "stops": 0.5729166666666666,
+     "trips": 864,
+     "backlog": 6,
+     "gapOuts": 179,
+     "maxOuts": 2,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 899,
+     "delay": 19.652034927328447,
+     "stops": 0.5719101123595506,
+     "trips": 890,
+     "backlog": 6,
+     "gapOuts": 171,
+     "maxOuts": 2,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 855,
+     "delay": 19.079513762060195,
+     "stops": 0.5526627218934911,
+     "trips": 845,
+     "backlog": 12,
+     "gapOuts": 184,
+     "maxOuts": 1,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 896,
+     "delay": 19.324202064970883,
+     "stops": 0.5682074408117249,
+     "trips": 887,
+     "backlog": 11,
+     "gapOuts": 178,
+     "maxOuts": 3,
+     "violations": 0,
+     "cycle": null
+    }
+   ],
+   "formula": null,
+   "plan": "min 5, max 40, passage 2 s"
+  },
+  {
+   "control": "fixed",
+   "h": 600,
+   "v": 300,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 894,
+     "delay": 106.27454003864108,
+     "stops": 1.8373702422145328,
+     "trips": 867,
+     "backlog": 18,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 862,
+     "delay": 40.85316909757279,
+     "stops": 1.0829383886255923,
+     "trips": 844,
+     "backlog": 9,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 932,
+     "delay": 55.207767544445346,
+     "stops": 1.4354485776805253,
+     "trips": 914,
+     "backlog": 23,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 856,
+     "delay": 65.68024334372116,
+     "stops": 1.555023923444976,
+     "trips": 836,
+     "backlog": 33,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 893,
+     "delay": 73.58368673368527,
+     "stops": 1.6488027366020523,
+     "trips": 877,
+     "backlog": 27,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ],
+   "formula": 29.986381560384952,
+   "plan": "C 60.0 s, greens 25.0 / 25.0 s"
+  },
+  {
+   "control": "webster",
+   "h": 600,
+   "v": 300,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 887,
+     "delay": 52.650935488605256,
+     "stops": 1.5487944890929966,
+     "trips": 871,
+     "backlog": 14,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 856,
+     "delay": 58.12227823821575,
+     "stops": 1.6,
+     "trips": 830,
+     "backlog": 23,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 916,
+     "delay": 88.14980920538653,
+     "stops": 2.3761160714285716,
+     "trips": 896,
+     "backlog": 41,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 870,
+     "delay": 29.329510611624823,
+     "stops": 0.8967136150234741,
+     "trips": 852,
+     "backlog": 17,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    },
+    {
+     "throughput": 900,
+     "delay": 46.09337669190778,
+     "stops": 1.3094170403587444,
+     "trips": 892,
+     "backlog": 12,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.277372262773724
+    }
+   ],
+   "formula": 15.897723291680991,
+   "plan": "C 46.3 s, greens 24.2 / 12.1 s"
+  },
+  {
+   "control": "actuated",
+   "h": 600,
+   "v": 300,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 887,
+     "delay": 18.094676581313763,
+     "stops": 0.4931506849315068,
+     "trips": 876,
+     "backlog": 9,
+     "gapOuts": 165,
+     "maxOuts": 7,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 861,
+     "delay": 17.980242557288445,
+     "stops": 0.5284360189573459,
+     "trips": 844,
+     "backlog": 9,
+     "gapOuts": 171,
+     "maxOuts": 4,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 940,
+     "delay": 20.64597349653343,
+     "stops": 0.6095444685466378,
+     "trips": 922,
+     "backlog": 15,
+     "gapOuts": 168,
+     "maxOuts": 3,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 869,
+     "delay": 17.931822197657706,
+     "stops": 0.5321637426900585,
+     "trips": 855,
+     "backlog": 14,
+     "gapOuts": 166,
+     "maxOuts": 6,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 903,
+     "delay": 18.569015604846392,
+     "stops": 0.5318435754189944,
+     "trips": 895,
+     "backlog": 9,
+     "gapOuts": 170,
+     "maxOuts": 4,
+     "violations": 0,
+     "cycle": null
+    }
+   ],
+   "formula": null,
+   "plan": "min 5, max 40, passage 2 s"
+  },
+  {
+   "control": "fixed",
+   "h": 600,
+   "v": 600,
+   "demand": 1200,
+   "runs": [
+    {
+     "throughput": 1183,
+     "delay": 134.61633754289394,
+     "stops": 2.304920913884007,
+     "trips": 1138,
+     "backlog": 72,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1147,
+     "delay": 75.60815849607843,
+     "stops": 1.7396396396396396,
+     "trips": 1110,
+     "backlog": 15,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1196,
+     "delay": 126.3289362215417,
+     "stops": 2.3080895008605853,
+     "trips": 1162,
+     "backlog": 77,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1146,
+     "delay": 65.14198810540655,
+     "stops": 1.566992014196983,
+     "trips": 1127,
+     "backlog": 35,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1173,
+     "delay": 80.84974553633941,
+     "stops": 1.8249128919860627,
+     "trips": 1148,
+     "backlog": 37,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ],
+   "formula": 37.815332198486004,
+   "plan": "C 60.0 s, greens 25.0 / 25.0 s"
+  },
+  {
+   "control": "webster",
+   "h": 600,
+   "v": 600,
+   "demand": 1200,
+   "runs": [
+    {
+     "throughput": 1201,
+     "delay": 62.166007124805304,
+     "stops": 1.2241231822070144,
+     "trips": 1169,
+     "backlog": 41,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233766232
+    },
+    {
+     "throughput": 1144,
+     "delay": 44.03511624278795,
+     "stops": 0.9684684684684685,
+     "trips": 1110,
+     "backlog": 15,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233766232
+    },
+    {
+     "throughput": 1226,
+     "delay": 50.13574606000553,
+     "stops": 1.1117597998331943,
+     "trips": 1199,
+     "backlog": 40,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233766232
+    },
+    {
+     "throughput": 1162,
+     "delay": 41.47035478396362,
+     "stops": 0.9545056867891514,
+     "trips": 1143,
+     "backlog": 19,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233766232
+    },
+    {
+     "throughput": 1184,
+     "delay": 43.251710319228515,
+     "stops": 0.9277730008598453,
+     "trips": 1163,
+     "backlog": 22,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233766232
+    }
+   ],
+   "formula": 31.943579935419372,
+   "plan": "C 82.3 s, greens 36.2 / 36.2 s"
+  },
+  {
+   "control": "actuated",
+   "h": 600,
+   "v": 600,
+   "demand": 1200,
+   "runs": [
+    {
+     "throughput": 1212,
+     "delay": 44.39467228740787,
+     "stops": 0.9542760372565622,
+     "trips": 1181,
+     "backlog": 29,
+     "gapOuts": 41,
+     "maxOuts": 62,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1140,
+     "delay": 35.59691085706642,
+     "stops": 0.793351302785265,
+     "trips": 1113,
+     "backlog": 12,
+     "gapOuts": 78,
+     "maxOuts": 37,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1221,
+     "delay": 48.62255552732227,
+     "stops": 1.0025125628140703,
+     "trips": 1194,
+     "backlog": 45,
+     "gapOuts": 43,
+     "maxOuts": 61,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1156,
+     "delay": 35.059115558087996,
+     "stops": 0.8374125874125874,
+     "trips": 1144,
+     "backlog": 18,
+     "gapOuts": 78,
+     "maxOuts": 36,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1178,
+     "delay": 37.40436486313082,
+     "stops": 0.8374892519346517,
+     "trips": 1163,
+     "backlog": 22,
+     "gapOuts": 69,
+     "maxOuts": 40,
+     "violations": 0,
+     "cycle": null
+    }
+   ],
+   "formula": null,
+   "plan": "min 5, max 40, passage 2 s"
+  }
+ ],
+ "grid": [
+  {
+   "control": "fixed",
+   "h": 150,
+   "v": 150,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 931,
+     "delay": 43.34644835691917,
+     "stops": 1.4285714285714286,
+     "trips": 903,
+     "backlog": 27,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 939,
+     "delay": 44.44426324217878,
+     "stops": 1.4680616740088106,
+     "trips": 908,
+     "backlog": 32,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 930,
+     "delay": 43.689520719889245,
+     "stops": 1.4324917672886937,
+     "trips": 911,
+     "backlog": 25,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 897,
+     "delay": 41.736487366584896,
+     "stops": 1.3984018264840183,
+     "trips": 876,
+     "backlog": 19,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 935,
+     "delay": 43.08564431818424,
+     "stops": 1.4331491712707183,
+     "trips": 905,
+     "backlog": 20,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 150,
+   "v": 150,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 929,
+     "delay": 40.84837292480785,
+     "stops": 2.1140642303433,
+     "trips": 903,
+     "backlog": 27,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 30
+    },
+    {
+     "throughput": 936,
+     "delay": 41.325806111481576,
+     "stops": 2.179713340683572,
+     "trips": 907,
+     "backlog": 33,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 30
+    },
+    {
+     "throughput": 929,
+     "delay": 40.3178428172785,
+     "stops": 2.0866228070175437,
+     "trips": 912,
+     "backlog": 24,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 30
+    },
+    {
+     "throughput": 897,
+     "delay": 39.86160375715848,
+     "stops": 2.093607305936073,
+     "trips": 876,
+     "backlog": 19,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 30
+    },
+    {
+     "throughput": 934,
+     "delay": 40.72909673083179,
+     "stops": 2.119205298013245,
+     "trips": 906,
+     "backlog": 19,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 30
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 150,
+   "v": 150,
+   "demand": 900,
+   "runs": [
+    {
+     "throughput": 929,
+     "delay": 25.753921844749428,
+     "stops": 0.7695700110253583,
+     "trips": 907,
+     "backlog": 23,
+     "gapOuts": 1417,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 936,
+     "delay": 24.443936992295843,
+     "stops": 0.6710526315789473,
+     "trips": 912,
+     "backlog": 28,
+     "gapOuts": 1433,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 930,
+     "delay": 23.284924810765315,
+     "stops": 0.6153005464480874,
+     "trips": 915,
+     "backlog": 21,
+     "gapOuts": 1371,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 898,
+     "delay": 24.61254909592491,
+     "stops": 0.7014755959137344,
+     "trips": 881,
+     "backlog": 14,
+     "gapOuts": 1359,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 930,
+     "delay": 25.25252214856203,
+     "stops": 0.7092511013215859,
+     "trips": 908,
+     "backlog": 17,
+     "gapOuts": 1397,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 300,
+   "v": 300,
+   "demand": 1800,
+   "runs": [
+    {
+     "throughput": 1867,
+     "delay": 54.486735223299554,
+     "stops": 1.622987229317046,
+     "trips": 1801,
+     "backlog": 54,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1866,
+     "delay": 54.66111036589373,
+     "stops": 1.6519092418372994,
+     "trips": 1807,
+     "backlog": 57,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1843,
+     "delay": 53.18602792421664,
+     "stops": 1.6426577331099945,
+     "trips": 1791,
+     "backlog": 63,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1751,
+     "delay": 51.70967411716331,
+     "stops": 1.582495564754583,
+     "trips": 1691,
+     "backlog": 65,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1800,
+     "delay": 53.37897055818522,
+     "stops": 1.6352670878805284,
+     "trips": 1741,
+     "backlog": 51,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 300,
+   "v": 300,
+   "demand": 1800,
+   "runs": [
+    {
+     "throughput": 1866,
+     "delay": 58.53135028740875,
+     "stops": 2.5982192543127436,
+     "trips": 1797,
+     "backlog": 58,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.182741116750805
+    },
+    {
+     "throughput": 1873,
+     "delay": 56.984315803993745,
+     "stops": 2.5398671096345513,
+     "trips": 1806,
+     "backlog": 58,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.182741116750805
+    },
+    {
+     "throughput": 1836,
+     "delay": 54.13668992834294,
+     "stops": 2.4327354260089686,
+     "trips": 1784,
+     "backlog": 70,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.182741116750805
+    },
+    {
+     "throughput": 1755,
+     "delay": 53.088370141732206,
+     "stops": 2.4217365623154166,
+     "trips": 1693,
+     "backlog": 63,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.182741116750805
+    },
+    {
+     "throughput": 1808,
+     "delay": 53.932221799258656,
+     "stops": 2.449425287356322,
+     "trips": 1740,
+     "backlog": 52,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.182741116750805
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 300,
+   "v": 300,
+   "demand": 1800,
+   "runs": [
+    {
+     "throughput": 1868,
+     "delay": 36.76539039102812,
+     "stops": 1.2769485903814262,
+     "trips": 1809,
+     "backlog": 46,
+     "gapOuts": 1901,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1863,
+     "delay": 36.924636724030115,
+     "stops": 1.2902869757174393,
+     "trips": 1812,
+     "backlog": 52,
+     "gapOuts": 1943,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1840,
+     "delay": 35.951924241781846,
+     "stops": 1.2629526462395544,
+     "trips": 1795,
+     "backlog": 59,
+     "gapOuts": 1968,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1757,
+     "delay": 34.18996808831019,
+     "stops": 1.187683284457478,
+     "trips": 1705,
+     "backlog": 51,
+     "gapOuts": 1993,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1806,
+     "delay": 35.53365091232711,
+     "stops": 1.2097142857142857,
+     "trips": 1750,
+     "backlog": 42,
+     "gapOuts": 1909,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 450,
+   "v": 450,
+   "demand": 2700,
+   "runs": [
+    {
+     "throughput": 2776,
+     "delay": 77.8101895290202,
+     "stops": 2.1437687687687688,
+     "trips": 2664,
+     "backlog": 81,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2717,
+     "delay": 73.48879927465019,
+     "stops": 2.041205646699733,
+     "trips": 2621,
+     "backlog": 92,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2738,
+     "delay": 74.35601228014019,
+     "stops": 2.0577069096431284,
+     "trips": 2634,
+     "backlog": 104,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2650,
+     "delay": 71.38895752934333,
+     "stops": 2.004685669660289,
+     "trips": 2561,
+     "backlog": 111,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2680,
+     "delay": 71.12135794181805,
+     "stops": 2.013544891640867,
+     "trips": 2584,
+     "backlog": 92,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 450,
+   "v": 450,
+   "demand": 2700,
+   "runs": [
+    {
+     "throughput": 2777,
+     "delay": 113.96458513272995,
+     "stops": 3.514772727272727,
+     "trips": 2640,
+     "backlog": 105,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.27737226277231
+    },
+    {
+     "throughput": 2733,
+     "delay": 106.0437984959587,
+     "stops": 3.3201989288446825,
+     "trips": 2614,
+     "backlog": 99,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.27737226277231
+    },
+    {
+     "throughput": 2742,
+     "delay": 100.93898151514131,
+     "stops": 3.1659021406727827,
+     "trips": 2616,
+     "backlog": 122,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.27737226277231
+    },
+    {
+     "throughput": 2647,
+     "delay": 96.22549934527177,
+     "stops": 3.0208333333333335,
+     "trips": 2544,
+     "backlog": 128,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.27737226277231
+    },
+    {
+     "throughput": 2686,
+     "delay": 95.7754815884544,
+     "stops": 3.0292056074766354,
+     "trips": 2568,
+     "backlog": 108,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.27737226277231
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 450,
+   "v": 450,
+   "demand": 2700,
+   "runs": [
+    {
+     "throughput": 2762,
+     "delay": 52.72872611489544,
+     "stops": 1.6322097378277154,
+     "trips": 2670,
+     "backlog": 75,
+     "gapOuts": 1487,
+     "maxOuts": 38,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2706,
+     "delay": 51.24550493577081,
+     "stops": 1.6512333965844401,
+     "trips": 2635,
+     "backlog": 78,
+     "gapOuts": 1566,
+     "maxOuts": 19,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2734,
+     "delay": 52.27379347997778,
+     "stops": 1.686838124054463,
+     "trips": 2644,
+     "backlog": 94,
+     "gapOuts": 1545,
+     "maxOuts": 17,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2663,
+     "delay": 50.40506427359411,
+     "stops": 1.6072120977122917,
+     "trips": 2579,
+     "backlog": 93,
+     "gapOuts": 1624,
+     "maxOuts": 12,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2683,
+     "delay": 51.631191881140424,
+     "stops": 1.6760184473481936,
+     "trips": 2602,
+     "backlog": 74,
+     "gapOuts": 1612,
+     "maxOuts": 13,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 600,
+   "v": 600,
+   "demand": 3600,
+   "runs": [
+    {
+     "throughput": 3472,
+     "delay": 266.92334152892533,
+     "stops": 4.847879532882606,
+     "trips": 3254,
+     "backlog": 390,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3455,
+     "delay": 234.81067008220168,
+     "stops": 4.664624808575804,
+     "trips": 3265,
+     "backlog": 247,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3463,
+     "delay": 254.51435881593915,
+     "stops": 4.7395163758800125,
+     "trips": 3267,
+     "backlog": 392,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3425,
+     "delay": 192.39876872843993,
+     "stops": 4.2517611026033695,
+     "trips": 3265,
+     "backlog": 351,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3487,
+     "delay": 190.7228070545088,
+     "stops": 4.547129909365559,
+     "trips": 3310,
+     "backlog": 276,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 600,
+   "v": 600,
+   "demand": 3600,
+   "runs": [
+    {
+     "throughput": 3633,
+     "delay": 140.26801254064074,
+     "stops": 2.6450957632037144,
+     "trips": 3446,
+     "backlog": 198,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233765634
+    },
+    {
+     "throughput": 3562,
+     "delay": 122.80161194344245,
+     "stops": 2.457657125995869,
+     "trips": 3389,
+     "backlog": 123,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233765634
+    },
+    {
+     "throughput": 3669,
+     "delay": 130.0976350379926,
+     "stops": 2.5762614678899083,
+     "trips": 3488,
+     "backlog": 171,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233765634
+    },
+    {
+     "throughput": 3560,
+     "delay": 115.76071730954162,
+     "stops": 2.3474824355971897,
+     "trips": 3416,
+     "backlog": 200,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233765634
+    },
+    {
+     "throughput": 3578,
+     "delay": 108.17070943003985,
+     "stops": 2.3184471687098656,
+     "trips": 3426,
+     "backlog": 160,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 82.33766233765634
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 600,
+   "v": 600,
+   "demand": 3600,
+   "runs": [
+    {
+     "throughput": 3655,
+     "delay": 110.56769237024135,
+     "stops": 2.575531303848363,
+     "trips": 3482,
+     "backlog": 162,
+     "gapOuts": 566,
+     "maxOuts": 420,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3557,
+     "delay": 93.5470766019686,
+     "stops": 2.3458823529411763,
+     "trips": 3400,
+     "backlog": 112,
+     "gapOuts": 717,
+     "maxOuts": 309,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3692,
+     "delay": 93.79953108826878,
+     "stops": 2.293401302747097,
+     "trips": 3531,
+     "backlog": 128,
+     "gapOuts": 604,
+     "maxOuts": 368,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3565,
+     "delay": 93.70267275033991,
+     "stops": 2.308763784097504,
+     "trips": 3446,
+     "backlog": 170,
+     "gapOuts": 714,
+     "maxOuts": 314,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3590,
+     "delay": 84.75745808963832,
+     "stops": 2.18355529820498,
+     "trips": 3454,
+     "backlog": 132,
+     "gapOuts": 719,
+     "maxOuts": 298,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 750,
+   "v": 750,
+   "demand": 4500,
+   "runs": [
+    {
+     "throughput": 3511,
+     "delay": 699.6554510440485,
+     "stops": 5.456844767625672,
+     "trips": 3163,
+     "backlog": 1418,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3500,
+     "delay": 673.8788198293197,
+     "stops": 5.614704954244241,
+     "trips": 3169,
+     "backlog": 1204,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3498,
+     "delay": 687.8964409582387,
+     "stops": 5.283233343858541,
+     "trips": 3167,
+     "backlog": 1390,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3483,
+     "delay": 610.7225290252189,
+     "stops": 5.7526712759270895,
+     "trips": 3182,
+     "backlog": 1330,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3507,
+     "delay": 629.2154859063974,
+     "stops": 5.676286072772898,
+     "trips": 3188,
+     "backlog": 1246,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 750,
+   "v": 750,
+   "demand": 4500,
+   "runs": [
+    {
+     "throughput": 4028,
+     "delay": 404.01125872179597,
+     "stops": 2.4392,
+     "trips": 3750,
+     "backlog": 831,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4001,
+     "delay": 369.0905301925442,
+     "stops": 2.4404283801874165,
+     "trips": 3735,
+     "backlog": 638,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4065,
+     "delay": 374.60564241289234,
+     "stops": 2.383363946470743,
+     "trips": 3811,
+     "backlog": 746,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4020,
+     "delay": 319.60205430115883,
+     "stops": 2.4601162176439515,
+     "trips": 3786,
+     "backlog": 726,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4045,
+     "delay": 336.40343079124483,
+     "stops": 2.466719492868463,
+     "trips": 3786,
+     "backlog": 648,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 750,
+   "v": 750,
+   "demand": 4500,
+   "runs": [
+    {
+     "throughput": 3897,
+     "delay": 467.5330538409651,
+     "stops": 3.827653089498476,
+     "trips": 3609,
+     "backlog": 972,
+     "gapOuts": 139,
+     "maxOuts": 712,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2038,
+     "delay": 786.1939466645986,
+     "stops": 5.366704161979753,
+     "trips": 1778,
+     "backlog": 2595,
+     "gapOuts": 179,
+     "maxOuts": 626,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1488,
+     "delay": 376.9056739340251,
+     "stops": 4.61326860841424,
+     "trips": 1236,
+     "backlog": 3321,
+     "gapOuts": 149,
+     "maxOuts": 627,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3626,
+     "delay": 484.17871496825387,
+     "stops": 4.181818181818182,
+     "trips": 3399,
+     "backlog": 1113,
+     "gapOuts": 209,
+     "maxOuts": 664,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3899,
+     "delay": 407.58275655737447,
+     "stops": 3.7614855570839065,
+     "trips": 3635,
+     "backlog": 799,
+     "gapOuts": 177,
+     "maxOuts": 685,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 900,
+   "v": 900,
+   "demand": 5400,
+   "runs": [
+    {
+     "throughput": 3510,
+     "delay": 1030.7942438218904,
+     "stops": 5.461716937354988,
+     "trips": 3017,
+     "backlog": 2445,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3487,
+     "delay": 1007.26314273425,
+     "stops": 5.475300400534046,
+     "trips": 2996,
+     "backlog": 2303,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3501,
+     "delay": 1020.836955940027,
+     "stops": 5.260232945091514,
+     "trips": 3005,
+     "backlog": 2437,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3467,
+     "delay": 947.8633449928784,
+     "stops": 5.7860927152317885,
+     "trips": 3020,
+     "backlog": 2355,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 3503,
+     "delay": 960.2221252106544,
+     "stops": 5.76173285198556,
+     "trips": 3047,
+     "backlog": 2223,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 900,
+   "v": 900,
+   "demand": 5400,
+   "runs": [
+    {
+     "throughput": 4030,
+     "delay": 751.162819953249,
+     "stops": 2.427267699115044,
+     "trips": 3616,
+     "backlog": 1846,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4024,
+     "delay": 716.5734060730102,
+     "stops": 2.438158624514698,
+     "trips": 3606,
+     "backlog": 1693,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4047,
+     "delay": 742.2083485622295,
+     "stops": 2.41795154185022,
+     "trips": 3632,
+     "backlog": 1810,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4011,
+     "delay": 689.9139322996849,
+     "stops": 2.518457300275482,
+     "trips": 3630,
+     "backlog": 1745,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    },
+    {
+     "throughput": 4038,
+     "delay": 689.9783829796263,
+     "stops": 2.506145861786397,
+     "trips": 3661,
+     "backlog": 1609,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 120
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 900,
+   "v": 900,
+   "demand": 5400,
+   "runs": [
+    {
+     "throughput": 3761,
+     "delay": 867.0034780624276,
+     "stops": 4.007447125409592,
+     "trips": 3357,
+     "backlog": 2105,
+     "gapOuts": 166,
+     "maxOuts": 701,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3876,
+     "delay": 774.0542999572721,
+     "stops": 3.733584032398033,
+     "trips": 3457,
+     "backlog": 1842,
+     "gapOuts": 99,
+     "maxOuts": 743,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3762,
+     "delay": 754.413646311665,
+     "stops": 3.783711217183771,
+     "trips": 3352,
+     "backlog": 2090,
+     "gapOuts": 136,
+     "maxOuts": 710,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 929,
+     "delay": 361.22856898582455,
+     "stops": 3.630357142857143,
+     "trips": 560,
+     "backlog": 4815,
+     "gapOuts": 101,
+     "maxOuts": 573,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1086,
+     "delay": 428.61589116418503,
+     "stops": 3.817528735632184,
+     "trips": 696,
+     "backlog": 4574,
+     "gapOuts": 110,
+     "maxOuts": 583,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 450,
+   "v": 150,
+   "demand": 1800,
+   "runs": [
+    {
+     "throughput": 1869,
+     "delay": 62.66870168843528,
+     "stops": 1.8222591362126246,
+     "trips": 1806,
+     "backlog": 45,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1769,
+     "delay": 58.87255825053718,
+     "stops": 1.7401989467524868,
+     "trips": 1709,
+     "backlog": 64,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1780,
+     "delay": 57.7142606675704,
+     "stops": 1.6953488372093024,
+     "trips": 1720,
+     "backlog": 53,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1763,
+     "delay": 59.07917596367914,
+     "stops": 1.7526439482961222,
+     "trips": 1702,
+     "backlog": 61,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 1792,
+     "delay": 59.32845213541609,
+     "stops": 1.7739331026528258,
+     "trips": 1734,
+     "backlog": 53,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 450,
+   "v": 150,
+   "demand": 1800,
+   "runs": [
+    {
+     "throughput": 1870,
+     "delay": 59.92546112896537,
+     "stops": 2.3017098731384444,
+     "trips": 1813,
+     "backlog": 38,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.31907856522789
+    },
+    {
+     "throughput": 1764,
+     "delay": 61.819591722380416,
+     "stops": 2.360233918128655,
+     "trips": 1710,
+     "backlog": 63,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.31907856522789
+    },
+    {
+     "throughput": 1781,
+     "delay": 57.9325110831864,
+     "stops": 2.185871453387377,
+     "trips": 1727,
+     "backlog": 46,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.31907856522789
+    },
+    {
+     "throughput": 1758,
+     "delay": 64.17067659307514,
+     "stops": 2.4155385520894646,
+     "trips": 1699,
+     "backlog": 64,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.31907856522789
+    },
+    {
+     "throughput": 1784,
+     "delay": 61.82684217445384,
+     "stops": 2.3387189844200806,
+     "trips": 1733,
+     "backlog": 54,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 32.31907856522789
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 450,
+   "v": 150,
+   "demand": 1800,
+   "runs": [
+    {
+     "throughput": 1864,
+     "delay": 33.92139511045691,
+     "stops": 1.1179063360881543,
+     "trips": 1815,
+     "backlog": 36,
+     "gapOuts": 1767,
+     "maxOuts": 2,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1761,
+     "delay": 32.38784443935128,
+     "stops": 1.075493612078978,
+     "trips": 1722,
+     "backlog": 51,
+     "gapOuts": 1793,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1771,
+     "delay": 33.06009132064339,
+     "stops": 1.0862767805442965,
+     "trips": 1727,
+     "backlog": 46,
+     "gapOuts": 1797,
+     "maxOuts": 1,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1762,
+     "delay": 32.81484381139606,
+     "stops": 1.1203271028037383,
+     "trips": 1712,
+     "backlog": 51,
+     "gapOuts": 1801,
+     "maxOuts": 2,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 1782,
+     "delay": 33.073492581786745,
+     "stops": 1.1208476517754868,
+     "trips": 1746,
+     "backlog": 41,
+     "gapOuts": 1804,
+     "maxOuts": 1,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 675,
+   "v": 225,
+   "demand": 2700,
+   "runs": [
+    {
+     "throughput": 2504,
+     "delay": 329.0689227812477,
+     "stops": 3.3786655333616658,
+     "trips": 2353,
+     "backlog": 437,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2507,
+     "delay": 285.3178011729227,
+     "stops": 3.352112676056338,
+     "trips": 2343,
+     "backlog": 284,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2479,
+     "delay": 270.6748519962527,
+     "stops": 3.298373287671233,
+     "trips": 2336,
+     "backlog": 366,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2468,
+     "delay": 232.0067082677683,
+     "stops": 3.2720682302771853,
+     "trips": 2345,
+     "backlog": 326,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2476,
+     "delay": 258.80596763372824,
+     "stops": 3.3156770610850064,
+     "trips": 2341,
+     "backlog": 320,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 675,
+   "v": 225,
+   "demand": 2700,
+   "runs": [
+    {
+     "throughput": 2762,
+     "delay": 129.28438957151207,
+     "stops": 3.793363499245852,
+     "trips": 2652,
+     "backlog": 138,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.82647322649226
+    },
+    {
+     "throughput": 2601,
+     "delay": 125.39913414672549,
+     "stops": 3.629421221864952,
+     "trips": 2488,
+     "backlog": 139,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.82647322649226
+    },
+    {
+     "throughput": 2683,
+     "delay": 112.47878115712612,
+     "stops": 3.310747663551402,
+     "trips": 2568,
+     "backlog": 134,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.82647322649226
+    },
+    {
+     "throughput": 2625,
+     "delay": 114.36737163341789,
+     "stops": 3.404676971858898,
+     "trips": 2523,
+     "backlog": 148,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.82647322649226
+    },
+    {
+     "throughput": 2669,
+     "delay": 108.52785782483717,
+     "stops": 3.2292397660818715,
+     "trips": 2565,
+     "backlog": 96,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 46.82647322649226
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 675,
+   "v": 225,
+   "demand": 2700,
+   "runs": [
+    {
+     "throughput": 2785,
+     "delay": 51.801768419085704,
+     "stops": 1.545219638242894,
+     "trips": 2709,
+     "backlog": 81,
+     "gapOuts": 1425,
+     "maxOuts": 66,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2638,
+     "delay": 48.94771678019045,
+     "stops": 1.5143081144649158,
+     "trips": 2551,
+     "backlog": 76,
+     "gapOuts": 1512,
+     "maxOuts": 47,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2716,
+     "delay": 47.30480917091701,
+     "stops": 1.454095238095238,
+     "trips": 2625,
+     "backlog": 77,
+     "gapOuts": 1499,
+     "maxOuts": 43,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2666,
+     "delay": 47.36768424200789,
+     "stops": 1.4687017001545595,
+     "trips": 2588,
+     "backlog": 83,
+     "gapOuts": 1530,
+     "maxOuts": 31,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 2679,
+     "delay": 47.830872720707646,
+     "stops": 1.4705882352941178,
+     "trips": 2601,
+     "backlog": 60,
+     "gapOuts": 1536,
+     "maxOuts": 43,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  },
+  {
+   "control": "fixed",
+   "h": 900,
+   "v": 300,
+   "demand": 3600,
+   "runs": [
+    {
+     "throughput": 2723,
+     "delay": 656.6565732386631,
+     "stops": 3.3817292006525284,
+     "trips": 2452,
+     "backlog": 1230,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2748,
+     "delay": 614.6530013167613,
+     "stops": 3.277167277167277,
+     "trips": 2457,
+     "backlog": 1096,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2739,
+     "delay": 604.3278408347774,
+     "stops": 3.2199186991869917,
+     "trips": 2460,
+     "backlog": 1093,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2673,
+     "delay": 583.6427726888942,
+     "stops": 3.2867161716171616,
+     "trips": 2424,
+     "backlog": 1105,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    },
+    {
+     "throughput": 2699,
+     "delay": 594.8420285280205,
+     "stops": 3.267322673226732,
+     "trips": 2439,
+     "backlog": 1074,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 60
+    }
+   ]
+  },
+  {
+   "control": "webster",
+   "h": 900,
+   "v": 300,
+   "demand": 3600,
+   "runs": [
+    {
+     "throughput": 3560,
+     "delay": 203.41746987142454,
+     "stops": 3.5714707619610158,
+     "trips": 3386,
+     "backlog": 296,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 85.01398116703236
+    },
+    {
+     "throughput": 3446,
+     "delay": 171.53727552326038,
+     "stops": 3.1566043518234754,
+     "trips": 3263,
+     "backlog": 290,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 85.01398116703236
+    },
+    {
+     "throughput": 3508,
+     "delay": 161.34380463229584,
+     "stops": 3.2774932208496534,
+     "trips": 3319,
+     "backlog": 234,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 85.01398116703236
+    },
+    {
+     "throughput": 3469,
+     "delay": 161.82044642657578,
+     "stops": 3.2538624659194184,
+     "trips": 3301,
+     "backlog": 228,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 85.01398116703236
+    },
+    {
+     "throughput": 3502,
+     "delay": 139.5159881321443,
+     "stops": 2.9230075187969926,
+     "trips": 3325,
+     "backlog": 188,
+     "gapOuts": 0,
+     "maxOuts": 0,
+     "violations": 0,
+     "cycle": 85.01398116703236
+    }
+   ]
+  },
+  {
+   "control": "actuated",
+   "h": 900,
+   "v": 300,
+   "demand": 3600,
+   "runs": [
+    {
+     "throughput": 3471,
+     "delay": 222.6750604945275,
+     "stops": 2.5502565650467854,
+     "trips": 3313,
+     "backlog": 369,
+     "gapOuts": 768,
+     "maxOuts": 302,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3411,
+     "delay": 159.20415300148903,
+     "stops": 2.336520666255398,
+     "trips": 3242,
+     "backlog": 311,
+     "gapOuts": 827,
+     "maxOuts": 279,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3445,
+     "delay": 177.63988085849877,
+     "stops": 2.376908979841173,
+     "trips": 3274,
+     "backlog": 279,
+     "gapOuts": 859,
+     "maxOuts": 255,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3426,
+     "delay": 150.09624473990334,
+     "stops": 2.399025281754493,
+     "trips": 3283,
+     "backlog": 246,
+     "gapOuts": 856,
+     "maxOuts": 268,
+     "violations": 0,
+     "cycle": null
+    },
+    {
+     "throughput": 3451,
+     "delay": 160.67246152899494,
+     "stops": 2.391000304043782,
+     "trips": 3289,
+     "backlog": 224,
+     "gapOuts": 828,
+     "maxOuts": 272,
+     "violations": 0,
+     "cycle": null
+    }
+   ]
+  }
+ ]
+}

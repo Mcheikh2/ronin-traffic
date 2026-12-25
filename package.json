@@ -24,15 +24,18 @@
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json",
     "test": "node --test --test-reporter=spec \"tests/**/*.test.ts\"",
+    "predemo": "npm run build",
     "demo": "node server/serve.ts",
     "experiments": "node experiments/run-all.ts",
     "experiments:quick": "node experiments/run-all.ts --quick",
-    "bench": "node experiments/performance.ts"
+    "bench": "node experiments/run-all.ts --only performance",
+    "bench:browser": "npm run build && node experiments/browser-bench.ts"
   },
   "devDependencies": {
     "@fontsource/fira-mono": "^6.0.0",
     "@fontsource/fira-sans": "^6.0.0",
     "@types/node": "^24.19.5",
+    "playwright-core": "^1.66.1",
     "typescript": "^7.1.2"
   }
 }

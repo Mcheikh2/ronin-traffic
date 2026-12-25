@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" font-family="'Fira Sans', 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="ring-stability-title">
+<title id="ring-stability-title">Ring road, IDM (Treiber et al. 2000 parameters): stability diagram and fundamental diagram</title>
+<defs><pattern id="ring-stability-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#d4d4d4" stroke-width="1.4"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="22" font-size="15" font-weight="600" fill="#111111">Ring road, IDM (Treiber et al. 2000 parameters): stability diagram and fundamental diagram</text>
+<text x="12" y="40" font-size="11.5" fill="#555555">4 km single-lane ring, dt 0.25 s, seed 1; state after 120 min, averaged over the next 20 min (samples every 5 s).</text>
+<clipPath id="ring-stability-p0-clip"><rect x="70" y="82" width="467" height="356"/></clipPath>
+<text x="12" y="72" font-size="12.5" font-weight="500" fill="#111111">(a) Smallest and largest local density after the transient</text>
+<line x1="150.52" y1="82" x2="150.52" y2="438" stroke="#e9e9e9"/>
+<line x1="231.03" y1="82" x2="231.03" y2="438" stroke="#e9e9e9"/>
+<line x1="311.55" y1="82" x2="311.55" y2="438" stroke="#e9e9e9"/>
+<line x1="392.07" y1="82" x2="392.07" y2="438" stroke="#e9e9e9"/>
+<line x1="472.59" y1="82" x2="472.59" y2="438" stroke="#e9e9e9"/>
+<line x1="70" y1="330.12" x2="537" y2="330.12" stroke="#e9e9e9"/>
+<line x1="70" y1="222.24" x2="537" y2="222.24" stroke="#e9e9e9"/>
+<line x1="70" y1="114.36" x2="537" y2="114.36" stroke="#e9e9e9"/>
+<rect x="135.75" y="82" width="394.34" height="356" fill="url(#ring-stability-hatch)"/>
+<text x="140.75" y="95" font-size="10.5" fill="#555555">linearly unstable, theory (infinite ring)</text>
+<g clip-path="url(#ring-stability-p0-clip)">
+<line x1="70" y1="129.77" x2="537" y2="129.77" stroke="#555555" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M70 438L537 125.15" fill="none" stroke="#9a9a9a" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="86.1" cy="427.21" r="3.2" fill="#111"/>
+<circle cx="102.21" cy="416.42" r="3.2" fill="#111"/>
+<circle cx="118.31" cy="405.64" r="3.2" fill="#111"/>
+<circle cx="126.36" cy="400.24" r="3.2" fill="#111"/>
+<circle cx="134.41" cy="394.85" r="3.2" fill="#111"/>
+<circle cx="142.47" cy="395.13" r="3.2" fill="#111"/>
+<circle cx="150.52" cy="396.78" r="3.2" fill="#111"/>
+<circle cx="158.57" cy="399.69" r="3.2" fill="#111"/>
+<circle cx="166.62" cy="396.84" r="3.2" fill="#111"/>
+<circle cx="182.72" cy="395.38" r="3.2" fill="#111"/>
+<circle cx="198.83" cy="394.35" r="3.2" fill="#111"/>
+<circle cx="214.93" cy="390.69" r="3.2" fill="#111"/>
+<circle cx="231.03" cy="389.4" r="3.2" fill="#111"/>
+<circle cx="247.14" cy="383.39" r="3.2" fill="#111"/>
+<circle cx="263.24" cy="380.71" r="3.2" fill="#111"/>
+<circle cx="295.45" cy="369.02" r="3.2" fill="#111"/>
+<circle cx="327.66" cy="352.29" r="3.2" fill="#111"/>
+<circle cx="359.86" cy="334.29" r="3.2" fill="#111"/>
+<circle cx="392.07" cy="312.43" r="3.2" fill="#111"/>
+<circle cx="424.28" cy="303.93" r="3.2" fill="#111"/>
+<circle cx="456.48" cy="296.91" r="3.2" fill="#111"/>
+<circle cx="472.59" cy="307.62" r="3.2" fill="#111"/>
+<circle cx="488.69" cy="310.33" r="3.2" fill="#111"/>
+<circle cx="504.79" cy="292.87" r="3.2" fill="#111"/>
+<circle cx="514.46" cy="292.15" r="3.2" fill="#111"/>
+<circle cx="520.9" cy="278.97" r="3.2" fill="#111"/>
+<rect x="83.3" y="424.41" width="5.6" height="5.6" fill="#111"/>
+<rect x="99.41" y="413.62" width="5.6" height="5.6" fill="#111"/>
+<rect x="115.51" y="402.84" width="5.6" height="5.6" fill="#111"/>
+<rect x="123.56" y="397.44" width="5.6" height="5.6" fill="#111"/>
+<rect x="131.61" y="392.05" width="5.6" height="5.6" fill="#111"/>
+<rect x="139.67" y="372.47" width="5.6" height="5.6" fill="#111"/>
+<rect x="147.72" y="140.76" width="5.6" height="5.6" fill="#111"/>
+<rect x="155.77" y="162.98" width="5.6" height="5.6" fill="#111"/>
+<rect x="163.82" y="142.14" width="5.6" height="5.6" fill="#111"/>
+<rect x="179.92" y="143.4" width="5.6" height="5.6" fill="#111"/>
+<rect x="196.03" y="135.19" width="5.6" height="5.6" fill="#111"/>
+<rect x="212.13" y="130.18" width="5.6" height="5.6" fill="#111"/>
+<rect x="228.23" y="124.67" width="5.6" height="5.6" fill="#111"/>
+<rect x="244.34" y="124.13" width="5.6" height="5.6" fill="#111"/>
+<rect x="260.44" y="124.01" width="5.6" height="5.6" fill="#111"/>
+<rect x="292.65" y="124.01" width="5.6" height="5.6" fill="#111"/>
+<rect x="324.86" y="124.01" width="5.6" height="5.6" fill="#111"/>
+<rect x="357.06" y="124.04" width="5.6" height="5.6" fill="#111"/>
+<rect x="389.27" y="124.05" width="5.6" height="5.6" fill="#111"/>
+<rect x="421.48" y="124.1" width="5.6" height="5.6" fill="#111"/>
+<rect x="453.68" y="124.11" width="5.6" height="5.6" fill="#111"/>
+<rect x="469.79" y="124.18" width="5.6" height="5.6" fill="#111"/>
+<rect x="485.89" y="124.14" width="5.6" height="5.6" fill="#111"/>
+<rect x="501.99" y="124.12" width="5.6" height="5.6" fill="#111"/>
+<rect x="511.66" y="124.15" width="5.6" height="5.6" fill="#111"/>
+<rect x="518.1" y="124.19" width="5.6" height="5.6" fill="#111"/>
+<circle cx="86.1" cy="427.28" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="102.21" cy="416.42" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="118.31" cy="405.64" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="126.36" cy="400.24" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="134.41" cy="403.86" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="142.47" cy="400.18" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="150.52" cy="396.4" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="158.57" cy="393.12" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="166.62" cy="393.12" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="182.72" cy="392.83" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="198.83" cy="392.69" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="214.93" cy="391.23" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="231.03" cy="388.6" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="247.14" cy="384.83" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="263.24" cy="380.36" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="295.45" cy="370.06" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="327.66" cy="358.9" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="359.86" cy="349.7" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="392.07" cy="335.44" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="424.28" cy="326.28" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="456.48" cy="329.76" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="472.59" cy="329.38" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="488.69" cy="324.16" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="504.79" cy="327.51" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="514.46" cy="301.25" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="520.9" cy="291.21" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="82.1" y="423.14" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="98.21" y="412.42" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="114.31" y="401.64" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="122.36" y="396.24" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="130.41" y="224.31" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="138.47" y="167.03" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="146.52" y="138.97" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="154.57" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="162.62" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="178.72" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="194.83" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="210.93" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="227.03" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="243.14" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="259.24" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="291.45" y="122.8" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="323.66" y="122.81" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="355.86" y="122.81" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="388.07" y="122.82" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="420.28" y="122.9" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="452.48" y="122.88" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="468.59" y="122.89" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="484.69" y="123" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="500.79" y="122.9" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="510.46" y="122.92" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<rect x="516.9" y="122.91" width="8" height="8" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+</g>
+<path d="M70 82V438H537" fill="none" stroke="#111111" stroke-width="1"/>
+<line x1="70" y1="438" x2="70" y2="442" stroke="#111111"/>
+<text x="70" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="150.52" y1="438" x2="150.52" y2="442" stroke="#111111"/>
+<text x="150.52" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">25</text>
+<line x1="231.03" y1="438" x2="231.03" y2="442" stroke="#111111"/>
+<text x="231.03" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">50</text>
+<line x1="311.55" y1="438" x2="311.55" y2="442" stroke="#111111"/>
+<text x="311.55" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">75</text>
+<line x1="392.07" y1="438" x2="392.07" y2="442" stroke="#111111"/>
+<text x="392.07" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">100</text>
+<line x1="472.59" y1="438" x2="472.59" y2="442" stroke="#111111"/>
+<text x="472.59" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">125</text>
+<line x1="66" y1="438" x2="70" y2="438" stroke="#111111"/>
+<text x="63" y="441.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="66" y1="330.12" x2="70" y2="330.12" stroke="#111111"/>
+<text x="63" y="333.62" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">50</text>
+<line x1="66" y1="222.24" x2="70" y2="222.24" stroke="#111111"/>
+<text x="63" y="225.74" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">100</text>
+<line x1="66" y1="114.36" x2="70" y2="114.36" stroke="#111111"/>
+<text x="63" y="117.86" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">150</text>
+<text x="303.5" y="472" font-size="11.5" text-anchor="middle" fill="#111111">Initial homogeneous density ρh (veh/km)</text>
+<text transform="translate(22 260) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#111111">Local density 1/(gap + length) (veh/km)</text>
+<rect x="176.28" y="161.83" width="388" height="83" fill="#ffffff" fill-opacity="0.92"/>
+<circle cx="190.28" cy="172.83" r="3" fill="#111"/>
+<text x="206.28" y="176.33" font-size="10.5" fill="#111111">small perturbation: min</text>
+<rect x="187.28" y="184.83" width="6" height="6" fill="#111"/>
+<text x="206.28" y="191.33" font-size="10.5" fill="#111111">small perturbation: max</text>
+<circle cx="190.28" cy="202.83" r="3" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<text x="206.28" y="206.33" font-size="10.5" fill="#111111">large perturbation: min</text>
+<rect x="187.28" y="214.83" width="6" height="6" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<text x="206.28" y="221.33" font-size="10.5" fill="#111111">large perturbation: max</text>
+<line x1="180.28" y1="232.83" x2="200.28" y2="232.83" stroke="#555555" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+<text x="206.28" y="236.33" font-size="10.5" fill="#111111">1/(s0 + l) = 142.9 veh/km: stopped, bumper to bumper at s0</text>
+<clipPath id="ring-stability-p1-clip"><rect x="631" y="82" width="467" height="356"/></clipPath>
+<text x="573" y="72" font-size="12.5" font-weight="500" fill="#111111">(b) Ring-average flow</text>
+<line x1="711.52" y1="82" x2="711.52" y2="438" stroke="#e9e9e9"/>
+<line x1="792.03" y1="82" x2="792.03" y2="438" stroke="#e9e9e9"/>
+<line x1="872.55" y1="82" x2="872.55" y2="438" stroke="#e9e9e9"/>
+<line x1="953.07" y1="82" x2="953.07" y2="438" stroke="#e9e9e9"/>
+<line x1="1033.59" y1="82" x2="1033.59" y2="438" stroke="#e9e9e9"/>
+<line x1="631" y1="349" x2="1098" y2="349" stroke="#e9e9e9"/>
+<line x1="631" y1="260" x2="1098" y2="260" stroke="#e9e9e9"/>
+<line x1="631" y1="171" x2="1098" y2="171" stroke="#e9e9e9"/>
+<g clip-path="url(#ring-stability-p1-clip)">
+<line x1="695.41" y1="137.36" x2="824.24" y2="137.36" stroke="#111" stroke-width="1.2" stroke-dasharray="2 2"/>
+<path d="M631 438L632.61 427.32L634.22 416.66L635.83 406.02L637.44 395.41L639.05 384.86L640.66 374.37L642.27 363.96L643.88 353.64L645.49 343.43L647.1 333.33L648.71 323.37L650.32 313.54L651.93 303.88L653.54 294.39L655.16 285.09L656.77 275.98L658.38 267.09L659.99 258.42L661.6 249.98L663.21 241.8L664.82 233.87L666.43 226.2L668.04 218.82L669.65 211.72L671.26 204.91L672.87 198.41L674.48 192.21L676.09 186.31L677.7 180.73L679.31 175.47L680.92 170.51L682.53 165.88L684.14 161.55L685.75 157.52L687.36 153.8L688.97 150.38L690.58 147.24L692.19 144.38L693.8 141.8L695.41 139.47L697.02 137.39L698.63 135.56L700.24 133.95L701.86 132.55L703.47 131.36L705.08 130.37L706.69 129.55L708.3 128.9L709.91 128.41L711.52 128.07L713.13 127.86L714.74 127.79L716.35 127.83L717.96 127.97L719.57 128.22L721.18 128.57L722.79 128.99L724.4 129.5L726.01 130.08L727.62 130.73L729.23 131.43L730.84 132.2L732.45 133.01L734.06 133.87L735.67 134.78L737.28 135.72L738.89 136.7L740.5 137.71L742.11 138.76L743.72 139.83L745.33 140.93L746.94 142.05L748.56 143.19L750.17 144.35L751.78 145.54L753.39 146.73L755 147.95L756.61 149.17L758.22 150.41L759.83 151.67L761.44 152.93L763.05 154.2L764.66 155.49L766.27 156.78L767.88 158.08L769.49 159.38L771.1 160.7L772.71 162.02L774.32 163.34L775.93 164.67L777.54 166.01L779.15 167.35L780.76 168.69L782.37 170.04L783.98 171.4L785.59 172.75L787.2 174.11L788.81 175.47L790.42 176.83L792.03 178.2L793.64 179.57L795.26 180.94L796.87 182.31L798.48 183.69L800.09 185.07L801.7 186.44L803.31 187.82L804.92 189.21L806.53 190.59L808.14 191.97L809.75 193.36L811.36 194.74L812.97 196.13L814.58 197.52L816.19 198.91L817.8 200.3L819.41 201.69L821.02 203.08L822.63 204.47L824.24 205.86L825.85 207.25L827.46 208.65L829.07 210.04L830.68 211.44L832.29 212.83L833.9 214.23L835.51 215.62L837.12 217.02L838.73 218.41L840.34 219.81L841.96 221.21L843.57 222.6L845.18 224L846.79 225.4L848.4 226.8L850.01 228.2L851.62 229.59L853.23 230.99L854.84 232.39L856.45 233.79L858.06 235.19L859.67 236.59L861.28 237.99L862.89 239.39L864.5 240.79L866.11 242.19L867.72 243.59L869.33 244.99L870.94 246.39L872.55 247.79L874.16 249.19L875.77 250.59L877.38 251.99L878.99 253.39L880.6 254.79L882.21 256.19L883.82 257.59L885.43 258.99L887.04 260.39L888.66 261.79L890.27 263.19L891.88 264.6L893.49 266L895.1 267.4L896.71 268.8L898.32 270.2L899.93 271.6L901.54 273L903.15 274.4L904.76 275.8L906.37 277.21L907.98 278.61L909.59 280.01L911.2 281.41L912.81 282.81L914.42 284.21L916.03 285.61L917.64 287.02L919.25 288.42L920.86 289.82L922.47 291.22L924.08 292.62L925.69 294.02L927.3 295.42L928.91 296.83L930.52 298.23L932.13 299.63L933.74 301.03L935.36 302.43L936.97 303.83L938.58 305.24L940.19 306.64L941.8 308.04L943.41 309.44L945.02 310.84L946.63 312.24L948.24 313.65L949.85 315.05L951.46 316.45L953.07 317.85L954.68 319.25L956.29 320.65L957.9 322.06L959.51 323.46L961.12 324.86L962.73 326.26L964.34 327.66L965.95 329.06L967.56 330.47L969.17 331.87L970.78 333.27L972.39 334.67L974 336.07L975.61 337.47L977.22 338.88L978.83 340.28L980.44 341.68L982.06 343.08L983.67 344.48L985.28 345.89L986.89 347.29L988.5 348.69L990.11 350.09L991.72 351.49L993.33 352.89L994.94 354.3L996.55 355.7L998.16 357.1L999.77 358.5L1001.38 359.9L1002.99 361.3L1004.6 362.71L1006.21 364.11L1007.82 365.51L1009.43 366.91L1011.04 368.31L1012.65 369.71L1014.26 371.12L1015.87 372.52L1017.48 373.92L1019.09 375.32L1020.7 376.72L1022.31 378.13L1023.92 379.53L1025.53 380.93L1027.14 382.33L1028.76 383.73L1030.37 385.13L1031.98 386.54L1033.59 387.94L1035.2 389.34L1036.81 390.74L1038.42 392.14L1040.03 393.54L1041.64 394.95L1043.25 396.35L1044.86 397.75L1046.47 399.15L1048.08 400.55L1049.69 401.96L1051.3 403.36L1052.91 404.76L1054.52 406.16L1056.13 407.56L1057.74 408.96L1059.35 410.37L1060.96 411.77L1062.57 413.17L1064.18 414.57L1065.79 415.97L1067.4 417.37L1069.01 418.78L1070.62 420.18L1072.23 421.58L1073.84 422.98L1075.46 424.38L1077.07 425.78L1078.68 427.19L1080.29 428.59L1081.9 429.99L1083.51 431.39L1085.12 432.79L1086.73 434.2L1088.34 435.6L1089.95 437" fill="none" stroke="#111" stroke-width="1" stroke-linejoin="round"/>
+<path d="M696.15 138.49L1111.65 438" fill="none" stroke="#7b1413" stroke-width="1.2" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<circle cx="647.1" cy="333.33" r="3.2" fill="#111111"/>
+<circle cx="663.21" cy="241.8" r="3.2" fill="#111111"/>
+<circle cx="679.31" cy="175.47" r="3.2" fill="#111111"/>
+<circle cx="687.36" cy="153.8" r="3.2" fill="#111111"/>
+<circle cx="695.41" cy="139.47" r="3.2" fill="#111111"/>
+<circle cx="703.47" cy="136.63" r="3.2" fill="#111111"/>
+<circle cx="711.52" cy="156.09" r="3.2" fill="#111111"/>
+<circle cx="719.57" cy="172.97" r="3.2" fill="#111111"/>
+<circle cx="727.62" cy="169.57" r="3.2" fill="#111111"/>
+<circle cx="743.72" cy="181.7" r="3.2" fill="#111111"/>
+<circle cx="759.83" cy="189.61" r="3.2" fill="#111111"/>
+<circle cx="775.93" cy="199.26" r="3.2" fill="#111111"/>
+<circle cx="792.03" cy="207.79" r="3.2" fill="#111111"/>
+<circle cx="808.14" cy="219.9" r="3.2" fill="#111111"/>
+<circle cx="824.24" cy="232.11" r="3.2" fill="#111111"/>
+<circle cx="856.45" cy="256.54" r="3.2" fill="#111111"/>
+<circle cx="888.66" cy="280.97" r="3.2" fill="#111111"/>
+<circle cx="920.86" cy="305.29" r="3.2" fill="#111111"/>
+<circle cx="953.07" cy="329.78" r="3.2" fill="#111111"/>
+<circle cx="985.28" cy="354.13" r="3.2" fill="#111111"/>
+<circle cx="1017.48" cy="378.53" r="3.2" fill="#111111"/>
+<circle cx="1033.59" cy="390.68" r="3.2" fill="#111111"/>
+<circle cx="1049.69" cy="403.11" r="3.2" fill="#111111"/>
+<circle cx="1065.79" cy="415.65" r="3.2" fill="#111111"/>
+<circle cx="1075.46" cy="422.9" r="3.2" fill="#111111"/>
+<circle cx="1081.9" cy="428.27" r="3.2" fill="#111111"/>
+<circle cx="647.1" cy="333.33" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="663.21" cy="241.8" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="679.31" cy="175.47" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="687.36" cy="153.8" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="695.41" cy="174.13" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="703.47" cy="164.03" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="711.52" cy="156.12" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="719.57" cy="152.69" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="727.62" cy="158.8" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="743.72" cy="171.03" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="759.83" cy="183.24" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="775.93" cy="195.45" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="792.03" cy="207.68" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="808.14" cy="219.85" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="824.24" cy="232.06" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="856.45" cy="256.56" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="888.66" cy="280.93" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="920.86" cy="305.39" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="953.07" cy="329.79" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="985.28" cy="354.06" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="1017.48" cy="378.51" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="1033.59" cy="390.75" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="1049.69" cy="402.71" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="1065.79" cy="415.52" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="1075.46" cy="422.6" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<circle cx="1081.9" cy="427.75" r="4.2" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+</g>
+<path d="M631 82V438H1098" fill="none" stroke="#111111" stroke-width="1"/>
+<line x1="631" y1="438" x2="631" y2="442" stroke="#111111"/>
+<text x="631" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="711.52" y1="438" x2="711.52" y2="442" stroke="#111111"/>
+<text x="711.52" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">25</text>
+<line x1="792.03" y1="438" x2="792.03" y2="442" stroke="#111111"/>
+<text x="792.03" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">50</text>
+<line x1="872.55" y1="438" x2="872.55" y2="442" stroke="#111111"/>
+<text x="872.55" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">75</text>
+<line x1="953.07" y1="438" x2="953.07" y2="442" stroke="#111111"/>
+<text x="953.07" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">100</text>
+<line x1="1033.59" y1="438" x2="1033.59" y2="442" stroke="#111111"/>
+<text x="1033.59" y="454" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">125</text>
+<line x1="627" y1="438" x2="631" y2="438" stroke="#111111"/>
+<text x="624" y="441.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0</text>
+<line x1="627" y1="349" x2="631" y2="349" stroke="#111111"/>
+<text x="624" y="352.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">500</text>
+<line x1="627" y1="260" x2="631" y2="260" stroke="#111111"/>
+<text x="624" y="263.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">1,000</text>
+<line x1="627" y1="171" x2="631" y2="171" stroke="#111111"/>
+<text x="624" y="174.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">1,500</text>
+<line x1="627" y1="82" x2="631" y2="82" stroke="#111111"/>
+<text x="624" y="85.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">2,000</text>
+<text x="864.5" y="472" font-size="11.5" text-anchor="middle" fill="#111111">Initial homogeneous density ρh (veh/km)</text>
+<text transform="translate(583 260) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#111111">Flow (veh/h)</text>
+<rect x="764" y="88" width="328" height="83" fill="#ffffff" fill-opacity="0.92"/>
+<line x1="768" y1="99" x2="788" y2="99" stroke="#111" stroke-width="1"/>
+
+<text x="794" y="102.5" font-size="10.5" fill="#111111">equilibrium flow Qe(ρ)</text>
+<line x1="768" y1="114" x2="788" y2="114" stroke="#7b1413" stroke-width="1.2" stroke-dasharray="5 3"/>
+
+<text x="794" y="117.5" font-size="10.5" fill="#111111">jam line fit (large perturbation, 25-60 veh/km)</text>
+<circle cx="778" cy="129" r="3" fill="#111111"/>
+<text x="794" y="132.5" font-size="10.5" fill="#111111">ring average, small perturbation</text>
+<circle cx="778" cy="144" r="3" fill="#fff" stroke="#7b1413" stroke-width="1.2"/>
+<text x="794" y="147.5" font-size="10.5" fill="#111111">ring average, large perturbation</text>
+<line x1="768" y1="159" x2="788" y2="159" stroke="#111" stroke-width="1.2" stroke-dasharray="2 2"/>
+
+<text x="794" y="162.5" font-size="10.5" fill="#111111">Q_out = 1689 veh/h, Treiber et al. 2000 (Fig. 5)</text>
+<text x="12" y="502" font-size="10.5" fill="#555555">Jam line: least-squares fit of ring-average flow against density; slope -13.0 km/h, meets Qe(ρ) at ρout = 20.2 veh/km, Q_out = 1683 veh/h; reaches zero flow at 149.2 veh/km.</text>
+<text x="12" y="516" font-size="10.5" fill="#555555">Small perturbation: one vehicle 0.01 m/s slower at t = 0. Large: one vehicle brakes at 9 m/s^2 and stands until t = 15 s. Hatched: string-unstable densities from the linear analysis (docs/EXPLANATION.md).</text>
+</svg>

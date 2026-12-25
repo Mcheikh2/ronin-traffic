@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronin Traffic: measured results</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="module" src="/dist/demo/results.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="title-block">
+    <p class="kicker">Ronin Traffic <span class="sep">/</span> experiment E02 <span class="sep">/</span> measured results</p>
+    <h1>What the simulator measures, compared with the papers</h1>
+  </div>
+  <dl class="meta">
+    <div><dt>Produced by</dt><dd>npm run experiments</dd></div>
+    <div><dt>Numbers and method</dt><dd>docs/RESULTS.md</dd></div>
+  </dl>
+  <nav class="pages" aria-label="Pages">
+    <a href="/">Simulation</a>
+    <a href="/results" aria-current="page">Measured results</a>
+  </nav>
+</header>
+<main class="report">
+  <p class="lead">Every chart below is drawn by <code>experiments/run-all.ts</code> from data it has just measured. The tables, seeds, configurations and the machine they ran on are in <code>docs/RESULTS.md</code>; the models and the derivation of the linear stability check are in <code>docs/EXPLANATION.md</code>.</p>
+
+  <figure>
+    <img src="/results/growth.svg" alt="Standard deviation of vehicle speeds against time on a 2 km ring for four densities, with the slopes predicted by linear stability theory." width="900" height="470">
+    <figcaption><b>1.</b> Check of the simulator against linear stability theory: a tiny perturbation grows or decays at the rate of the least stable eigenmode of the linearised model.</figcaption>
+  </figure>
+  <figure>
+    <img src="/results/ring-stability.svg" alt="Stability diagram and fundamental diagram measured on a 4 km ring road with the parameters of Treiber, Hennecke and Helbing 2000." width="1120" height="520">
+    <figcaption><b>2.</b> The procedure of Treiber, Hennecke and Helbing (2000), Fig. 4, repeated: smallest and largest local density after small and large perturbations, and the ring-average flow with the fitted jam line.</figcaption>
+  </figure>
+  <figure>
+    <img src="/results/phantom-jam.svg" alt="Time-space diagram of a 2 km ring in which stop-and-go waves grow from a 0.1 m/s disturbance." width="1000" height="500">
+    <figcaption><b>3.</b> A phantom jam: no bottleneck, no incident, only a 0.1 m/s disturbance in unstable traffic.</figcaption>
+  </figure>
+  <figure>
+    <img src="/results/lane-changes.svg" alt="Lane changes per kilometre and hour against density for MOBIL politeness 0 and 1." width="900" height="480">
+    <figcaption><b>4.</b> MOBIL lane-change rate against density, compared with the peaks reported by Kesting, Treiber and Helbing (2007), Fig. 3.</figcaption>
+  </figure>
+  <figure>
+    <img src="/results/signals.svg" alt="Delay, stops and throughput of a 3 by 3 signal grid under fixed-time, Webster-timed and actuated control." width="1200" height="470">
+    <figcaption><b>5.</b> Fixed-time against actuated signals on a 3 x 3 grid of one-way streets.</figcaption>
+  </figure>
+  <figure>
+    <img src="/results/onramp.svg" alt="Flow past an on-ramp merge and speeds upstream as main-road demand rises." width="1000" height="440">
+    <figcaption><b>6.</b> The on-ramp merge as a bottleneck.</figcaption>
+  </figure>
+  <figure>
+    <img src="/results/performance.svg" alt="Wall time per simulation step against the number of vehicles, log-log." width="900" height="470">
+    <figcaption><b>7.</b> Cost of one simulation step against the number of vehicles, in Node.js.</figcaption>
+  </figure>
+</main>
+</body>
+</html>

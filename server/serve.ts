@@ -58,11 +58,17 @@ function send(res: ServerResponse, status: number, body: string): void {
   res.end(body);
 }
 
+/** A file a request may read, and the mount directory it must stay inside. */
+export interface ResolvedPath {
+  readonly file: string;
+  readonly base: string;
+}
+
 /**
  * Map a request path to a file inside one of the mounts, or null when it must be refused.
  * Exported for tests.
  */
-export function resolveRequestPath(root: string, rawUrl: string): string | null {
+export function resolveRequestPath(root: string, rawUrl: string): ResolvedPath | null {
   const q = rawUrl.indexOf("?");
   const rawPath = q >= 0 ? rawUrl.slice(0, q) : rawUrl;
   if (!rawPath.startsWith("/")) return null;
@@ -72,11 +78,11 @@ export function resolveRequestPath(root: string, rawUrl: string): string | null 
   } catch {
     return null;
   }
-  // Refuse anything that could change meaning after decoding: NUL, backslashes, drive letters,
-  // dot segments, control characters.
-  if (/[\u0000-\u001f\u007f\\]/.test(decoded)) return null;
+  // Refuse anything that could change meaning after decoding: NUL and control characters,
+  // backslashes, colons (drive letters, NTFS alternate data streams), dot segments.
+  if (/[\u0000-\u001f\u007f\\:]/.test(decoded)) return null;
   if (decoded.split("/").some((seg) => seg === ".." || seg === ".")) return null;
-  if (/^\/[a-zA-Z]:/.test(decoded) || decoded.includes("//")) return null;
+  if (decoded.includes("//")) return null;
   const pathname = decoded === "/" ? "/index.html" : decoded === "/results" || decoded === "/results/" ? "/results.html" : decoded;
   for (const m of MOUNTS) {
     if (!pathname.startsWith(m.prefix)) continue;
@@ -87,7 +93,7 @@ export function resolveRequestPath(root: string, rawUrl: string): string | null 
     const base = path.resolve(root, m.dir);
     const full = path.resolve(base, rel);
     if (!full.startsWith(base + path.sep)) return null;
-    return full;
+    return { file: full, base };
   }
   return null;
 }
@@ -107,15 +113,15 @@ export function createDemoServer(options: ServeOptions): Server {
       res.setHeader("Allow", "GET, HEAD");
       return send(res, 405, "Method not allowed\n");
     }
-    const file = resolveRequestPath(root, req.url ?? "/");
-    if (!file) return send(res, 404, "Not found\n");
+    const resolved = resolveRequestPath(root, req.url ?? "/");
+    if (!resolved) return send(res, 404, "Not found\n");
     let real: string;
     try {
-      real = realpathSync(file);
+      real = realpathSync(resolved.file);
       const st = statSync(real);
       if (!st.isFile()) return send(res, 404, "Not found\n");
-      // A symbolic link must not lead out of the project.
-      if (!real.startsWith(realpathSync(root) + path.sep)) return send(res, 404, "Not found\n");
+      // A symbolic link must not lead out of its mount directory.
+      if (!real.startsWith(realpathSync(resolved.base) + path.sep)) return send(res, 404, "Not found\n");
       res.writeHead(200, {
         ...SECURITY_HEADERS,
         "Content-Type": CONTENT_TYPES[path.extname(real).toLowerCase()] ?? "application/octet-stream",
@@ -143,9 +149,10 @@ export function listen(server: Server, port: number): Promise<number> {
   });
 }
 
-function parsePort(argv: readonly string[]): number {
+/** Port from --port or RONIN_TRAFFIC_PORT; must lie in PORT_RANGE. Exported for tests. */
+export function parsePort(argv: readonly string[], env: NodeJS.ProcessEnv = process.env): number {
   const i = argv.indexOf("--port");
-  const raw = i >= 0 ? argv[i + 1] : process.env["RONIN_TRAFFIC_PORT"];
+  const raw = i >= 0 ? argv[i + 1] : env["RONIN_TRAFFIC_PORT"];
   if (raw === undefined) return DEFAULT_PORT;
   const port = Number(raw);
   if (!Number.isInteger(port) || port < PORT_RANGE[0] || port > PORT_RANGE[1]) {
@@ -164,7 +171,9 @@ if (isMain) {
   listen(server, port)
     .then((p) => console.log(`Ronin Traffic demo: http://${HOST}:${p}/  (Ctrl+C to stop)`))
     .catch((err: unknown) => {
-      console.error(`could not start the demo server: ${err instanceof Error ? err.message : String(err)}`);
+      const code = (err as { code?: string }).code;
+      const hint = code === "EADDRINUSE" ? ` (port ${port} is in use: pass --port with a free port in ${PORT_RANGE[0]}-${PORT_RANGE[1]})` : "";
+      console.error(`could not start the demo server: ${err instanceof Error ? err.message : String(err)}${hint}`);
       process.exit(1);
     });
 }

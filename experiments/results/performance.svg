@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="'Fira Sans', 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="performance-title">
+<title id="performance-title">Simulation cost per step against vehicle count (Node.js, one thread)</title>
+<defs><pattern id="performance-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#d4d4d4" stroke-width="1.4"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="22" font-size="15" font-weight="600" fill="#111111">Simulation cost per step against vehicle count (Node.js, one thread)</text>
+<text x="12" y="40" font-size="11.5" fill="#555555">Median of repeated batches; dt 0.25 s. The dashed line is one 60 Hz frame: below it, one simulation step fits in a frame.</text>
+<clipPath id="performance-p0-clip"><rect x="70" y="66" width="808" height="336"/></clipPath>
+<line x1="250.47" y1="66" x2="250.47" y2="402" stroke="#e9e9e9"/>
+<line x1="430.95" y1="66" x2="430.95" y2="402" stroke="#e9e9e9"/>
+<line x1="611.42" y1="66" x2="611.42" y2="402" stroke="#e9e9e9"/>
+<line x1="791.89" y1="66" x2="791.89" y2="402" stroke="#e9e9e9"/>
+<line x1="70" y1="334.8" x2="878" y2="334.8" stroke="#e9e9e9"/>
+<line x1="70" y1="267.6" x2="878" y2="267.6" stroke="#e9e9e9"/>
+<line x1="70" y1="200.4" x2="878" y2="200.4" stroke="#e9e9e9"/>
+<line x1="70" y1="133.2" x2="878" y2="133.2" stroke="#e9e9e9"/>
+<g clip-path="url(#performance-p0-clip)">
+<line x1="70" y1="118.29" x2="878" y2="118.29" stroke="#111" stroke-width="1.2" stroke-dasharray="6 3"/>
+<path d="M430.95 296.72L517.05 262.03L611.42 224.7L697.53 192.06L791.89 134.86" fill="none" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="430.95" cy="296.72" r="3.2" fill="#111"/>
+<circle cx="517.05" cy="262.03" r="3.2" fill="#111"/>
+<circle cx="611.42" cy="224.7" r="3.2" fill="#111"/>
+<circle cx="697.53" cy="192.06" r="3.2" fill="#111"/>
+<circle cx="791.89" cy="134.86" r="3.2" fill="#111"/>
+<path d="M430.95 233.12L517.05 197.78L611.42 164.79L697.53 113.7L791.89 69.04" fill="none" stroke="#7b1413" stroke-width="1.3" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<rect x="427.75" y="229.92" width="6.4" height="6.4" fill="#7b1413"/>
+<rect x="513.85" y="194.58" width="6.4" height="6.4" fill="#7b1413"/>
+<rect x="608.22" y="161.59" width="6.4" height="6.4" fill="#7b1413"/>
+<rect x="694.33" y="110.5" width="6.4" height="6.4" fill="#7b1413"/>
+<rect x="788.69" y="65.84" width="6.4" height="6.4" fill="#7b1413"/>
+<polygon points="220.25,344.38 224.85,352.58 215.65,352.58" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<polygon points="409.54,274.13 414.14,282.33 404.94,282.33" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<polygon points="493.7,228.56 498.3,236.76 489.1,236.76" fill="#fff" stroke="#111" stroke-width="1.2"/>
+</g>
+<path d="M70 66V402H878" fill="none" stroke="#111111" stroke-width="1"/>
+<line x1="70" y1="402" x2="70" y2="406" stroke="#111111"/>
+<text x="70" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">10</text>
+<line x1="250.47" y1="402" x2="250.47" y2="406" stroke="#111111"/>
+<text x="250.47" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">100</text>
+<line x1="430.95" y1="402" x2="430.95" y2="406" stroke="#111111"/>
+<text x="430.95" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">1,000</text>
+<line x1="611.42" y1="402" x2="611.42" y2="406" stroke="#111111"/>
+<text x="611.42" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">10,000</text>
+<line x1="791.89" y1="402" x2="791.89" y2="406" stroke="#111111"/>
+<text x="791.89" y="418" font-size="10.5" text-anchor="middle" fill="#111111" font-family="'Fira Mono', Consolas, monospace">100,000</text>
+<line x1="66" y1="402" x2="70" y2="402" stroke="#111111"/>
+<text x="63" y="405.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0.001</text>
+<line x1="66" y1="334.8" x2="70" y2="334.8" stroke="#111111"/>
+<text x="63" y="338.3" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0.01</text>
+<line x1="66" y1="267.6" x2="70" y2="267.6" stroke="#111111"/>
+<text x="63" y="271.1" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">0.1</text>
+<line x1="66" y1="200.4" x2="70" y2="200.4" stroke="#111111"/>
+<text x="63" y="203.9" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">1</text>
+<line x1="66" y1="133.2" x2="70" y2="133.2" stroke="#111111"/>
+<text x="63" y="136.7" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">10</text>
+<line x1="66" y1="66" x2="70" y2="66" stroke="#111111"/>
+<text x="63" y="69.5" font-size="10.5" text-anchor="end" fill="#111111" font-family="'Fira Mono', Consolas, monospace">100</text>
+<text x="474" y="436" font-size="11.5" text-anchor="middle" fill="#111111">Vehicles in the simulation</text>
+<text transform="translate(22 234) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#111111">Wall time per simulation step (ms)</text>
+<rect x="78" y="72" width="250" height="68" fill="#ffffff" fill-opacity="0.92"/>
+<line x1="82" y1="83" x2="102" y2="83" stroke="#111" stroke-width="1.3"/>
+<circle cx="92" cy="83" r="3" fill="#111"/>
+<text x="108" y="86.5" font-size="10.5" fill="#111111">ring, 1 lane, IDM</text>
+<line x1="82" y1="98" x2="102" y2="98" stroke="#7b1413" stroke-width="1.3" stroke-dasharray="5 3"/>
+<rect x="89" y="95" width="6" height="6" fill="#7b1413"/>
+<text x="108" y="101.5" font-size="10.5" fill="#111111">ring, 3 lanes, IDM + MOBIL</text>
+<polygon points="92,109.25 95.45,115.4 88.55,115.4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="108" y="116.5" font-size="10.5" fill="#111111">grids 3x3 / 10x10 / 20x20, actuated</text>
+<line x1="82" y1="128" x2="102" y2="128" stroke="#111" stroke-width="1.2" stroke-dasharray="6 3"/>
+
+<text x="108" y="131.5" font-size="10.5" fill="#111111">16.7 ms: one frame at 60 Hz</text>
+<text x="12" y="466" font-size="10.5" fill="#555555">Measured on a shared workstation where other jobs may have been running; an idle machine may be faster.</text>
+</svg>

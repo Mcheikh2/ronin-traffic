@@ -1,0 +1,112 @@
+{
+ "chrome": "159.0.8154.113",
+ "headless": true,
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+ "devicePixelRatio": 1,
+ "canvas": {
+  "width": 1132,
+  "height": 554
+ },
+ "rows": [
+  {
+   "scenario": "ring, 1 lane, IDM",
+   "vehicles": 1000,
+   "stepMs": 0.026336831585697267,
+   "drawMs": 0.5,
+   "workMs": 0.5,
+   "frameIntervalMs": 5.599999999999909,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 1 lane, IDM",
+   "vehicles": 3000,
+   "stepMs": 0.06716641678713609,
+   "drawMs": 0.7000000029802322,
+   "workMs": 0.8999999910593033,
+   "frameIntervalMs": 5.599999999999909,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 1 lane, IDM",
+   "vehicles": 10000,
+   "stepMs": 0.2463869463938933,
+   "drawMs": 2.4000000059604645,
+   "workMs": 2.8999999910593033,
+   "frameIntervalMs": 5.599999999999909,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 1 lane, IDM",
+   "vehicles": 30000,
+   "stepMs": 1.1483333334326744,
+   "drawMs": 6.5999999940395355,
+   "workMs": 8,
+   "frameIntervalMs": 11,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 1 lane, IDM",
+   "vehicles": 100000,
+   "stepMs": 4.865217390915622,
+   "drawMs": 21.5,
+   "workMs": 26.900000005960464,
+   "frameIntervalMs": 27.800000000000182,
+   "frames": 60
+  },
+  {
+   "scenario": "ring, 3 lanes, IDM + MOBIL",
+   "vehicles": 1000,
+   "stepMs": 0.23427762040504316,
+   "drawMs": 1,
+   "workMs": 1.3999999910593033,
+   "frameIntervalMs": 5.599999999998545,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 3 lanes, IDM + MOBIL",
+   "vehicles": 3000,
+   "stepMs": 0.7986666667461395,
+   "drawMs": 1.3999999910593033,
+   "workMs": 2.2999999970197678,
+   "frameIntervalMs": 5.599999999998545,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 3 lanes, IDM + MOBIL",
+   "vehicles": 10000,
+   "stepMs": 2.9413043477612995,
+   "drawMs": 3.3000000044703484,
+   "workMs": 6.799999997019768,
+   "frameIntervalMs": 5.600000000000364,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 3 lanes, IDM + MOBIL",
+   "vehicles": 30000,
+   "stepMs": 11.441666667660078,
+   "drawMs": 9.049999997019768,
+   "workMs": 24.049999997019768,
+   "frameIntervalMs": 27.69999999999891,
+   "frames": 120
+  },
+  {
+   "scenario": "ring, 3 lanes, IDM + MOBIL",
+   "vehicles": 100000,
+   "stepMs": 71.62000000178814,
+   "drawMs": 30.600000001490116,
+   "workMs": 107.79999999701977,
+   "frameIntervalMs": 111.09999999999854,
+   "frames": 60
+  }
+ ],
+ "machine": {
+  "cpu": "AMD Ryzen 9 7900X 12-Core Processor",
+  "cores": 24,
+  "memoryGiB": 63,
+  "os": "Windows_NT 10.0.26300 (x64)",
+  "node": "v24.21.0",
+  "date": "2026-12-25",
+  "commit": "3415a3f (with uncommitted changes)"
+ },
+ "seconds": 29.213
+}
