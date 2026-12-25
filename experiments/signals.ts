@@ -73,13 +73,20 @@ interface RunResult {
   readonly maxOuts: number;
   readonly violations: number;
   readonly cycle: number;
+  /** Vehicles that left the network in the last 10 min of the run (or the last half, if shorter). */
+  readonly exitsAtEnd: number;
+  /** 1 when none did: the network had locked up. */
+  readonly locked: number;
 }
 
 function runGrid(grid: GridScenario, warm: number, measure: number): RunResult {
   const sim = grid.sim;
   sim.run(warm);
   const exitedBefore = sim.stats.exited;
-  sim.run(measure);
+  const tail = Math.min(600, measure / 2);
+  sim.run(measure - tail);
+  const exitedLate = sim.stats.exited;
+  sim.run(tail);
   const end = warm + measure;
   const trips = sim.trips.filter((t) => t.departTime >= warm && t.exitTime <= end + 1e-9);
   let gapOuts = 0;
@@ -102,6 +109,8 @@ function runGrid(grid: GridScenario, warm: number, measure: number): RunResult {
     maxOuts,
     violations: sim.stats.redLightViolations,
     cycle: cycles.length ? mean(cycles) : grid.control === "fixed" ? FIXED_GREENS[0] + FIXED_GREENS[1] + 10 : NaN,
+    exitsAtEnd: sim.stats.exited - exitedLate,
+    locked: sim.stats.exited - exitedLate === 0 ? 1 : 0,
   };
 }
 
@@ -201,7 +210,7 @@ export async function run(ctx: Context): Promise<Outcome> {
       const a: Agg = { control, h, v, demand: 3 * h + 3 * v, runs };
       grid.push(a);
       ctx.log(
-        `  grid ${h}/${v} veh/h per entry ${control.padEnd(8)} throughput ${fmt(avg(a, "throughput"), 0)} of ${a.demand} veh/h, delay ${fmt(avg(a, "delay"), 1)} s, stops ${fmt(avg(a, "stops"), 2)}, backlog ${fmt(avg(a, "backlog"), 0)}`,
+        `  grid ${h}/${v} veh/h per entry ${control.padEnd(8)} throughput ${fmt(avg(a, "throughput"), 0)} of ${a.demand} veh/h, delay ${fmt(avg(a, "delay"), 1)} s, stops ${fmt(avg(a, "stops"), 2)}, backlog ${fmt(avg(a, "backlog"), 0)}, locked up ${a.runs.filter((r) => r.locked === 1).length}/${a.runs.length}`,
       );
     }
   }
@@ -229,6 +238,10 @@ export async function run(ctx: Context): Promise<Outcome> {
   const maxDelay = Math.max(...grid.filter((a) => a.h === a.v).map((a) => avg(a, "delay") + dev(a, "delay")));
   const maxStops = Math.max(...grid.filter((a) => a.h === a.v).map((a) => avg(a, "stops")));
   const maxDemand = Math.max(...balanced) * 6;
+  const locked = grid.filter((a) => a.h === a.v && a.runs.some((r) => r.locked === 1));
+  const lockNote = locked.length
+    ? `Locked up (no vehicle left in the last 10 min): ${locked.map((a) => `${a.control} at ${a.h} veh/h per entry in ${a.runs.filter((r) => r.locked === 1).length} of ${a.runs.length} runs`).join("; ")}. Other runs and controls never locked up.`
+    : "No run locked up.";
   const svg = renderFigure({
     id: "signals",
     width: 1200,
@@ -258,7 +271,10 @@ export async function run(ctx: Context): Promise<Outcome> {
         legend: "top-left",
       },
     ],
-    footnote: ["Points: mean over seeds; bars: one standard deviation. Trips that had not finished at the end are not in (a) and (b); see the 'in network or waiting' column in docs/RESULTS.md."],
+    footnote: [
+      "Points: mean over seeds; bars: one standard deviation. Trips that had not finished at the end are not in (a) and (b); see the 'in network or waiting' column in docs/RESULTS.md.",
+      lockNote,
+    ],
   });
 
   // ---------------------------------------------------------------- markdown
@@ -282,6 +298,7 @@ export async function run(ctx: Context): Promise<Outcome> {
     fmt(avg(a, "delay"), 1) + (seeds.length > 1 ? ` ± ${fmt(dev(a, "delay"), 1)}` : ""),
     fmt(avg(a, "stops"), 2),
     fmt(avg(a, "backlog"), 0),
+    `${a.runs.filter((r) => r.locked === 1).length} of ${a.runs.length}`,
     a.control === "actuated" ? `${fmt(avg(a, "gapOuts"), 0)} / ${fmt(avg(a, "maxOuts"), 0)}` : "",
     fmt(avg(a, "violations"), 0),
   ]);
@@ -309,7 +326,9 @@ export async function run(ctx: Context): Promise<Outcome> {
     "",
     "**3 x 3 grid** (demand per entry for the east-west / north-south streets; 3 entries each)",
     "",
-    table(["Demand per entry (veh/h)", "Total demand (veh/h)", "Control", "Cycle (s)", "Throughput (veh/h)", "Delay (s/veh)", "Stops", "In network or waiting at end", "Gap-outs / max-outs", "Red-light runs"], gridRows),
+    table(["Demand per entry (veh/h)", "Total demand (veh/h)", "Control", "Cycle (s)", "Throughput (veh/h)", "Delay (s/veh)", "Stops", "In network or waiting at end", "Runs locked up", "Gap-outs / max-outs", "Red-light runs"], gridRows),
+    "",
+    `A run counts as locked up when no vehicle left the network during its last ${Math.min(600, measure / 2) / 60} min: queues had filled the links around a block and every vehicle in them was waiting for another. Per-run throughputs are in \`experiments/results/signals.json\`.`,
     "",
     `**Where green time goes at ${heavy} / ${heavy} veh/h per entry** (seed ${seeds[0]}, ${ctx.quick ? 10 : 30} min after the warm-up, sampled every second over all 18 approaches)`,
     "",

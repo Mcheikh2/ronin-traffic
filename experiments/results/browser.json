@@ -11,52 +11,52 @@
   {
    "scenario": "ring, 1 lane, IDM",
    "vehicles": 1000,
-   "stepMs": 0.026336831585697267,
+   "stepMs": 0.023199999998013178,
    "drawMs": 0.5,
-   "workMs": 0.5,
+   "workMs": 0.5999999940395355,
    "frameIntervalMs": 5.599999999999909,
    "frames": 120
   },
   {
    "scenario": "ring, 1 lane, IDM",
    "vehicles": 3000,
-   "stepMs": 0.06716641678713609,
-   "drawMs": 0.7000000029802322,
-   "workMs": 0.8999999910593033,
+   "stepMs": 0.06496666666865349,
+   "drawMs": 0.7999999970197678,
+   "workMs": 0.9000000059604645,
    "frameIntervalMs": 5.599999999999909,
    "frames": 120
   },
   {
    "scenario": "ring, 1 lane, IDM",
    "vehicles": 10000,
-   "stepMs": 0.2463869463938933,
-   "drawMs": 2.4000000059604645,
-   "workMs": 2.8999999910593033,
-   "frameIntervalMs": 5.599999999999909,
+   "stepMs": 0.33772893773985435,
+   "drawMs": 2.3999999910593033,
+   "workMs": 2.7999999970197678,
+   "frameIntervalMs": 5.599999999999454,
    "frames": 120
   },
   {
    "scenario": "ring, 1 lane, IDM",
    "vehicles": 30000,
-   "stepMs": 1.1483333334326744,
-   "drawMs": 6.5999999940395355,
-   "workMs": 8,
-   "frameIntervalMs": 11,
+   "stepMs": 1.0852760736561993,
+   "drawMs": 6.5,
+   "workMs": 7.799999997019768,
+   "frameIntervalMs": 5.600000000000364,
    "frames": 120
   },
   {
    "scenario": "ring, 1 lane, IDM",
    "vehicles": 100000,
-   "stepMs": 4.865217390915622,
-   "drawMs": 21.5,
-   "workMs": 26.900000005960464,
-   "frameIntervalMs": 27.800000000000182,
+   "stepMs": 4.541379310447594,
+   "drawMs": 21.649999998509884,
+   "workMs": 27.05000000447035,
+   "frameIntervalMs": 27.799999999999272,
    "frames": 60
   },
   {
    "scenario": "ring, 3 lanes, IDM + MOBIL",
    "vehicles": 1000,
-   "stepMs": 0.23427762040504316,
+   "stepMs": 0.23457446809303253,
    "drawMs": 1,
    "workMs": 1.3999999910593033,
    "frameIntervalMs": 5.599999999998545,
@@ -65,37 +65,37 @@
   {
    "scenario": "ring, 3 lanes, IDM + MOBIL",
    "vehicles": 3000,
-   "stepMs": 0.7986666667461395,
-   "drawMs": 1.3999999910593033,
-   "workMs": 2.2999999970197678,
+   "stepMs": 0.7818181818568861,
+   "drawMs": 1.2000000029802322,
+   "workMs": 2,
    "frameIntervalMs": 5.599999999998545,
    "frames": 120
   },
   {
    "scenario": "ring, 3 lanes, IDM + MOBIL",
    "vehicles": 10000,
-   "stepMs": 2.9413043477612995,
-   "drawMs": 3.3000000044703484,
-   "workMs": 6.799999997019768,
+   "stepMs": 2.6815789475252756,
+   "drawMs": 3.1000000089406967,
+   "workMs": 6,
    "frameIntervalMs": 5.600000000000364,
    "frames": 120
   },
   {
    "scenario": "ring, 3 lanes, IDM + MOBIL",
    "vehicles": 30000,
-   "stepMs": 11.441666667660078,
-   "drawMs": 9.049999997019768,
-   "workMs": 24.049999997019768,
-   "frameIntervalMs": 27.69999999999891,
+   "stepMs": 9.73076923076923,
+   "drawMs": 7.950000002980232,
+   "workMs": 20.049999997019768,
+   "frameIntervalMs": 22.19999999999891,
    "frames": 120
   },
   {
    "scenario": "ring, 3 lanes, IDM + MOBIL",
    "vehicles": 100000,
-   "stepMs": 71.62000000178814,
-   "drawMs": 30.600000001490116,
-   "workMs": 107.79999999701977,
-   "frameIntervalMs": 111.09999999999854,
+   "stepMs": 58.440000000596044,
+   "drawMs": 28.349999994039536,
+   "workMs": 97.79999999701977,
+   "frameIntervalMs": 100,
    "frames": 60
   }
  ],
@@ -106,7 +106,7 @@
   "os": "Windows_NT 10.0.26300 (x64)",
   "node": "v24.21.0",
   "date": "2026-12-25",
-  "commit": "3415a3f (with uncommitted changes)"
+  "commit": "47ca4d0 (with uncommitted changes)"
  },
- "seconds": 29.213
+ "seconds": 27.916
 }
