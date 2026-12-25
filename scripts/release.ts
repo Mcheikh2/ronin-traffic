@@ -118,7 +118,7 @@ const buildText = [
   `Commit date:   ${commitDate}`,
   `Built:         ${built} (UTC)`,
   `Command:       npm run release${args.length ? ` -- ${args.map((a) => (/\s/.test(a) ? JSON.stringify(a) : a)).join(" ")}` : ""}`,
-  `               (node scripts/release.ts, in a clean checkout of the commit after npm ci; tree checked clean)`,
+  `               (node scripts/release.ts, after npm ci, in a checkout of the commit with no uncommitted changes)`,
   `               It runs: npm run build (tsc -p tsconfig.build.json); npm pack --json --pack-destination <this folder>;`,
   `               then writes the demo zip, copies LICENSE and THIRD_PARTY_NOTICES.md and writes SHA256SUMS.txt.`,
   `Tools:         Node.js ${process.version}, npm ${npm("--version").trim()}, TypeScript ${tsc.version}, ${os.type()} ${os.release()} (${os.arch()})`,

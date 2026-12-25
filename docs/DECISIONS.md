@@ -20,6 +20,17 @@ for the optional browser benchmark and the browser check of the demo. Tests use 
 follow one engineering-report style and are generated in Node without a browser; a dependency
 would bring its own look and weight.
 
+**Release zip written by the release script itself.** 2026-12-25. `scripts/release.ts` writes the
+demo zip with Node's `zlib` (deflate, CRC-32) in about 50 lines, because the `tar` and `zip`
+tools differ between Windows, macOS and Linux and a zip library would be a dependency for one
+file. Entry times are the commit date, so two builds of one commit hold the same files. Cost: no
+file permissions or directory entries in the zip; it was checked by extracting it with the
+Windows `tar` tool only.
+
+**Browser check outside `npm test`.** 2026-12-25. `tests/browser/demo-ui.ts` needs Google Chrome,
+which `npm test` should not require, so it is a separate command (`npm run test:browser`) and
+the CI workflow runs it on Linux only.
+
 ## Models
 
 **IDM desired gap with `max(0, ·)`.** 2026-12-25. `s* = s0 + max(0, vT + vΔv/(2√(ab)))`. Without
