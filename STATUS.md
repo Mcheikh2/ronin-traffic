@@ -4,25 +4,17 @@ Updated 2026-12-25.
 
 ## State
 
-Started. Folder, git repository, manifest and this file exist. Nothing is built yet.
-
-## Plan
-
-1. Research (at most 8 searches/fetches): existing simulators (SUMO, traffic-simulation.de / MovSim,
-   CityFlow, small JS projects), licences, maintenance, gaps. Read the IDM (Treiber, Hennecke, Helbing
-   2000) and MOBIL (Kesting, Treiber, Helbing 2007) papers. Write research/ronin-traffic.md.
-2. ARCHITECTURE.md: a DOM-free TypeScript library (`src/`), a browser demo (`demo/`), experiment
-   scripts (`experiments/`), tests (`tests/`).
-3. Library: seeded RNG, IDM, MOBIL, ballistic integration, links with lanes, ring road, on-ramp merge,
-   one-way grid with signalised intersections, fixed-time and actuated signal controllers, Edie
-   measurements, analytic equilibrium and linear string-stability of IDM.
-4. Experiments with one command: fundamental diagram, phantom-jam emergence against the linear
-   stability prediction, fixed-time against actuated throughput and delay, performance (vehicles per
-   frame budget). Results in docs/RESULTS.md with method, seed, configuration and machine.
-5. Browser demo on 127.0.0.1:47370 with live visualisation and parameter controls.
-6. Tests: unit tests, determinism test, server boundary tests; save the run to tests/last-run.txt.
-7. Screenshots, open-source package, fresh-clone check, release artifact in builds/ronin-traffic/.
+- Research done: `../../research/ronin-traffic.md` (8 searches/fetches; both papers read in full).
+- Library written (`src/`): seeded RNG, IDM, equilibrium and linear stability, MOBIL, network, simulation
+  engine (ballistic update), ring road, on-ramp merge, one-way signal grid with fixed-time, Webster-timed
+  and actuated control, saturation-flow measurement.
+- Tests: 60 pass (`npm test`), including a determinism test for every scenario and a check that the
+  simulated growth of a tiny perturbation matches the analytic finite-ring growth rate within 5 %.
+- Not yet: experiments and docs/RESULTS.md, browser demo, screenshots, open-source package, release.
 
 ## Next steps
 
-Step 1 (research).
+1. Experiment scripts (`experiments/`): fundamental diagram + stability diagram, growth rates, jam
+   speed/outflow, MOBIL lane-change rate, signals (fixed / Webster / actuated), performance.
+2. Browser demo on 127.0.0.1:47370 (`server/serve.ts` is written, untested so far).
+3. Screenshots, docs, fresh-clone check, builds/ronin-traffic/.
