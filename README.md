@@ -105,6 +105,10 @@ npm run test:browser        # drives the demo's controls in headless Chrome: 23 
 npm run release             # npm package + demo zip into release/ (refuses uncommitted changes)
 ```
 
+`npm run bench` and `npm run bench:browser` rewrite their own blocks of `docs/RESULTS.md`
+(section 7) and their files in `experiments/results/`, stamped with the commit and the command;
+the rest of RESULTS.md is left as it was.
+
 ## Use the library
 
 ```ts
