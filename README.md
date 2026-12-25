@@ -13,7 +13,8 @@ that move backwards through the traffic; the time-space diagram on the right sho
 bands.*
 
 Experiment E02 of RONIN Labs. Status: a working library, demo and experiment suite at version
-0.1.0; see [Known limitations](#known-limitations).
+0.1.1, checked by an independent review ([VERIFICATION.md](VERIFICATION.md)); see
+[Known limitations](#known-limitations).
 
 ## What, why and for whom
 
@@ -35,8 +36,9 @@ project checks itself against things that can be computed or have been published
 - fixed-time against actuated signals on a 3 x 3 grid, 5 seeds per point, including the runs in
   which the grid locked up.
 
-It also reports where it does not match: the jam front moves at −13 to −14 km/h here against
-about −15 km/h in the paper.
+It also reports where it does not match: the jam front moves at −13.0 to −13.8 km/h here against
+"about −15 km/h" in the paper. The paper's own formula and numbers give −14.1 km/h, and −13.8 km/h
+with this model's jam density ([RESULTS.md, section 2](docs/RESULTS.md#2-stability-diagram-and-fundamental-diagram-on-a-ring)).
 
 **For whom.** Students and teachers of traffic flow who want to see and change the mechanisms;
 developers who need plausible vehicle traffic in a game or a visualisation; researchers who want
@@ -58,7 +60,7 @@ a small, readable baseline to test an idea before moving to a full simulator suc
 | | |
 | :---: | :---: |
 | ![The test run](docs/screenshots/09-tests.png) | ![The browser check of the demo](docs/screenshots/10-browser-check.png) |
-| `npm test`: 70 tests | `npm run test:browser`: the demo's controls driven in headless Chrome |
+| `npm test`: 71 tests | `npm run test:browser`: the demo's controls driven in headless Chrome, 23 checks |
 
 All screenshots and the commands that made them are listed in
 [docs/screenshots/README.md](docs/screenshots/README.md).
@@ -93,13 +95,13 @@ parameters apply at once; scenario changes rebuild the network), and use Run, St
 ## Run the tests and the experiments
 
 ```sh
-npm test                    # 70 tests: models, determinism, server boundaries, examples
+npm test                    # 71 tests: models, determinism, server boundaries, examples
 npm run typecheck
 npm run experiments         # regenerates docs/RESULTS.md and experiments/results/ (about 2 min)
 npm run experiments:quick   # smoke test into .scratch/results-quick/, RESULTS.md untouched
 npm run bench               # Node.js performance only
 npm run bench:browser       # browser benchmark in headless Chrome (uses CHROME_PATH or installed Chrome)
-npm run test:browser        # drives the demo's controls in headless Chrome: 21 checks, same Chrome rule
+npm run test:browser        # drives the demo's controls in headless Chrome: 23 checks, same Chrome rule
 npm run release             # npm package + demo zip into release/ (refuses uncommitted changes)
 ```
 
@@ -156,7 +158,10 @@ how the code is organised in [ARCHITECTURE.md](ARCHITECTURE.md).
   `ns` (0-1000 veh/h per entry), `turn` (0-0.5), `size` (2-6); driver: `v0` (km/h), `T`, `a`, `b`,
   `s0`, `delta`; lane changes: `p`, `dath`, `bsafe`; `seed`; playback: `speed` (1, 5, 20, 60 or
   200 times real time), `t` (fast-forward to this many simulated seconds, at most 4 h), `paused=1`.
-  Out-of-range values are clamped. Example:
+  Out-of-range values are clamped, and the whole-number fields (`density`, `length`, `lanes`,
+  `main`, `ramp`, `ew`, `ns`, `size`, `v0`, `delta`, `seed`) are rounded. An address whose
+  network cannot be built (for example a short, dense, mixed ring whose trucks leave no room)
+  opens the scenario's default settings instead and says why in the caption. Example:
   `http://127.0.0.1:47370/?scenario=grid&control=actuated&ew=600&ns=600&t=900`.
 - **Server.** `--port <47370-47379>` or `RONIN_TRAFFIC_PORT`.
 - **Experiments.** `--quick` and `--only <ids>` (`growth`, `ring`, `phantom`, `lanes`, `signals`,
@@ -183,18 +188,20 @@ The full tables, methods, seeds, configurations and the machine are in
 | :--- | :--- | :--- |
 | Jam outflow, IDM Table I | 1689 veh/h | 1683-1691 veh/h |
 | Jam density | 140 veh/km | 142.3 veh/km |
-| Jam front velocity | about −15 km/h | −13.0 to −13.8 km/h (not explained yet) |
+| Jam front velocity | about −15 km/h (the paper's own formula and numbers give −14.1) | −13.0 to −13.8 km/h (−13.8 is that formula with this model's jam density, 142.9 veh/km) |
 | MOBIL lane-change peak, p = 1 / p = 0 | about 600 / 1100 per km and hour | 627 / 1586 (closed ring, not the paper's open road) |
 | Perturbation growth against linear theory | exact | within 3.3 % at dt 0.1 s, up to 18 % at 0.25 s |
 | Grid, below saturation | (no reference) | actuated control has the lowest delay up to 600 veh/h per entry |
 | Grid, oversaturated | (no reference) | Webster-timed control carries the most; actuated runs locked up in 1 of 5 (750) and 2 of 5 (900 veh/h per entry) |
-| One step, 100 000 vehicles, one lane | about 10⁵ vehicles in real time (2000, 433 MHz) | 5.1 ms per 0.25 s step in Node.js |
+| One step, 100 000 vehicles, one lane | about 10⁵ vehicles in real time (2000, 433 MHz) | 5.1 ms per 0.25 s step in Node.js (3.7 and 7.9 ms in the review's two reruns; shared machine) |
 
 ## Known limitations
 
-- **Two papers, two qualitative matches, one open gap.** The jam front speed differs from the
-  paper's by 8-13 % and the cause is not known. The lane-change comparison uses a closed ring, not
-  the paper's open road, so only the shape is compared.
+- **Two papers, two qualitative matches, one gap explained only on paper.** The jam front moves
+  8-13 % slower than the paper's "about −15 km/h", but the paper's own formula and numbers give
+  −14.1 km/h, and −13.8 km/h with this model's jam density. That explanation is arithmetic, not a
+  rerun of the paper's procedure. The lane-change comparison uses a closed ring, not the paper's
+  open road, so only the shape is compared.
 - **Simplified junctions.** Intersections are points with two non-conflicting phases on one-way
   streets: no left turns across traffic, no pedestrians, no blocking of the box. Signals are not
   coordinated (all offsets zero).
@@ -214,8 +221,8 @@ The full tables, methods, seeds, configurations and the machine are in
 
 ## Future research opportunities
 
-- Find the cause of the jam-speed gap by reproducing the paper's integration and measurement
-  procedure exactly.
+- Confirm the explanation of the jam-speed gap with a direct measurement of the jam fronts
+  (vehicle by vehicle, finer than the pattern estimator's 0.6 km/h steps).
 - Repeat the lane-change measurement on an open road with an on-ramp, as in the paper, and with
   the asymmetric rules.
 - Spillback-aware actuation and max-pressure control, measured against the gridlock seen here.

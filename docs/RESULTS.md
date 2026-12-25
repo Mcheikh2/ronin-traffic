@@ -25,7 +25,7 @@ are listed in the [README](../README.md#references).
 | :--- | :--- | :--- | :--- |
 | Outflow from a jam, IDM Table I (Treiber et al. 2000) | 1689 veh/h | 1683 veh/h (jam line), 1691 veh/h (Qe at the outflow density) | agrees within 0.4 % |
 | Density inside jams | 140 veh/km | 142.3 veh/km (mean of the largest local densities) | 1.6 % higher; standstill packing is 142.9 veh/km |
-| Jam propagation velocity | about −15 km/h | −13.0 km/h (jam line), −13.2 to −13.8 km/h (pattern) | 8 to 13 % slower; not a time-step effect; cause not found |
+| Jam propagation velocity | about −15 km/h; the paper's own formula and numbers give −14.1 km/h | −13.0 km/h (jam line), −13.2 to −13.8 km/h (pattern, in steps of 0.6 km/h) | within 2 to 8 % of −14.1 km/h; −13.8 km/h is the paper's formula with this model's jam density (section 2, reviewer's note) |
 | Instability of homogeneous traffic | unstable at intermediate densities, up to 140 veh/km | a 0.01 m/s perturbation grew at every tested density from 22.5 to 140 veh/km; theory: 20.4 to 142.9 | agrees |
 | Metastable band (only large perturbations grow) | between ρc1 and ρc2, with Q_out ≈ Q_c2 | only at 20.0 veh/km of the tested densities; Qe at the stability edge 1687 veh/h ≈ Q_out | agrees |
 | MOBIL lane-change peak, p = 1 (Kesting et al. 2007) | about 600 per km and hour at 10-15 veh/km/lane | 627 at 12 veh/km/lane | agrees within 5 % |
@@ -165,8 +165,21 @@ stability (Q_out ≈ Q_c2).
 The jam front moves upstream at −13.0 to −13.8 km/h here, against "about −15 km/h" in the paper.
 The difference does not shrink at dt = 0.1 s, and the two measurements here agree with each other
 and with the kinematic relation c = Q_out / (ρ_out − ρ_jam) = 1683 / (20.2 − 142.3) =
-−13.8 km/h. The paper gives its value as approximate and does not describe how it was measured; we
-have not found the cause of the gap.
+−13.8 km/h. The pattern estimator shifts whole 10 m bins over 60 s, so it can only report
+multiples of 0.6 km/h.
+
+*Reviewer's note (wave-2 review, 2026-12-25).* An earlier version of this paragraph said the paper
+does not describe how its value was obtained, and that the cause of the gap was not found. The
+paper does give it: Section II.D states v_g = (Q_out − Q_jam) / (ρ_out − ρ_jam) ≈ −15 km/h, with
+Q_out = Q_e(ρ_out), Q_jam = 0 and ρ_jam = 140 veh/km. Its own numbers do not give −15 km/h.
+Q_e reaches Q_out = 1689 veh/h on its free branch at ρ_out = 20.5 veh/km, so
+v_g = −1689 / (140 − 20.5) = −14.1 km/h. To get −15 km/h, ρ_out would have to be 27.4 veh/km,
+where Q_e is 1741 veh/h, not 1689. With this model's exact standstill density, 1/(s0 + l) =
+142.9 veh/km instead of the rounded 140, the same formula gives −13.8 km/h, the value measured
+here. So the gap to "about −15 km/h" comes from the paper's approximate figure and its rounded
+jam density, not from the simulator.
+This is arithmetic on the paper's own numbers with `equilibriumFlow` and `jamDensity` from `src/`,
+not a rerun of the paper's simulation. The jam-line slope, −13.0 km/h, is 6 % slower than that.
 
 Inside the jams the largest local density is 144.2 veh/km, slightly above the standstill packing
 1/(s0 + l) = 142.9 veh/km: vehicles approaching a standing queue stop a few centimetres closer than
@@ -357,8 +370,10 @@ A run counts as locked up when no vehicle left the network during its last 10 mi
 - *Saturation flow.* A standing queue of urban drivers discharges at 1585 veh/h (2.27 s
   headways), 7 % below the driver's static capacity of 1698 veh/h: leaving a queue is slower than
   driving in steady flow, the same effect as Q_out < Q_max in section 2.
-- *Webster's formula against the simulation.* At an isolated intersection the simulated delay is
-  4.5 to 9 s above the formula at low demand. Each stop costs 13.2 s here (6.8 s braking, 6.4 s
+- *Webster's formula against the simulation.* At an isolated intersection, at the two lowest
+  demands (300 / 300 and 450 / 150 veh/h), the simulated delay is 4.5 to 9 s above the formula; at
+  500 / 300 and 450 / 450 veh/h the 60 s plan stays 7 to 8 s above it, but the Webster-timed plan is
+  15 and 20 s above it. Each stop costs 13.2 s here (6.8 s braking, 6.4 s
   accelerating) on top of the time spent standing, a loss the formula's uniform-delay term does
   not include; stops × that loss is of the same size as the difference. Near saturation (600 veh/h
   on an approach) the simulated delay is 1.5 to 3.5 times the formula's, with a large spread

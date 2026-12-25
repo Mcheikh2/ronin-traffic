@@ -39,8 +39,9 @@ The free-road term `1 − (v/v0)^δ` makes a vehicle accelerate towards `v0`; th
 `(s*/s)²` makes it brake when the gap is smaller than the desired gap `s*`, which grows with speed
 (`v T`) and with the rate of approach (the `v Δv / (2√(ab))` term, which keeps braking near `b` in
 normal situations). Two small changes to the formula as printed in the paper are described in
-DECISIONS.md: the `max(0, ·)` on the dynamic part of `s*` (a common safeguard, so that a fast
-leader cannot make `s*` smaller than `s0` and pull the follower forward), and a floor of −9 m/s² on the
+DECISIONS.md: the `max(0, ·)` on the dynamic part of `s*` (a common safeguard: without it a
+leader pulling away fast makes `s*` smaller than `s0`, and a much faster one makes it negative, so
+that its square brakes the follower although the gap is opening), and a floor of −9 m/s² on the
 acceleration, a physical braking limit.
 
 ## 3. Numerical update

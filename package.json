@@ -1,6 +1,6 @@
 {
   "name": "ronin-traffic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Microscopic traffic simulation in TypeScript: Intelligent Driver Model, MOBIL lane changes, ring road, on-ramp merge and signalised grid with fixed-time and actuated control. Deterministic seeds, measured results, browser demo.",
   "license": "Apache-2.0",
   "type": "module",

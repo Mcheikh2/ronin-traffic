@@ -34,9 +34,13 @@ the CI workflow runs it on Linux only.
 ## Models
 
 **IDM desired gap with `max(0, ·)`.** 2026-12-25. `s* = s0 + max(0, vT + vΔv/(2√(ab)))`. Without
-the `max`, a leader pulling away fast makes `s*` smaller than `s0` or negative and the follower
-accelerates harder than its free-road acceleration. The paper's formula has no `max`; the
-difference only appears when the leader is much faster than the follower.
+the `max`, a leader pulling away fast makes `s*` smaller than `s0`, so the braking term becomes
+weaker than the minimum gap `s0` alone would make it; a leader much faster still makes `s*`
+negative, and its square in `(s*/s)²` then makes the follower brake although the leader is
+moving away. The paper's formula has no `max`; the difference only appears when the leader is
+more than `2T√(ab)` faster than the follower (3.5 m/s with Table I). (Corrected in the wave-2
+review: this entry used to say the follower would accelerate harder than on a free road, which
+the IDM cannot do, because its interaction term is never positive.)
 
 **Deceleration floor of 9 m/s².** 2026-12-25. The IDM can ask for unbounded braking when a gap
 closes suddenly (a lane change in front, a light turning red). Real brakes stop near 9 m/s², so
@@ -134,3 +138,28 @@ pixel; the plan view uses a fixed lane width in pixels per window, and says so i
 
 **State in the URL.** 2026-12-25. Every parameter, the seed, the playback speed and a fast-forward
 time are query parameters, so a view can be linked, reproduced and captured.
+
+## Review (wave 2)
+
+Decisions taken by the independent reviewer on 2026-12-25; the full record is in
+[VERIFICATION.md](../VERIFICATION.md).
+
+**Whole-number fields are rounded, and a first build that fails falls back to the defaults.**
+`?lanes=1.5`, `?size=2.5` and the in-range `?mix=mixed&length=300&density=140&seed=748` (whose
+random truck share leaves no room on the ring) used to leave a blank page and an uncaught
+TypeError. Rounding matches what the sliders offer; the fallback keeps the reason in the caption.
+Cost: a fractional value in an address is silently changed, as out-of-range values already were.
+
+**Crossing times on a ring: only the wrap case was fixed; the linear interpolation stays.** A
+crossing in the step that wraps a ring was timed one lap early. The time is still interpolated
+linearly within the step, which is exact only at constant speed; making it exact for accelerating
+vehicles would move the measured saturation flow, and with it the Webster plans and section 5 of
+RESULTS.md, so it was left for a separate, re-measured change.
+
+**Version 0.1.1.** The fixes change the demo and the library, so the rebuilt artifacts differ from
+the 0.1.0 files the builder hashed; they carry a new version instead of the same name.
+
+**The jam-speed gap explained by arithmetic, not re-measured.** RESULTS.md section 2 now shows that
+the paper's own formula and numbers give −14.1 km/h, and −13.8 km/h with this model's jam density.
+No experiment output changed, so the generated blocks keep the builder's run (commit 26ab442); the
+review's reruns gave byte-identical result files apart from timings.

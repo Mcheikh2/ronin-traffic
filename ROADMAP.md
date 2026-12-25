@@ -5,9 +5,11 @@ not belong in this project.
 
 ## Next
 
-- **Explain the jam-speed gap.** The jam front moves at −13 to −14 km/h here against about
-  −15 km/h in Treiber et al. (2000). Try the paper's integration scheme and its exact measurement
-  procedure to find the cause (RESULTS.md, section 2).
+- **Confirm the jam-speed explanation.** The jam front moves at −13.0 to −13.8 km/h here against
+  "about −15 km/h" in Treiber et al. (2000). The paper's own formula and numbers give −14.1 km/h,
+  and −13.8 km/h with this model's jam density (RESULTS.md, section 2), but that is arithmetic.
+  Measure the jam fronts directly, vehicle by vehicle, instead of with the pattern estimator, whose
+  steps are 0.6 km/h.
 - **Open-road lane-change comparison.** Repeat Kesting et al. (2007), Fig. 3, on their 10 km open
   road with an on-ramp instead of a closed ring, to compare peak heights, not only shapes.
 - **Spillback-aware actuation.** Stop extending a green whose downstream link is full, and measure

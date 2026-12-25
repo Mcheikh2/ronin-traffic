@@ -16,8 +16,19 @@ scenario, all parameters, the seed and the simulated time.
 | `06-phantom-jam-chart.png` | The phantom-jam chart (measured): speed field and trajectories on a 2 km ring at 35 veh/km over 40 minutes. | same command, step: scroll to the third figure, then `shot` |
 | `07-signals-chart.png` | The signal comparison (measured): delay, stops and throughput of fixed-time, Webster-timed and actuated control on the 3 x 3 grid, 5 seeds per point, with the lock-up note; the on-ramp chart begins below it. | same command, step: scroll to the fifth figure, then `shot` |
 | `08-experiments-run.png` | The terminal log of the full experiment run that produced docs/RESULTS.md (`experiments/results/run-log.txt`). | `node "$RONIN_ROOT/tools/termshot.mjs" --out docs/screenshots/08-experiments-run.png --input experiments/results/run-log.txt --label "npm run experiments" --exit-code 0 --title "Ronin Traffic: experiment run"` |
-| `09-tests.png` | The terminal log of the final test run (`tests/last-run.txt`). | `node "$RONIN_ROOT/tools/termshot.mjs" --out docs/screenshots/09-tests.png --input tests/last-run.txt --label "npm test" --exit-code 0 --title "Ronin Traffic: unit, determinism, server and example tests"` |
-| `10-browser-check.png` | The terminal log of `npm run test:browser` (`tests/last-browser-run.txt`): 21 checks that drive the demo's buttons, keys, sliders, menus and scenario tabs in headless Chrome. | `node "$RONIN_ROOT/tools/termshot.mjs" --out docs/screenshots/10-browser-check.png --input tests/last-browser-run.txt --label "npm run test:browser" --exit-code 0 --title "Ronin Traffic: demo controls driven in headless Chrome"` |
+| `09-tests.png` | The terminal log of the final test run (`tests/last-run.txt`): 71 tests passed, version 0.1.1 (13 lines trimmed in the picture). Re-rendered in the review from the review's run; the builder's 0.1.0 picture showed 70. | `node "$RONIN_ROOT/tools/termshot.mjs" --out docs/screenshots/09-tests.png --input tests/last-run.txt --label "npm test" --exit-code 0 --title "Ronin Traffic: unit, determinism, server and example tests"` |
+| `10-browser-check.png` | The terminal log of `npm run test:browser` (`tests/last-browser-run.txt`): 23 checks that drive the demo's buttons, keys, sliders, menus and scenario tabs in headless Chrome, and load two bad addresses. Re-rendered in the review from the review's run; the builder's 0.1.0 picture showed 21. | `node "$RONIN_ROOT/tools/termshot.mjs" --out docs/screenshots/10-browser-check.png --input tests/last-browser-run.txt --label "npm run test:browser" --exit-code 0 --title "Ronin Traffic: demo controls driven in headless Chrome"` |
+
+### Captured in the independent review (2026-12-25, version 0.1.1)
+
+| File | What it shows | Command |
+| :--- | :--- | :--- |
+| `review-tests.png` | `npm test` run live by the capture tool in the project folder: 71 passed, 0 failed, exit 0 (13 lines trimmed in the picture). | `node "$RONIN_ROOT/tools/termshot.mjs" --out docs/screenshots/review-tests.png --cwd . --title "Ronin Traffic 0.1.1: npm test, run live in the review" -- npm test` |
+| `review-bad-address-fallback.png` | An in-range address whose ring cannot be built (300 m, 140 veh/km/lane, mixed traffic, seed 748: the random truck share leaves no room). Before the review this page was blank; now it opens the ring's default settings and the caption under Figure 1 gives the reason. | `node "$RONIN_ROOT/tools/shot-web.mjs" --url "http://127.0.0.1:47370/?scenario=ring&mix=mixed&length=300&density=140&seed=748&paused=1" --out docs/screenshots/review-bad-address-fallback.png --width 1440 --height 900 --wait-for "body[data-ready='1']"` |
+| `review-fractional-lanes.png` | The address asks for 1.5 lanes; the page rounds it to 2 and shows a two-lane ring at 25 veh/km/lane after 10 simulated minutes (seed 1, state hash fa394cb9 at step 2400). Before the review this page was blank. | `node "$RONIN_ROOT/tools/shot-web.mjs" --url "http://127.0.0.1:47370/?scenario=ring&lanes=1.5&density=25&t=600&seed=1&paused=1" --out docs/screenshots/review-fractional-lanes.png --width 1440 --height 900 --wait-for "body[data-ready='1']"` |
+
+The two web captures were made with the demo server of the reviewed source (`npm run demo`); both
+reported no console errors.
 
 The steps file used for 05 to 07:
 

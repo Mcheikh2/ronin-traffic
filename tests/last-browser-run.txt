@@ -1,9 +1,9 @@
 
-> ronin-traffic@0.1.0 test:browser
+> ronin-traffic@0.1.1 test:browser
 > npm run build && node tests/browser/demo-ui.ts
 
 
-> ronin-traffic@0.1.0 build
+> ronin-traffic@0.1.1 build
 > tsc -p tsconfig.build.json
 
 demo check: Chrome 159.0.8154.113, headless, http://127.0.0.1:47371/
@@ -12,8 +12,8 @@ ok    paused=1 in the address opens the page paused  [step 0, then 0]
 ok    Step advances one step of 0.25 s  [step 1]
 ok    the "." key advances one step  [step 2]
 ok    Brake one vehicle stops a vehicle (6 m/s² for 4 s)  [below 1 m/s: 0 (0 %), 3.5 s later 1 (1 %)]
-ok    Run starts the simulation  [step 16, 1 s later 214]
-ok    Pause stops it  [step 262, then 262]
+ok    Run starts the simulation  [step 16, 1 s later 205]
+ok    Pause stops it  [step 264, then 264]
 ok    Space starts and pauses
 ok    Space starts the simulation also while the Step button has focus
 ok    the speed menu is written to the address  [speed=200]
@@ -22,11 +22,13 @@ ok    Restore published parameters puts v0 back to 120 km/h (Treiber et al. 2000
 ok    Reset and 40 steps give the same state hash twice  [fdc3a13e / fdc3a13e]
 ok    the "r" key resets the scenario  [step 40, then 0]
 ok    the Lanes slider rebuilds the ring with three lanes  [lanes=3]
-ok    the On-ramp tab switches the scenario  [vehicles on the road: 176]
+ok    the On-ramp tab switches the scenario  [vehicles on the road: 175]
 ok    the main-road demand slider is written to the address
-ok    the Signal grid tab switches the scenario and the simulation runs  [trips completed: 263]
+ok    the Signal grid tab switches the scenario and the simulation runs  [trips completed: 259]
 ok    the Signal control menu switches actuated to fixed-time  [control=fixed]
 ok    parameters in the address are applied on load  [density 40.0 veh/km/lane, seed 7]
+ok    a fractional lane count in the address is rounded (2.5 to 3 lanes)  [lanes=3]
+ok    an address whose ring cannot be built (seed 748 draws too many trucks) falls back to the defaults  [Could not build this scenario: too many vehicles for a 300 m ring: no room left between th]
 ok    no console errors or uncaught exceptions
 
-21 passed, 0 failed
+23 passed, 0 failed
